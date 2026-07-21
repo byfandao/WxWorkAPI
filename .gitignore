@@ -1,5 +1,8 @@
 node_modules/
 .playwright-mcp/
+_proxy/
+.tmp/
+_meta/captcha-*.png
 _meta/crawl-failures.json
 _meta/crawl-report.json
 *.log

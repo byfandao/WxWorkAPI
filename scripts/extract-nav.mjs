@@ -6,6 +6,9 @@ import { fileURLToPath } from 'url';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const META_DIR = join(__dirname, '..', '_meta');
 const BASE = 'https://developer.work.weixin.qq.com';
+const CDP_URL = process.env.PLAYWRIGHT_CDP_URL || 'http://127.0.0.1:18932';
+const NAV_DELAY_MS = 10000;
+let lastRequestAt = 0;
 
 function extractNav() {
   const sidebar = document.querySelector('#js-ep-sidebar');
@@ -32,14 +35,19 @@ function extractNav() {
 }
 
 async function extract(page, url) {
-  await page.goto(BASE + url, { waitUntil: 'networkidle', timeout: 60000 });
+  const waitMs = Math.max(0, NAV_DELAY_MS - (Date.now() - lastRequestAt));
+  if (waitMs > 0) await new Promise(resolve => setTimeout(resolve, waitMs));
+  await page.goto(BASE + url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+  lastRequestAt = Date.now();
   await page.waitForSelector('#js-ep-sidebar', { timeout: 15000 });
   return await page.evaluate(extractNav);
 }
 
 async function main() {
-  const browser = await chromium.launch({ headless: true });
-  const page = await browser.newPage();
+  const browser = await chromium.connectOverCDP(CDP_URL);
+  const context = browser.contexts()[0];
+  if (!context) throw new Error(`CDP 未提供浏览器上下文: ${CDP_URL}`);
+  const page = await context.newPage();
 
   const server = await extract(page, '/document/path/90664');
   writeFileSync(join(META_DIR, 'nav-server.json'), JSON.stringify(server, null, 2));
@@ -63,8 +71,8 @@ async function main() {
   }
   writeFileSync(join(META_DIR, 'nav-other.json'), JSON.stringify(others, null, 2));
 
-  await browser.close();
+  await page.close();
   console.log('Done.');
 }
 
-main().catch(e => { console.error(e); process.exit(1); });
+main().then(() => process.exit(0)).catch(e => { console.error(e); process.exit(1); });

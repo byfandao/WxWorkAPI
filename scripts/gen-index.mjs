@@ -3,7 +3,7 @@
  * 生成 docs/INDEX.md 目录索引
  * 从 _meta/nav-*.json 读取导航结构，生成大模型友好的目录树
  */
-import { readFileSync, writeFileSync, existsSync } from 'fs';
+import { readFileSync, writeFileSync, existsSync, readdirSync } from 'fs';
 import { join } from 'path';
 
 const META_DIR = join(import.meta.dirname, '..', '_meta');
@@ -42,7 +42,7 @@ function renderTree(tree, indent = '') {
   const files = tree.__files || [];
 
   for (const file of files) {
-    md += `${indent}- [${file.name}](${file.path})\n`;
+    md += `${indent}- [${file.name}](<${file.path}>)\n`;
   }
   for (const dir of dirs) {
     md += `${indent}- **${dir}/**\n`;
@@ -51,10 +51,44 @@ function renderTree(tree, indent = '') {
   return md;
 }
 
+function walkMdRelative(root, prefix = '') {
+  const entries = readdirSync(join(root, prefix), { withFileTypes: true })
+    .sort((a, b) => a.name.localeCompare(b.name, 'zh-CN'));
+  const files = [];
+  for (const entry of entries) {
+    const rel = prefix ? `${prefix}/${entry.name}` : entry.name;
+    if (entry.isDirectory()) {
+      files.push(...walkMdRelative(root, rel));
+    } else if (entry.name.endsWith('.md')) {
+      files.push(rel);
+    }
+  }
+  return files;
+}
+
+function buildTreeFromFiles(files, prefix) {
+  const tree = {};
+  for (const rel of files) {
+    const parts = rel.split('/');
+    const fileName = parts.pop();
+    let node = tree;
+    for (const p of parts) {
+      if (!node[p]) node[p] = {};
+      node = node[p];
+    }
+    if (!node.__files) node.__files = [];
+    node.__files.push({
+      name: fileName.replace(/\.md$/, ''),
+      path: [prefix, ...parts, fileName].join('/'),
+    });
+  }
+  return tree;
+}
+
 function main() {
   const now = new Date().toISOString().split('T')[0];
   let md = `# 企业微信 API 文档索引\n\n`;
-  md += `> 自动生成于 ${now}，共计 952 个文档页面\n\n`;
+  md += `> 自动生成于 ${now}，共计 0 个文档页面\n\n`;
   md += `> 本索引按官方导航目录结构组织，含开发者文档 + 帮助中心，便于 AI/LLM 快速定位目标文档\n\n`;
 
   const categories = [
@@ -67,46 +101,46 @@ function main() {
     { name: '联系我们', file: 'nav-other.json', key: '联系我们' },
   ];
 
-  // 帮助中心（独立数据源，按分类聚合）
-  const helpNav = loadNav('nav-help.json');
-  if (helpNav.length > 0) {
-    const helpByCategory = {};
-    for (const item of helpNav) {
-      if (!helpByCategory[item.category]) helpByCategory[item.category] = [];
-      helpByCategory[item.category].push(item);
-    }
-    const helpCategories = Object.entries(helpByCategory).map(([name, items]) => ({
-      name: `帮助中心/${name}`, items,
-    }));
-    // 追加到 categories 后面统一渲染
-    for (const hc of helpCategories) {
-      categories.push({ name: hc.name, _items: hc.items });
-    }
-  }
-
   let totalCount = 0;
   for (const cat of categories) {
     let items;
-    if (cat._items) {
-      // 帮助中心分类（已预加载）
-      items = cat._items;
-    } else if (cat.key) {
+    if (cat.key) {
       const all = JSON.parse(readFileSync(join(META_DIR, cat.file), 'utf-8'));
       items = all[cat.key] || [];
     } else {
       items = loadNav(cat.file);
     }
     totalCount += items.length;
-    // 帮助中心路径前缀为 "帮助中心/<分类>"
-    const prefix = cat._items ? '帮助中心' : cat.name;
+    const sectionName = cat.name;
+    const prefix = cat.name;
     const tree = buildTree(items, prefix);
-    md += `## ${cat.name}（${items.length} 篇）\n\n`;
+    md += `## ${sectionName}（${items.length} 篇）\n\n`;
     md += renderTree(tree);
     md += '\n';
   }
 
+  const helpRoot = join(DOCS_DIR, '帮助中心');
+  if (existsSync(helpRoot)) {
+    const helpByCategory = {};
+    for (const rel of walkMdRelative(helpRoot)) {
+      const [category, ...rest] = rel.split('/');
+      const key = rest.length > 0 ? category : '未分类';
+      const fileRel = rest.length > 0 ? rest.join('/') : rel;
+      if (!helpByCategory[key]) helpByCategory[key] = [];
+      helpByCategory[key].push(fileRel);
+    }
+
+    for (const [category, files] of Object.entries(helpByCategory).sort((a, b) => a[0].localeCompare(b[0], 'zh-CN'))) {
+      totalCount += files.length;
+      const sectionName = `帮助中心/${category}`;
+      md += `## ${sectionName}（${files.length} 篇）\n\n`;
+      md += renderTree(buildTreeFromFiles(files, sectionName));
+      md += '\n';
+    }
+  }
+
   // 更新总数
-  md = md.replace('952 个', `${totalCount} 个`);
+  md = md.replace('0 个', `${totalCount} 个`);
 
   writeFileSync(join(DOCS_DIR, 'INDEX.md'), md, 'utf-8');
   console.log(`INDEX.md generated: ${totalCount} docs`);

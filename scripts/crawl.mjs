@@ -16,13 +16,23 @@ import { dirname, join } from 'path';
 const DOCS_DIR = join(import.meta.dirname, '..', 'docs');
 const META_DIR = join(import.meta.dirname, '..', '_meta');
 const BASE = 'https://developer.work.weixin.qq.com';
-const CONCURRENCY = parseInt(process.argv.find((_, i, a) => a[i-1] === '--concurrency') || '3');
+const CDP_URL = process.env.PLAYWRIGHT_CDP_URL || 'http://127.0.0.1:18932';
+function intArg(name, defaultValue, minValue = 0) {
+  const raw = process.argv.find((_, i, a) => a[i - 1] === name);
+  const value = raw === undefined ? defaultValue : parseInt(raw, 10);
+  if (!Number.isFinite(value) || value < minValue) return defaultValue;
+  return value;
+}
+
+const CONCURRENCY = intArg('--concurrency', 1, 1);
 const CATEGORY_FILTER = process.argv.find((_, i, a) => a[i-1] === '--category') || '';
 const FORCE_WRITE = process.argv.includes('--force');
 const QUICK_SKIP = process.argv.includes('--quick');
 const MAX_RETRIES = 2;
-const DELAY_MS = 500;
+const DELAY_MS = intArg('--delay-ms', 10000, 0);
 const CONSECUTIVE_FAIL_LIMIT = 5;
+const START_INDEX = intArg('--start', 1, 1);
+const LIMIT = intArg('--limit', 0, 0);
 
 // 内容哈希（排除 crawl_date 和 last_update，避免日期变化产生误报）
 function contentHash(text) {
@@ -128,7 +138,7 @@ function buildPath(task) {
   return join(...parts, safeName + '.md');
 }
 
-// 爬取单个页面（带重试 + 哈希比对）
+// 爬取单个页面（带重试 + 哈希比对 + 风控检测）
 async function crawlPage(page, task) {
   const url = BASE + task.url;
   const outPath = buildPath(task);
@@ -141,8 +151,9 @@ async function crawlPage(page, task) {
 
   for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
     try {
-      if (attempt > 0) await new Promise(r => setTimeout(r, 2000 * attempt));
-      await page.goto(url, { waitUntil: 'networkidle', timeout: 45000 });
+      if (attempt > 0) await new Promise(r => setTimeout(r, Math.max(DELAY_MS, 2000 * attempt)));
+      await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
+
       await page.waitForSelector('.ep-doc-area-cherry', { timeout: 20000 });
       const result = await page.evaluate(extractPageContent);
       const now = new Date().toISOString().split('T')[0];
@@ -172,12 +183,12 @@ async function crawlPage(page, task) {
 }
 
 // 并发控制
-async function runPool(tasks, browser, concurrency) {
+async function runPool(tasks, context, concurrency) {
   let idx = 0;
   const results = [];
   const pages = [];
   for (let i = 0; i < concurrency; i++) {
-    pages.push(await browser.newPage());
+    pages.push(await context.newPage());
   }
   let consecutiveFails = 0;
   let aborted = false;
@@ -185,12 +196,14 @@ async function runPool(tasks, browser, concurrency) {
     while (idx < tasks.length && !aborted) {
       const task = tasks[idx++];
       const n = idx;
+
       const r = await crawlPage(page, task);
-      const tag = { skip: 'SKIP', unchanged: 'SAME', updated: 'UPDATE', new: 'NEW', fail: 'FAIL' }[r.status] || '??';
+      const tag = { skip: 'SKIP', unchanged: 'SAME', updated: 'UPDATE', new: 'NEW', fail: 'FAIL', captcha: 'CAPTCHA' }[r.status] || '??';
       console.log(`[${n}/${tasks.length}] ${tag}: ${task.file}${r.status === 'fail' ? ' - ' + r.error : ''}`);
       results.push({ ...task, ...r });
-      // 风控熔断：连续失败超过阈值自动停止
-      if (r.status === 'fail') {
+
+      // 风控熔断
+      if (r.status === 'fail' || r.status === 'captcha') {
         consecutiveFails++;
         if (consecutiveFails >= CONSECUTIVE_FAIL_LIMIT) {
           console.error(`\n⚠️ 连续 ${consecutiveFails} 次失败，疑似风控，自动停止`);
@@ -200,11 +213,15 @@ async function runPool(tasks, browser, concurrency) {
       } else {
         consecutiveFails = 0;
       }
+
+      // 延迟控制
       await new Promise(r => setTimeout(r, DELAY_MS));
     }
   }
   await Promise.all(pages.map(p => worker(p)));
-  for (const p of pages) await p.close();
+  for (const p of pages) {
+    try { await p.close(); } catch {}
+  }
   return results;
 }
 
@@ -214,22 +231,33 @@ async function main() {
   if (CATEGORY_FILTER) {
     tasks = tasks.filter(t => t.category === CATEGORY_FILTER);
   }
-  console.log(`Total: ${tasks.length}, Concurrency: ${CONCURRENCY}`);
-  const browser = await chromium.launch({ headless: false });
-  const results = await runPool(tasks, browser, CONCURRENCY);
-  await browser.close();
+  const originalCount = tasks.length;
+  if (START_INDEX > 1 || LIMIT > 0) {
+    const start = START_INDEX - 1;
+    tasks = tasks.slice(start, LIMIT > 0 ? start + LIMIT : undefined);
+    console.log(`Range: ${START_INDEX}-${START_INDEX + tasks.length - 1} of ${originalCount}`);
+  }
 
-  const stats = { new: 0, updated: 0, unchanged: 0, skip: 0, fail: 0 };
+  console.log(`Total: ${tasks.length}, Concurrency: ${CONCURRENCY}`);
+
+  const browser = await chromium.connectOverCDP(CDP_URL);
+  const context = browser.contexts()[0];
+  if (!context) throw new Error(`CDP 未提供浏览器上下文: ${CDP_URL}`);
+  const results = await runPool(tasks, context, CONCURRENCY);
+
+  const stats = { new: 0, updated: 0, unchanged: 0, skip: 0, fail: 0, captcha: 0 };
   for (const r of results) stats[r.status] = (stats[r.status] || 0) + 1;
   const fail = results.filter(r => !r.ok);
-  console.log(`\nDone: ${stats.new} new, ${stats.updated} updated, ${stats.unchanged} unchanged, ${stats.skip} skipped, ${stats.fail} failed`);
+  console.log(`\nDone: ${stats.new} new, ${stats.updated} updated, ${stats.unchanged} unchanged, ${stats.skip} skipped, ${stats.fail} failed${stats.captcha ? `, ${stats.captcha} captcha` : ''}`);
   if (fail.length > 0) {
     writeFileSync(join(META_DIR, 'crawl-failures.json'), JSON.stringify(fail, null, 2));
     console.log(`Failures saved to _meta/crawl-failures.json`);
+    process.exitCode = 1;
   }
   const report = {
     date: new Date().toISOString(),
     total: tasks.length, stats,
+    proxy: { enabled: false },
     categories: {},
   };
   for (const r of results) {
@@ -240,4 +268,6 @@ async function main() {
   writeFileSync(join(META_DIR, 'crawl-report.json'), JSON.stringify(report, null, 2));
 }
 
-main().catch(console.error);
+main()
+  .then(() => process.exit(process.exitCode || 0))
+  .catch(e => { console.error(e); process.exit(1); });

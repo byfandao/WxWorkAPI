@@ -17,6 +17,7 @@ import { join } from 'path';
 
 const META_DIR = join(import.meta.dirname, '..', '_meta');
 const BASE = 'https://open.work.weixin.qq.com';
+const CDP_URL = process.env.PLAYWRIGHT_CDP_URL || 'http://127.0.0.1:18932';
 
 /**
  * 从 ul.tree_list_container 提取完整导航树
@@ -47,17 +48,19 @@ function evalFullNavTree() {
 }
 
 async function main() {
-  const browser = await chromium.launch({ headless: true });
-  const page = await browser.newPage();
+  const browser = await chromium.connectOverCDP(CDP_URL);
+  const context = browser.contexts()[0];
+  if (!context) throw new Error(`CDP 未提供浏览器上下文: ${CDP_URL}`);
+  const page = await context.newPage();
 
   console.log('提取帮助中心导航树...');
-  await page.goto(`${BASE}/help2/pc/14506`, { waitUntil: 'networkidle', timeout: 45000 });
+  await page.goto(`${BASE}/help2/pc/14506`, { waitUntil: 'domcontentloaded', timeout: 45000 });
   await page.waitForSelector('ul.tree_list_container', { timeout: 15000 });
 
   const navTree = await page.evaluate(evalFullNavTree);
   console.log(`一级分类: ${navTree.length}`);
 
-  await browser.close();
+  await page.close();
 
   if (!navTree.length) {
     console.error('❌ 未提取到任何分类，请检查页面结构');
@@ -105,4 +108,4 @@ async function main() {
   }
 }
 
-main().catch(console.error);
+main().then(() => process.exit(0)).catch(e => { console.error(e); process.exit(1); });

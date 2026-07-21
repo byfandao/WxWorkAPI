@@ -95,37 +95,45 @@ rg "errcode" docs/附录/
 
 ## 更新文档
 
-### 全量更新
+### 全量更新（低压推荐）
 
 ```bash
-# 1. 提取最新导航结构
-node scripts/extract-nav.mjs
+# 企业微信官方站点有风控，API 文档默认使用低压更新并自动验收
+npm run update:slow
 
-# 2. 全量爬取（约 950+ 页面，耗时约 15-30 分钟）
-node scripts/crawl.mjs --concurrency 8
-
-# 3. 重新生成目录索引
-node scripts/gen-index.mjs
+# 明确需要同时更新帮助中心时再运行
+npm run update:all:slow
 ```
 
 ### 按分类更新
 
 ```bash
 # 只更新服务端API
-node scripts/crawl.mjs --category 服务端API --concurrency 8
+node scripts/crawl.mjs --category 服务端API --concurrency 1 --delay-ms 10000
 
 # 只更新客户端API
-node scripts/crawl.mjs --category 客户端API --concurrency 5
+node scripts/crawl.mjs --category 客户端API --concurrency 1 --delay-ms 10000
+```
+
+### 分片恢复
+
+```bash
+# 风控冷却后，可用 --start/--limit 分片低压恢复
+node scripts/crawl.mjs --concurrency 1 --delay-ms 10000 --start 1 --limit 100
 ```
 
 ### 重试失败页面
 
-爬取失败的页面会记录在 `_meta/crawl-failures.json`，可手动检查后重试。
+爬取失败的页面会记录在 `_meta/crawl-failures.json`，可手动检查后低压重试。完成前必须运行：
+
+```bash
+npm run verify
+```
 
 ## 技术实现
 
 - 使用 [Playwright](https://playwright.dev/) 加载 SPA 页面
-- 并发爬取（默认 5 个浏览器标签页）
+- 低压爬取（默认 1 个浏览器标签页，可通过 `--delay-ms` 控制请求间隔）
 - DOM 递归转换为 Markdown（保留表格、代码块、链接等格式）
 - 导航树从侧边栏 DOM 自动提取，确保与官方目录结构一致
 

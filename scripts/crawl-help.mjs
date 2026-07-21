@@ -18,13 +18,23 @@ import { dirname, join } from 'path';
 const DOCS_DIR = join(import.meta.dirname, '..', 'docs', '帮助中心');
 const META_DIR = join(import.meta.dirname, '..', '_meta');
 const BASE = 'https://open.work.weixin.qq.com';
-const CONCURRENCY = parseInt(process.argv.find((_, i, a) => a[i - 1] === '--concurrency') || '3');
+const CDP_URL = process.env.PLAYWRIGHT_CDP_URL || 'http://127.0.0.1:18932';
+function intArg(name, defaultValue, minValue = 0) {
+  const raw = process.argv.find((_, i, a) => a[i - 1] === name);
+  const value = raw === undefined ? defaultValue : parseInt(raw, 10);
+  if (!Number.isFinite(value) || value < minValue) return defaultValue;
+  return value;
+}
+
+const CONCURRENCY = intArg('--concurrency', 1, 1);
 const CATEGORY_FILTER = process.argv.find((_, i, a) => a[i - 1] === '--category') || '';
 const FORCE_WRITE = process.argv.includes('--force');
 const QUICK_SKIP = process.argv.includes('--quick');
 const MAX_RETRIES = 2;
-const DELAY_MS = 500;
+const DELAY_MS = intArg('--delay-ms', 10000, 0);
 const CONSECUTIVE_FAIL_LIMIT = 5;
+const START_INDEX = intArg('--start', 1, 1);
+const LIMIT = intArg('--limit', 0, 0);
 
 /* ------------------------------------------------------------------ */
 /*  工具函数                                                           */
@@ -170,8 +180,8 @@ async function crawlPage(page, task) {
 
   for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
     try {
-      if (attempt > 0) await new Promise(r => setTimeout(r, 2000 * attempt));
-      await page.goto(url, { waitUntil: 'networkidle', timeout: 45000 });
+      if (attempt > 0) await new Promise(r => setTimeout(r, Math.max(DELAY_MS, 2000 * attempt)));
+      await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
 
       // 等待文章内容或列表页面加载
       await Promise.race([
@@ -237,11 +247,13 @@ async function crawlPage(page, task) {
 /*  并发控制                                                           */
 /* ------------------------------------------------------------------ */
 
-async function runPool(tasks, browser, concurrency) {
+async function runPool(tasks, context, concurrency) {
   let idx = 0;
   const results = [];
   const pages = [];
-  for (let i = 0; i < concurrency; i++) pages.push(await browser.newPage());
+  for (let i = 0; i < concurrency; i++) {
+    pages.push(await context.newPage());
+  }
 
   let consecutiveFails = 0;
   let aborted = false;
@@ -251,11 +263,11 @@ async function runPool(tasks, browser, concurrency) {
       const task = tasks[idx++];
       const n = idx;
       const r = await crawlPage(page, task);
-      const tag = { skip: 'SKIP', unchanged: 'SAME', updated: 'UPDATE', new: 'NEW', fail: 'FAIL' }[r.status] || '??';
+      const tag = { skip: 'SKIP', unchanged: 'SAME', updated: 'UPDATE', new: 'NEW', fail: 'FAIL', captcha: 'CAPTCHA' }[r.status] || '??';
       console.log(`[${n}/${tasks.length}] ${tag}: ${task.file}${r.status === 'fail' ? ' — ' + r.error : ''}`);
       results.push({ ...task, ...r });
 
-      if (r.status === 'fail') {
+      if (r.status === 'fail' || r.status === 'captcha') {
         consecutiveFails++;
         if (consecutiveFails >= CONSECUTIVE_FAIL_LIMIT) {
           console.error(`\n⚠️ 连续 ${consecutiveFails} 次失败，疑似风控，自动停止`);
@@ -270,7 +282,9 @@ async function runPool(tasks, browser, concurrency) {
   }
 
   await Promise.all(pages.map(p => worker(p)));
-  for (const p of pages) await p.close();
+  for (const p of pages) {
+    try { await p.close(); } catch {}
+  }
   return results;
 }
 
@@ -283,14 +297,22 @@ async function main() {
   if (CATEGORY_FILTER) {
     tasks = tasks.filter(t => t.category === CATEGORY_FILTER);
   }
+  const originalCount = tasks.length;
+  if (START_INDEX > 1 || LIMIT > 0) {
+    const start = START_INDEX - 1;
+    tasks = tasks.slice(start, LIMIT > 0 ? start + LIMIT : undefined);
+    console.log(`Range: ${START_INDEX}-${START_INDEX + tasks.length - 1} of ${originalCount}`);
+  }
   console.log(`Total: ${tasks.length}, Concurrency: ${CONCURRENCY}, Mode: ${FORCE_WRITE ? 'force' : QUICK_SKIP ? 'quick' : 'hash-compare'}`);
 
   mkdirSync(DOCS_DIR, { recursive: true });
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.connectOverCDP(CDP_URL);
+  const context = browser.contexts()[0];
+  if (!context) throw new Error(`CDP 未提供浏览器上下文: ${CDP_URL}`);
 
   // === Pass 1: 爬取所有导航条目 ===
   console.log('\n=== Pass 1: 爬取导航条目 ===');
-  const results = await runPool(tasks, browser, CONCURRENCY);
+  const results = await runPool(tasks, context, CONCURRENCY);
 
   // === Pass 2: 自动补爬列表页发现的文章 ===
   const listings = results.filter(r => r.status === 'listing' && r.discovered?.length);
@@ -301,10 +323,9 @@ async function main() {
       for (const art of listing.discovered) {
         if (!seenIds.has(art.id)) {
           seenIds.add(art.id);
-          // 列表页的分类名作为子目录
           extraTasks.push({
             category: listing.category,
-            dir: listing.file, // 列表页名作为子目录
+            dir: listing.file,
             file: art.name,
             url: `/help2/pc/${art.id}`,
             id: art.id,
@@ -314,28 +335,28 @@ async function main() {
     }
     if (extraTasks.length > 0) {
       console.log(`\n=== Pass 2: 补爬 ${extraTasks.length} 篇列表页文章 (来自 ${listings.length} 个列表页) ===`);
-      const extraResults = await runPool(extraTasks, browser, CONCURRENCY);
+      const extraResults = await runPool(extraTasks, context, CONCURRENCY);
       results.push(...extraResults);
     }
   }
 
-  await browser.close();
-
-  const stats = { new: 0, updated: 0, unchanged: 0, skip: 0, fail: 0, listing: 0 };
+  const stats = { new: 0, updated: 0, unchanged: 0, skip: 0, fail: 0, listing: 0, captcha: 0 };
   for (const r of results) stats[r.status] = (stats[r.status] || 0) + 1;
   const fail = results.filter(r => !r.ok && r.status !== 'listing');
 
-  console.log(`\nDone: ${stats.new} new, ${stats.updated} updated, ${stats.unchanged} unchanged, ${stats.skip} skipped, ${stats.listing} listings, ${stats.fail} failed`);
+  console.log(`\nDone: ${stats.new} new, ${stats.updated} updated, ${stats.unchanged} unchanged, ${stats.skip} skipped, ${stats.listing} listings, ${stats.fail} failed${stats.captcha ? `, ${stats.captcha} captcha` : ''}`);
 
   if (fail.length > 0) {
     writeFileSync(join(META_DIR, 'crawl-help-failures.json'), JSON.stringify(fail, null, 2));
     console.log(`Failures saved to _meta/crawl-help-failures.json`);
+    process.exitCode = 1;
   }
 
   const report = {
     date: new Date().toISOString(),
     total: tasks.length,
     stats,
+    proxy: { enabled: false },
     categories: {},
   };
   for (const r of results) {
@@ -347,4 +368,6 @@ async function main() {
   writeFileSync(join(META_DIR, 'crawl-help-report.json'), JSON.stringify(report, null, 2));
 }
 
-main().catch(console.error);
+main()
+  .then(() => process.exit(process.exitCode || 0))
+  .catch(e => { console.error(e); process.exit(1); });
