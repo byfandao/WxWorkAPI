@@ -2,19 +2,10 @@
 title: "连接 Wi-Fi"
 source: "https://developer.work.weixin.qq.com/document/path/100543"
 last_update: "2024/11/13"
-crawl_date: "2026-02-17"
+crawl_date: "2026-04-15"
 ---
 
 # 连接 Wi-Fi
-
-目录
-- ww.connectWifi(params)
-- 功能描述
-- 参数说明
-- params: Object
-- 返回说明
-- 旧版jweixin调用
-- 示例代码
 
 ## ww.connectWifi(params)
 
@@ -24,7 +15,7 @@ crawl_date: "2026-02-17"
 
 连接 Wi-Fi。
 
-      
+      **
       
 ```ts
 ww.connectWifi({

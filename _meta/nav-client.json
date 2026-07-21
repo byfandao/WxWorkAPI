@@ -125,6 +125,16 @@
     "url": "/document/path/95706"
   },
   {
+    "dir": "小程序/数据与智能专区",
+    "file": "数据与智能专区文档选择",
+    "url": "/document/path/101497"
+  },
+  {
+    "dir": "小程序/数据与智能专区",
+    "file": "数据与智能专区文件选择",
+    "url": "/document/path/101542"
+  },
+  {
     "dir": "小程序/会话",
     "file": "wx.qy.openEnterpriseChat",
     "url": "/document/path/91519"
@@ -438,6 +448,16 @@
     "dir": "JS-SDK/上下游",
     "file": "获取上下游互联群ID",
     "url": "/document/path/100368"
+  },
+  {
+    "dir": "JS-SDK/数据与智能专区",
+    "file": "数据与智能专区文档选择",
+    "url": "/document/path/101499"
+  },
+  {
+    "dir": "JS-SDK/数据与智能专区",
+    "file": "数据与智能专区文件选择",
+    "url": "/document/path/101544"
   },
   {
     "dir": "JS-SDK/会话",
@@ -998,6 +1018,16 @@
     "dir": "JS-SDK/日程",
     "file": "查看日程闲忙状态",
     "url": "/document/path/97312"
+  },
+  {
+    "dir": "JS-SDK/待办",
+    "file": "创建待办",
+    "url": "/document/path/101530"
+  },
+  {
+    "dir": "JS-SDK/待办",
+    "file": "查看待办详情",
+    "url": "/document/path/101531"
   },
   {
     "dir": "JS-SDK/会议",

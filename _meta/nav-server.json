@@ -41,6 +41,11 @@
   },
   {
     "dir": "账号ID",
+    "file": "自建应用与智能机器人的对接",
+    "url": "/document/path/101521"
+  },
+  {
+    "dir": "账号ID",
     "file": "tmp_external_userid的转换",
     "url": "/document/path/98729"
   },
@@ -188,6 +193,26 @@
     "dir": "通讯录管理/标签管理",
     "file": "获取标签列表",
     "url": "/document/path/90216"
+  },
+  {
+    "dir": "通讯录管理/通讯录查看权限管理",
+    "file": "创建规则",
+    "url": "/document/path/101536"
+  },
+  {
+    "dir": "通讯录管理/通讯录查看权限管理",
+    "file": "读取规则列表",
+    "url": "/document/path/101537"
+  },
+  {
+    "dir": "通讯录管理/通讯录查看权限管理",
+    "file": "修改规则",
+    "url": "/document/path/101539"
+  },
+  {
+    "dir": "通讯录管理/通讯录查看权限管理",
+    "file": "删除规则",
+    "url": "/document/path/101540"
   },
   {
     "dir": "通讯录管理/异步导入接口",
@@ -768,6 +793,11 @@
     "dir": "数据与智能专区",
     "file": "会话展示组件",
     "url": "/document/path/100076"
+  },
+  {
+    "dir": "数据与智能专区",
+    "file": "文档存档",
+    "url": "/document/path/101501"
   },
   {
     "dir": "数据与智能专区/基础接口",
@@ -2160,6 +2190,86 @@
     "url": "/document/path/101103"
   },
   {
+    "dir": "文档/管理智能文档内容",
+    "file": "添加页面",
+    "url": "/document/path/101620"
+  },
+  {
+    "dir": "文档/管理智能文档内容",
+    "file": "更新页面",
+    "url": "/document/path/101621"
+  },
+  {
+    "dir": "文档/管理智能文档内容",
+    "file": "删除页面",
+    "url": "/document/path/101622"
+  },
+  {
+    "dir": "文档/管理智能文档内容",
+    "file": "获取页面结构",
+    "url": "/document/path/101619"
+  },
+  {
+    "dir": "文档/管理智能文档内容",
+    "file": "添加内容块",
+    "url": "/document/path/101623"
+  },
+  {
+    "dir": "文档/管理智能文档内容",
+    "file": "更新内容块",
+    "url": "/document/path/101624"
+  },
+  {
+    "dir": "文档/管理智能文档内容",
+    "file": "删除内容块",
+    "url": "/document/path/101625"
+  },
+  {
+    "dir": "文档/管理智能文档内容",
+    "file": "获取内容块列表",
+    "url": "/document/path/101626"
+  },
+  {
+    "dir": "文档/管理智能文档内容",
+    "file": "导出内容块",
+    "url": "/document/path/101627"
+  },
+  {
+    "dir": "文档/管理智能文档内容",
+    "file": "获取数据源",
+    "url": "/document/path/101628"
+  },
+  {
+    "dir": "文档/管理智能文档内容",
+    "file": "添加数据表",
+    "url": "/document/path/101629"
+  },
+  {
+    "dir": "文档/管理智能文档内容",
+    "file": "删除数据表",
+    "url": "/document/path/101630"
+  },
+  {
+    "dir": "文档/管理智能文档内容",
+    "file": "更新数据表",
+    "url": "/document/path/101631"
+  },
+  {
+    "dir": "文档/管理智能文档内容",
+    "file": "发布智能文档",
+    "url": "/document/path/101616"
+  },
+  {
+    "dir": "文档/管理智能文档内容",
+    "file": "取消发布智能文档",
+    "url": "/document/path/101617"
+  },
+  {
+    "dir": "文档/管理智能文档内容",
+    "file": "修改发布页可查看范围",
+    "url": "/document/path/101618"
+  },
+  {
     "dir": "文档/设置文档权限",
     "file": "获取文档权限信息",
     "url": "/document/path/97461"
@@ -2378,6 +2488,16 @@
     "dir": "日程/回调通知",
     "file": "日程回执事件",
     "url": "/document/path/98111"
+  },
+  {
+    "dir": "待办",
+    "file": "获取待办详情",
+    "url": "/document/path/101524"
+  },
+  {
+    "dir": "待办",
+    "file": "更新待办状态",
+    "url": "/document/path/101534"
   },
   {
     "dir": "会议",

@@ -2,15 +2,10 @@
 title: "Wi-Fi-概述"
 source: "https://developer.work.weixin.qq.com/document/path/100540"
 last_update: "2024/11/20"
-crawl_date: "2026-02-17"
+crawl_date: "2026-04-15"
 ---
 
 # Wi-Fi-概述
-
-目录
-- 调用时序
-- 注意事项
-- Wi-Fi接口错误码列表
 
 支持搜索周边的 Wi-Fi，同时可以针对指定 Wi-Fi，传入密码发起连接。
 该系列接口为系统原生能力。

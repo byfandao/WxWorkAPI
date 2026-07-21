@@ -1,8 +1,8 @@
 ---
 title: "获取企业微信回调IP段"
 source: "https://developer.work.weixin.qq.com/document/path/92521"
-last_update: "2019/12/11"
-crawl_date: "2026-03-17"
+last_update: "2026/04/07"
+crawl_date: "2026-04-15"
 ---
 
 # 获取企业微信回调IP段
@@ -56,4 +56,24 @@ crawl_date: "2026-03-17"
     "errcode":42001,
     "errmsg":"access_token expired, hint: [1576065934_28_e0fae07666aa64636023c1fa7e8f49a4], from ip: 9.30.0.138, more info at https://open.work.weixin.qq.com/devtool/query?e=42001"
 }
+```
+
+    
+目前回调IP列表如下：
+
+> 仅供参考，最新IP列表以接口获取到的为准。
+
+      
+```javascript
+159.75.144.151
+112.53.2.93
+106.55.227.187
+183.47.98.227
+183.47.98.168
+113.108.92.100
+14.116.241.251
+183.47.117.101
+106.55.202.215
+106.55.201.217
+119.147.179.37
 ```

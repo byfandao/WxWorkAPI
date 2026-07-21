@@ -2,7 +2,7 @@
 title: "样式库 WeUI for Work"
 source: "https://developer.work.weixin.qq.com/document/path/90305"
 last_update: "2017/11/01"
-crawl_date: "2026-02-17"
+crawl_date: "2026-07-21"
 ---
 
 # 样式库 WeUI for Work
@@ -17,7 +17,7 @@ WeUI for Work 是基于[WeUI](https://github.com/tencent/weui) 上开发的一�
 
 该样式库目前包含表单、基础组件、操作反馈、导航相关、搜索相关、层级规范等内容。访问[https://weui.io/work](https://weui.io/work) 或微信扫码即可预览。
 
-![](https://p.qpic.cn/pic_wework/1533122241/61679e698985a17a14f8832ce0d844e871e11f8572cf15d2/0)
+![](http://p.qpic.cn/pic_wework/1533122241/61679e698985a17a14f8832ce0d844e871e11f8572cf15d2/0)
 
  
 

@@ -2,19 +2,10 @@
 title: "初始化 Wi-Fi 模块"
 source: "https://developer.work.weixin.qq.com/document/path/100541"
 last_update: "2024/11/13"
-crawl_date: "2026-02-17"
+crawl_date: "2026-04-15"
 ---
 
 # 初始化 Wi-Fi 模块
-
-目录
-- ww.startWifi([params])
-- 功能描述
-- 参数说明
-- params: Object
-- 返回说明
-- 旧版jweixin调用
-- 示例代码
 
 ## ww.startWifi([params])
 
@@ -24,7 +15,7 @@ crawl_date: "2026-02-17"
 
 初始化 Wi-Fi 模块。
 
-      
+      **
       
 ```ts
 ww.startWifi()

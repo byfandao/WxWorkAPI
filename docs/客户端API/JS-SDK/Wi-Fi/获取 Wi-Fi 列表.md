@@ -2,19 +2,10 @@
 title: "获取 Wi-Fi 列表"
 source: "https://developer.work.weixin.qq.com/document/path/100544"
 last_update: "2024/11/13"
-crawl_date: "2026-02-17"
+crawl_date: "2026-04-15"
 ---
 
 # 获取 Wi-Fi 列表
-
-目录
-- ww.getWifiList([params])
-- 功能描述
-- 参数说明
-- params: Object
-- 返回说明
-- 旧版jweixin调用
-- 示例代码
 
 ## ww.getWifiList([params])
 
@@ -24,7 +15,7 @@ crawl_date: "2026-02-17"
 
 获取 Wi-Fi 列表。
 
-      
+      **
       
 ```ts
 ww.getWifiList()
