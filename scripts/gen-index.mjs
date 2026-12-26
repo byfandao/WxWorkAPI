@@ -1,13 +1,16 @@
 #!/usr/bin/env node
 /**
  * 生成 docs/INDEX.md 目录索引
- * 从 _meta/nav-*.json 读取导航结构，生成大模型友好的目录树
+ * 从 _meta/nav-*.json 读取全站 5 大开发者场景导航结构 + 扫描帮助中心中文文档树，
+ * 自动跳过任何本地私有的 `实测经验-*.md` 与 `_EXTRA-*.md`。
  */
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'fs';
-import { join } from 'path';
+import { dirname, join } from 'path';
+import { fileURLToPath } from 'url';
 
-const META_DIR = join(import.meta.dirname, '..', '_meta');
-const DOCS_DIR = join(import.meta.dirname, '..', 'docs');
+const __dirname = dirname(fileURLToPath(import.meta.url));
+const META_DIR = join(__dirname, '..', '_meta');
+const DOCS_DIR = join(__dirname, '..', 'docs');
 
 function loadNav(file) {
   const p = join(META_DIR, file);
@@ -19,17 +22,22 @@ function safeName(name) {
   return name.replace(/[<>:"/\\|?*]/g, '_').replace(/\s+/g, ' ').trim();
 }
 
+function isLocalPrivateDoc(fileName) {
+  return fileName.startsWith('实测经验-') || fileName.startsWith('_EXTRA-');
+}
+
 function buildTree(items, category) {
   const tree = {};
   for (const item of items) {
-    const parts = item.dir ? item.dir.split('/') : [];
+    const parts = item.dir ? item.dir.split('/').map(safeName).filter(Boolean) : [];
     let node = tree;
     for (const p of parts) {
       if (!node[p]) node[p] = {};
       node = node[p];
     }
     const fileName = safeName(item.file) + '.md';
-    const filePath = [category, ...parts, fileName].join('/');
+    if (isLocalPrivateDoc(fileName)) continue;
+    const filePath = [safeName(category), ...parts, fileName].join('/');
     if (!node.__files) node.__files = [];
     node.__files.push({ name: item.file, path: filePath });
   }
@@ -38,7 +46,7 @@ function buildTree(items, category) {
 
 function renderTree(tree, indent = '') {
   let md = '';
-  const dirs = Object.keys(tree).filter(k => k !== '__files').sort();
+  const dirs = Object.keys(tree).filter(k => k !== '__files').sort((a, b) => a.localeCompare(b, 'zh-CN'));
   const files = tree.__files || [];
 
   for (const file of files) {
@@ -59,7 +67,7 @@ function walkMdRelative(root, prefix = '') {
     const rel = prefix ? `${prefix}/${entry.name}` : entry.name;
     if (entry.isDirectory()) {
       files.push(...walkMdRelative(root, rel));
-    } else if (entry.name.endsWith('.md')) {
+    } else if (entry.name.endsWith('.md') && !isLocalPrivateDoc(entry.name)) {
       files.push(rel);
     }
   }
@@ -88,8 +96,8 @@ function buildTreeFromFiles(files, prefix) {
 function main() {
   const now = new Date().toISOString().split('T')[0];
   let md = `# 企业微信 API 文档索引\n\n`;
-  md += `> 自动生成于 ${now}，共计 0 个文档页面\n\n`;
-  md += `> 本索引按官方导航目录结构组织，含开发者文档 + 帮助中心，便于 AI/LLM 快速定位目标文档\n\n`;
+  md += `> 自动生成于 ${now}，共计 __TOTAL_DOCS__ 个文档页面\n\n`;
+  md += `> 本索引按企业微信官方导航目录结构组织，覆盖开发者中心（企业自建应用开发 + 智能机器人开发，含 CLI/MCP）与帮助中心 18 大中文分类，便于 AI/LLM 快速定位目标文档。\n\n`;
 
   const categories = [
     { name: '快速入门', file: 'nav-other.json', key: '快速入门' },
@@ -98,23 +106,27 @@ function main() {
     { name: '工具与资源', file: 'nav-other.json', key: '工具与资源' },
     { name: '附录', file: 'nav-other.json', key: '附录' },
     { name: '更新日志', file: 'nav-other.json', key: '更新日志' },
-    { name: '联系我们', file: 'nav-other.json', key: '联系我们' },
+    { name: '智能机器人开发', file: 'nav-robot.json' },
+    { name: '第三方应用开发', file: 'nav-thirdparty.json' },
+    { name: '服务商代开发', file: 'nav-customized.json' },
+    { name: '智能硬件开发', file: 'nav-hardware.json' },
   ];
+
+  const otherJsonPath = join(META_DIR, 'nav-other.json');
+  const otherObj = existsSync(otherJsonPath) ? JSON.parse(readFileSync(otherJsonPath, 'utf-8')) : {};
+  for (const extraKey of Object.keys(otherObj)) {
+    if (!categories.some(c => c.key === extraKey)) {
+      categories.push({ name: extraKey, file: 'nav-other.json', key: extraKey });
+    }
+  }
 
   let totalCount = 0;
   for (const cat of categories) {
-    let items;
-    if (cat.key) {
-      const all = JSON.parse(readFileSync(join(META_DIR, cat.file), 'utf-8'));
-      items = all[cat.key] || [];
-    } else {
-      items = loadNav(cat.file);
-    }
+    const items = cat.key ? (otherObj[cat.key] || []) : loadNav(cat.file);
+    if (items.length === 0) continue;
     totalCount += items.length;
-    const sectionName = cat.name;
-    const prefix = cat.name;
-    const tree = buildTree(items, prefix);
-    md += `## ${sectionName}（${items.length} 篇）\n\n`;
+    const tree = buildTree(items, cat.name);
+    md += `## ${cat.name}（${items.length} 篇）\n\n`;
     md += renderTree(tree);
     md += '\n';
   }
@@ -139,8 +151,7 @@ function main() {
     }
   }
 
-  // 更新总数
-  md = md.replace('0 个', `${totalCount} 个`);
+  md = md.replace('__TOTAL_DOCS__', String(totalCount));
 
   writeFileSync(join(DOCS_DIR, 'INDEX.md'), md, 'utf-8');
   console.log(`INDEX.md generated: ${totalCount} docs`);

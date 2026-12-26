@@ -1,0 +1,500 @@
+[
+  {
+    "dir": "快速入门",
+    "file": "概述",
+    "url": "/document/path/101785",
+    "doc_id": 61964
+  },
+  {
+    "dir": "开发指南",
+    "file": "开发前必读",
+    "url": "/document/path/101805",
+    "doc_id": 62131
+  },
+  {
+    "dir": "开发指南",
+    "file": "基本概念",
+    "url": "/document/path/101806",
+    "doc_id": 62132
+  },
+  {
+    "dir": "消息接收与发送",
+    "file": "概述",
+    "url": "/document/path/101830",
+    "doc_id": 62153
+  },
+  {
+    "dir": "消息接收与发送/使用长连接",
+    "file": "概述",
+    "url": "/document/path/101833",
+    "doc_id": 62154
+  },
+  {
+    "dir": "消息接收与发送/使用长连接",
+    "file": "接收消息",
+    "url": "/document/path/101834",
+    "doc_id": 62155
+  },
+  {
+    "dir": "消息接收与发送/使用长连接",
+    "file": "接收事件",
+    "url": "/document/path/101835",
+    "doc_id": 62156
+  },
+  {
+    "dir": "消息接收与发送/使用长连接",
+    "file": "回复消息",
+    "url": "/document/path/101836",
+    "doc_id": 62157
+  },
+  {
+    "dir": "消息接收与发送/使用长连接",
+    "file": "主动推送消息",
+    "url": "/document/path/101837",
+    "doc_id": 62158
+  },
+  {
+    "dir": "消息接收与发送/使用长连接",
+    "file": "上传临时素材",
+    "url": "/document/path/101838",
+    "doc_id": 62159
+  },
+  {
+    "dir": "消息接收与发送/使用长连接",
+    "file": "模板卡片类型",
+    "url": "/document/path/101839",
+    "doc_id": 62160
+  },
+  {
+    "dir": "消息接收与发送/使用长连接",
+    "file": "智能助理调用智能机器人",
+    "url": "/document/path/101903",
+    "doc_id": 62775
+  },
+  {
+    "dir": "消息接收与发送/使用URL回调",
+    "file": "概述",
+    "url": "/document/path/101840",
+    "doc_id": 62161
+  },
+  {
+    "dir": "消息接收与发送/使用URL回调",
+    "file": "加解密方案",
+    "url": "/document/path/101841",
+    "doc_id": 62162
+  },
+  {
+    "dir": "消息接收与发送/使用URL回调",
+    "file": "接收消息",
+    "url": "/document/path/101842",
+    "doc_id": 62163
+  },
+  {
+    "dir": "消息接收与发送/使用URL回调",
+    "file": "接收事件",
+    "url": "/document/path/101843",
+    "doc_id": 62164
+  },
+  {
+    "dir": "消息接收与发送/使用URL回调",
+    "file": "被动回复消息",
+    "url": "/document/path/101844",
+    "doc_id": 62165
+  },
+  {
+    "dir": "消息接收与发送/使用URL回调",
+    "file": "主动回复消息",
+    "url": "/document/path/101845",
+    "doc_id": 62166
+  },
+  {
+    "dir": "消息接收与发送/使用URL回调",
+    "file": "模板卡片类型",
+    "url": "/document/path/101846",
+    "doc_id": 62167
+  },
+  {
+    "dir": "消息接收与发送/使用URL回调",
+    "file": "智能助理调用智能机器人",
+    "url": "/document/path/101904",
+    "doc_id": 62776
+  },
+  {
+    "dir": "频道接收与发送（灰度中）",
+    "file": "概述",
+    "url": "/document/path/101906",
+    "doc_id": 62806
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用长连接",
+    "file": "概述",
+    "url": "/document/path/101956",
+    "doc_id": 62989
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用长连接",
+    "file": "接收事件",
+    "url": "/document/path/101957",
+    "doc_id": 62992
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用长连接",
+    "file": "获取被@的内容",
+    "url": "/document/path/101962",
+    "doc_id": 63043
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用长连接",
+    "file": "回复被@的内容",
+    "url": "/document/path/101963",
+    "doc_id": 63044
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用长连接",
+    "file": "获取全部内容",
+    "url": "/document/path/101964",
+    "doc_id": 63045
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用长连接",
+    "file": "搜索内容",
+    "url": "/document/path/101966",
+    "doc_id": 63047
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用长连接",
+    "file": "主动发内容",
+    "url": "/document/path/101967",
+    "doc_id": 63048
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用长连接",
+    "file": "管理频道",
+    "url": "/document/path/101968",
+    "doc_id": 63049
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用长连接",
+    "file": "上传临时素材",
+    "url": "/document/path/101970",
+    "doc_id": 62159
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用长连接",
+    "file": "获取聊天记录内容",
+    "url": "/document/path/101965",
+    "doc_id": 63046
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用长连接",
+    "file": "停止\"群聊通道\"的同步",
+    "url": "/document/path/101969",
+    "doc_id": 63050
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用URL回调",
+    "file": "概述",
+    "url": "/document/path/101908",
+    "doc_id": 62807
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用URL回调",
+    "file": "加解密方案",
+    "url": "/document/path/101909",
+    "doc_id": 62162
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用URL回调",
+    "file": "获取调用凭证",
+    "url": "/document/path/101910",
+    "doc_id": 62616
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用URL回调",
+    "file": "接收事件",
+    "url": "/document/path/101918",
+    "doc_id": 62610
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用URL回调",
+    "file": "获取被@的内容",
+    "url": "/document/path/101913",
+    "doc_id": 62733
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用URL回调",
+    "file": "回复被@的内容",
+    "url": "/document/path/101915",
+    "doc_id": 62734
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用URL回调",
+    "file": "获取全部内容",
+    "url": "/document/path/101922",
+    "doc_id": 62815
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用URL回调",
+    "file": "搜索内容",
+    "url": "/document/path/101923",
+    "doc_id": 62816
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用URL回调",
+    "file": "主动发内容",
+    "url": "/document/path/101924",
+    "doc_id": 62818
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用URL回调",
+    "file": "管理频道",
+    "url": "/document/path/101925",
+    "doc_id": 62819
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用URL回调",
+    "file": "上传临时素材",
+    "url": "/document/path/101917",
+    "doc_id": 62615
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用URL回调",
+    "file": "获取聊天记录内容",
+    "url": "/document/path/101959",
+    "doc_id": 63032
+  },
+  {
+    "dir": "频道接收与发送（灰度中）/使用URL回调",
+    "file": "停止\"群聊通道\"的同步",
+    "url": "/document/path/101948",
+    "doc_id": 62914
+  },
+  {
+    "dir": "CLI",
+    "file": "概述",
+    "url": "/document/path/101750",
+    "doc_id": 61944
+  },
+  {
+    "dir": "CLI",
+    "file": "消息",
+    "url": "/document/path/101751",
+    "doc_id": 61945
+  },
+  {
+    "dir": "CLI",
+    "file": "邮件",
+    "url": "/document/path/101757",
+    "doc_id": 61951
+  },
+  {
+    "dir": "CLI",
+    "file": "文档",
+    "url": "/document/path/101849",
+    "doc_id": 62199
+  },
+  {
+    "dir": "CLI",
+    "file": "表格",
+    "url": "/document/path/101850",
+    "doc_id": 62200
+  },
+  {
+    "dir": "CLI",
+    "file": "智能表格",
+    "url": "/document/path/101851",
+    "doc_id": 62201
+  },
+  {
+    "dir": "CLI",
+    "file": "PPT",
+    "url": "/document/path/101902",
+    "doc_id": 62762
+  },
+  {
+    "dir": "CLI",
+    "file": "智能文档",
+    "url": "/document/path/101852",
+    "doc_id": 62202
+  },
+  {
+    "dir": "CLI",
+    "file": "待办",
+    "url": "/document/path/101755",
+    "doc_id": 61949
+  },
+  {
+    "dir": "CLI",
+    "file": "日程",
+    "url": "/document/path/101753",
+    "doc_id": 61947
+  },
+  {
+    "dir": "CLI",
+    "file": "会议",
+    "url": "/document/path/101754",
+    "doc_id": 61948
+  },
+  {
+    "dir": "CLI",
+    "file": "微盘",
+    "url": "/document/path/101756",
+    "doc_id": 61950
+  },
+  {
+    "dir": "CLI",
+    "file": "通讯录",
+    "url": "/document/path/101758",
+    "doc_id": 61952
+  },
+  {
+    "dir": "CLI",
+    "file": "素材",
+    "url": "/document/path/101772",
+    "doc_id": 61963
+  },
+  {
+    "dir": "MCP",
+    "file": "概述",
+    "url": "/document/path/101763",
+    "doc_id": 61954
+  },
+  {
+    "dir": "MCP",
+    "file": "消息",
+    "url": "/document/path/101764",
+    "doc_id": 61955
+  },
+  {
+    "dir": "MCP",
+    "file": "邮件",
+    "url": "/document/path/101770",
+    "doc_id": 61961
+  },
+  {
+    "dir": "MCP",
+    "file": "文档",
+    "url": "/document/path/101853",
+    "doc_id": 62203
+  },
+  {
+    "dir": "MCP",
+    "file": "表格",
+    "url": "/document/path/101854",
+    "doc_id": 62204
+  },
+  {
+    "dir": "MCP",
+    "file": "智能表格",
+    "url": "/document/path/101855",
+    "doc_id": 62205
+  },
+  {
+    "dir": "MCP",
+    "file": "PPT",
+    "url": "/document/path/101974",
+    "doc_id": 63182
+  },
+  {
+    "dir": "MCP",
+    "file": "智能文档",
+    "url": "/document/path/101856",
+    "doc_id": 62206
+  },
+  {
+    "dir": "MCP",
+    "file": "待办",
+    "url": "/document/path/101768",
+    "doc_id": 61959
+  },
+  {
+    "dir": "MCP",
+    "file": "日程",
+    "url": "/document/path/101766",
+    "doc_id": 61957
+  },
+  {
+    "dir": "MCP",
+    "file": "会议",
+    "url": "/document/path/101767",
+    "doc_id": 61958
+  },
+  {
+    "dir": "MCP",
+    "file": "微盘",
+    "url": "/document/path/101769",
+    "doc_id": 61960
+  },
+  {
+    "dir": "MCP",
+    "file": "通讯录",
+    "url": "/document/path/101771",
+    "doc_id": 61962
+  },
+  {
+    "dir": "工具与资源",
+    "file": "开发者工具",
+    "url": "/document/path/101773",
+    "doc_id": 12222
+  },
+  {
+    "dir": "工具与资源",
+    "file": "样式库 WeUI for Work",
+    "url": "/document/path/101774",
+    "doc_id": 12146
+  },
+  {
+    "dir": "工具与资源",
+    "file": "设计资源下载",
+    "url": "/document/path/101775",
+    "doc_id": 11184
+  },
+  {
+    "dir": "工具与资源",
+    "file": "加解密库下载与返回码",
+    "url": "/document/path/101776",
+    "doc_id": 10128
+  },
+  {
+    "dir": "工具与资源",
+    "file": "接口代码参考示例",
+    "url": "/document/path/101777",
+    "doc_id": 10520
+  },
+  {
+    "dir": "附录",
+    "file": "加解密方案说明",
+    "url": "/document/path/101778",
+    "doc_id": 12976
+  },
+  {
+    "dir": "附录",
+    "file": "访问频率限制",
+    "url": "/document/path/101779",
+    "doc_id": 10785
+  },
+  {
+    "dir": "附录",
+    "file": "全局错误码",
+    "url": "/document/path/101780",
+    "doc_id": 10649
+  },
+  {
+    "dir": "附录",
+    "file": "企业规模与行业信息",
+    "url": "/document/path/101781",
+    "doc_id": 13258
+  },
+  {
+    "dir": "附录",
+    "file": "常见问题 - FAQ",
+    "url": "/document/path/101782",
+    "doc_id": 12067
+  },
+  {
+    "dir": "更新日志",
+    "file": "更新日志",
+    "url": "/document/path/101783",
+    "doc_id": 11303
+  }
+]

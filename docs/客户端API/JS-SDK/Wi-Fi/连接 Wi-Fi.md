@@ -2,7 +2,7 @@
 title: "连接 Wi-Fi"
 source: "https://developer.work.weixin.qq.com/document/path/100543"
 last_update: "2024/11/13"
-crawl_date: "2026-04-15"
+crawl_date: "2026-08-17"
 ---
 
 # 连接 Wi-Fi
@@ -15,8 +15,8 @@ crawl_date: "2026-04-15"
 
 连接 Wi-Fi。
 
-      **
-      
+**
+
 ```ts
 ww.connectWifi({
   SSID: 'vincenthome',
@@ -25,7 +25,6 @@ ww.connectWifi({
 })
 ```
 
-    
 ### 参数说明
 
 #### params: Object
@@ -53,7 +52,6 @@ ww.connectWifi({
 
 ### 示例代码
 
-      
 ```javascript
 wx.connectWifi({
   SSID: 'vincenthome',  // 设备SSID

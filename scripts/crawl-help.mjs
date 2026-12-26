@@ -253,6 +253,8 @@ async function runPool(tasks, context, concurrency) {
   const pages = [];
   for (let i = 0; i < concurrency; i++) {
     pages.push(await context.newPage());
+    const page_ = pages[pages.length - 1];
+    await page_.setViewportSize({ width: 1440, height: 900 });
   }
 
   let consecutiveFails = 0;

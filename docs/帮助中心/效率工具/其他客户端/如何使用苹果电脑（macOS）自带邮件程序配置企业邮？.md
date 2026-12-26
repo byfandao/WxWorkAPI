@@ -1,16 +1,16 @@
 ---
 title: "如何使用苹果电脑（macOS）自带邮件程序配置企业邮？"
 source: "https://open.work.weixin.qq.com/help2/pc/19870"
-crawl_date: "2026-03-26"
+crawl_date: "2026-12-26"
 ---
 
 # 如何使用苹果电脑（macOS）自带邮件程序配置企业邮？
 
-### [](https://open.work.weixin.qq.com)一、什么是Mac邮件程序?
+### 一、什么是Mac邮件程序?
 
 Mac邮件程序是指内置在MacBook/MacBook Pro/MacBook Air/iMac(这些设备这里统称为Mac)中的邮件应用程序Mail，方便用户在本地管理服务器上的电子邮件。
 
-### [](https://open.work.weixin.qq.com)二、如何在苹果电脑邮件程序中配置企业邮?
+### 二、如何在苹果电脑邮件程序中配置企业邮?
 
 下面向大家介绍如何使用Mac上的邮件程序Mail配置企业邮账户 ，这里以macbook(版本：OS10)为例:
 1、在Mac打开邮件程序，左上角点击【邮件->添加账户】
@@ -30,6 +30,15 @@ Mac邮件程序是指内置在MacBook/MacBook Pro/MacBook Air/iMac(这些设备�
 账户类型：POP
 接收邮件服务器：pop.exmail.qq.com ，使用SSL，端口号995
 发送邮件服务器：smtp.exmail.qq.com ，使用SSL，端口号465
+
+**若企业开启了信创，需使用信创配置参数**
+POP3/SMTP协议
+接收邮件服务器：xcpop.exmail.qq.com ，使用SSL，端口号995
+发送邮件服务器：xcsmtp.exmail.qq.com ，使用SSL，端口号465
+
+IMAP协议/SMTP协议
+接收邮件服务器：xcimap.exmail.qq.com ，使用SSL，端口号993
+发送邮件服务器：xcsmtp.exmail.qq.com ，使用SSL，端口号465
 
 4、完成并收取邮件。
 ![](https://wework.qpic.cn/wwpic/817499_f7CLgTZGS8O2K5g_1678332271/0)

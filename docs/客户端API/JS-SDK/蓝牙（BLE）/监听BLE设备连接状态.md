@@ -2,7 +2,7 @@
 title: "监听BLE设备连接状态"
 source: "https://developer.work.weixin.qq.com/document/path/100560"
 last_update: "2024/11/13"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # 监听BLE设备连接状态
@@ -15,15 +15,14 @@ crawl_date: "2026-02-17"
 
 监听低功耗蓝牙连接状态的改变事件，包括开发者主动连接或断开连接，设备丢失，连接异常断开等等。
 
-      **
-      
+**
+
 ```ts
 ww.onBLEConnectionStateChange(function(event) {
   console.log(event)
 })
 ```
 
-    
 ### 参数说明
 
 #### callback: Function
@@ -41,7 +40,6 @@ ww.onBLEConnectionStateChange(function(event) {
 
 ### 示例代码
 
-      
 ```javascript
 wx.onBLEConnectionStateChange(function(res) {
   // 该方法回调中可以用于处理连接意外断开等异常情况

@@ -1,7 +1,7 @@
 ---
 title: "企业微信服务器域名和IP列表"
 source: "https://open.work.weixin.qq.com/help2/pc/19717"
-crawl_date: "2026-03-26"
+crawl_date: "2026-12-26"
 ---
 
 # 企业微信服务器域名和IP列表
@@ -13,5 +13,5 @@ crawl_date: "2026-03-26"
 支持在管理后台订阅域名/IP变更提醒，当企业微信域名/IP发生变更时，将通过「企业微信团队」通知成员。
 
 操作路径：【管理后台->我的企业->设置->域名/IP->查看->订阅变更提醒->添加成员】
-![](https://wework.qpic.cn/wwpic3az/189663_OVmtO1n3QJKsXZ7_1773899742/0)
-![](https://wework.qpic.cn/wwpic3az/906335_99oVg0LcQ9KwZ3e_1773899955/0)
+![](https://wework.qpic.cn/wwpic3az/431572_SwjKJl8OSSO0HK4_1792118237/0)
+![](https://wework.qpic.cn/wwpic3az/29163_sP71gPEJQq2nON6_1792118240/0)

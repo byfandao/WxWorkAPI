@@ -1,26 +1,26 @@
 ---
 title: "境外企业WeCom认证线上填写指引"
 source: "https://open.work.weixin.qq.com/help2/pc/20581"
-crawl_date: "2026-03-26"
+crawl_date: "2026-12-26"
 ---
 
 # 境外企业WeCom认证线上填写指引
 
-### [](https://open.work.weixin.qq.com)一、申请入口
+### 一、申请入口
 
-超级管理员在【管理后台->我的企业->企业信息->前往认证->开始认证】，在【选择你的企业规模进行】页面下方找到WeCom认证的申请入口，点击【申请WeCom认证】，可开始申请认证。
+超级管理员在【管理后台->我的企业->企业信息->前往认证->前往认证】，在【选择你的企业规模进行】页面下方找到WeCom认证的申请入口，点击【申请WeCom认证】，可开始申请认证。
 
-注意：**当前暂不支持手机移动端的填写流程。**  
+注意：**当前暂不支持手机移动端的填写流程。** 
 ![](https://wework.qpic.cn/wwpic3az/965218_dQbwh_ZlSVy4-Fl_1753348891/0)
 ![](https://wework.qpic.cn/wwpic3az/51386_LVckAGuaTcKMgEe_1753348911/0)
 ![](https://wework.qpic.cn/wwpic3az/339646_W_9lVf2dTOSxyZL_1773048110/0)
 ![](https://wework.qpic.cn/wwpic3az/22085_tj24k9pcQz-RuLu_1753349291/0)
 
-### [](https://open.work.weixin.qq.com)二、查阅认证需准备的资料
+### 二、查阅认证需准备的资料
 
 ![](https://wework.qpic.cn/wwpic3az/116214_D-O8kfrgTHG1uWl_1753349378/0)
 
-### [](https://open.work.weixin.qq.com)三、选择认证类型及填写资料
+### 三、选择认证类型及填写资料
 
 **选择认证类型：**企业/非企业
 **填写企业资质信息：**填写企业全称、注册号、注册地址，并上传《企业注册证》及《商业许可证书》
@@ -29,7 +29,7 @@ crawl_date: "2026-03-26"
 ![](https://wework.qpic.cn/wwpic3az/254236_21mk0rZ0S120OC6_1753349746/0)
 ![](https://wework.qpic.cn/wwpic3az/220692_vb1Kh0_fSCqVJ6U_1753349754/0)
 
-### [](https://open.work.weixin.qq.com)四、确认企业简称
+### 四、确认企业简称
 
 企业简称，即企业的简短、缩略名称，会展示在员工对外名片、企业信息页等多处。如：王青青@唐云科技。
 支持以下三种命名方式：
@@ -40,7 +40,7 @@ crawl_date: "2026-03-26"
 详细企业简称命名方式，可在[企业简称命名指引](https://open.work.weixin.qq.com/help2/pc/14643)查看。
 ![](https://wework.qpic.cn/wwpic3az/851311_jNFNAuDQTgi1kvj_1753349960/0)
 
-### [](https://open.work.weixin.qq.com)五、提交并支付
+### 五、提交并支付
 
 WeCom认证的审核是委托第三方审核公司来履行的，对企业提交资料的真实性进行甄别和校验。因此申请企业微信认证时需收取一笔审核服务费用，作为认证审核服务的成本。
 **1）WeCom认证审核费用**：人民币700元/次（约99美元）。
@@ -53,7 +53,7 @@ SWIFT CODE: CMBCCNBS
 Account  Name:  ShenZhen  Tencent  Computer  Systems  Ltd.
 ![](https://wework.qpic.cn/wwpic3az/715028_UtbPNZfWQBqpxk9_1753350351/0)
 
-### [](https://open.work.weixin.qq.com)六、认证审核及申请发票
+### 六、认证审核及申请发票
 
 **认证审核：**用户完成认证审核服务费用支付后，将会将该账号认证申请派发给第三方审核公司进行安全、严格的真实性认证。用户可在认证记录及认证详情中，查看审核状态及订单详情。在审核过程中，如有疑问可咨询客服或联系对应的审核机构。
 **审核时长：**若提交的认证资料准确无误，审核流程通常3-5个工作日即可完成。审核时长一般不超过10-15个工作日，将会通过「管理企业」消息、电话、邮箱等方式，告知用户审核结果。

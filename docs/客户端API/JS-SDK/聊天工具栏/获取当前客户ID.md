@@ -2,7 +2,7 @@
 title: "获取当前客户ID"
 source: "https://developer.work.weixin.qq.com/document/path/100746"
 last_update: "2025/11/17"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # 获取当前客户ID
@@ -15,20 +15,18 @@ crawl_date: "2026-02-17"
 
 获取当前外部联系人 userId。
 
-      **
-      
+**
+
 ```ts
 ww.getCurExternalContact()
 ```
 
-    
 ### 使用限制
 
 - 本接口必须使用应用身份进行注册
 - 「营销获客」应用只能获取到该应用带来的客户
 - 不同的入口对应用及用户有相应的限制，目前支持的入口有联系人详情页、外部单聊工具栏
 
-        
 | getContext 接口返回的 entry 值 | 自建应用 | 第三方应用 | 用户 | 支持的最低版本 |
 | --- | --- | --- | --- | --- |
 | contact_profile | 客户联系功能权限 | 需有“企业客户权限->客户基础信息”权限 | 配置了客户联系功能 | 企业微信 2.5.8 |
@@ -58,7 +56,6 @@ ww.getCurExternalContact()
 
 ### 错误信息
 
-        
 | errMsg | 说明 |
 | --- | --- |
 | getCurExternalContact:ok | 执行成功 |
@@ -69,7 +66,6 @@ ww.getCurExternalContact()
 
 ### 示例代码
 
-      
 ```javascript
 wx.invoke('getCurExternalContact', {
         }, function(res){

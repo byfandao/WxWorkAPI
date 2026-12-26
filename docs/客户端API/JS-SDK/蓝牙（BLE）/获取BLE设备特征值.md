@@ -2,7 +2,7 @@
 title: "获取BLE设备特征值"
 source: "https://developer.work.weixin.qq.com/document/path/100562"
 last_update: "2024/11/13"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # 获取BLE设备特征值
@@ -15,8 +15,8 @@ crawl_date: "2026-02-17"
 
 获取蓝牙设备某个服务中的所有 characteristic（特征值）。
 
-      **
-      
+**
+
 ```ts
 ww.getBLEDeviceCharacteristics({
   deviceId: deviceId,
@@ -24,7 +24,6 @@ ww.getBLEDeviceCharacteristics({
 })
 ```
 
-    
 ### 参数说明
 
 #### params: Object
@@ -62,7 +61,6 @@ ww.getBLEDeviceCharacteristics({
 
 ### 示例代码
 
-      
 ```javascript
 wx.getBLEDeviceCharacteristics({
   // 这里的 deviceId 需要已经通过 createBLEConnection 与对应设备建立链接

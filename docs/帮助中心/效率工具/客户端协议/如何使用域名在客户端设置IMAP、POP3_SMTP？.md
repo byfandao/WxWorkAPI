@@ -1,12 +1,12 @@
 ---
 title: "如何使用域名在客户端设置IMAP、POP3/SMTP？"
 source: "https://open.work.weixin.qq.com/help2/pc/19888"
-crawl_date: "2026-03-26"
+crawl_date: "2026-12-26"
 ---
 
 # 如何使用域名在客户端设置IMAP、POP3/SMTP？
 
-### [](https://open.work.weixin.qq.com)第一步：设置cname
+### 第一步：设置cname
 
 1、进入域名管理页面：域名管理页面是由购买域名时，域名提供商所提供的。如不清楚域名提供商，可先查询域名提供商。
 
@@ -26,7 +26,7 @@ Cname值： SMTP.域名 指向：smtp.exmail.qq.com
 示例：
 ![](https://wework.qpic.cn/wwpic/774725_U4rg8iZPTO2S_T1_1678333704/0)
 
-### [](https://open.work.weixin.qq.com)第二步：客户端设置
+### 第二步：客户端设置
 
 POP3/SMTP协议
 接收邮件服务器：pop.域名，去掉SSL，端口号110

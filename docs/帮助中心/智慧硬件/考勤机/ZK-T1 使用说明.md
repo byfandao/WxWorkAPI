@@ -1,17 +1,17 @@
 ---
 title: "ZK-T1 使用说明"
 source: "https://open.work.weixin.qq.com/help2/pc/19672"
-crawl_date: "2026-03-26"
+crawl_date: "2026-12-26"
 ---
 
 # ZK-T1 使用说明
 
-### [](https://open.work.weixin.qq.com)一、扫码查看操作视频
+### 一、扫码查看操作视频
 
 ![](https://wework.qpic.cn/wwpic/872215_oQYef-_ITX6Q7dP_1667712431/0)
 ![](https://wework.qpic.cn/wwpic/492133_8DNfDF3dRKin3BR_1667714276/0)
 
-### [](https://open.work.weixin.qq.com)二、ZK-T1考勤机联网
+### 二、ZK-T1考勤机联网
 
 下载注册企业微信，打开企业微信扫一扫考勤机上的贴纸二维码配置网络，联网前手机进行以下配置：
 1、Android手机端操作
@@ -26,7 +26,7 @@ crawl_date: "2026-03-26"
 ④打开位置开关
 ![](https://wework.qpic.cn/wwpic/276111_jS7DbulMS-OX9DF_1667712937/0)
 
-### [](https://open.work.weixin.qq.com)三、ZK-T1绑定设备
+### 三、ZK-T1绑定设备
 
 **（绑定设备需创建企业的人员或者企业设置的超级管理员或设备管理员操作）**
 1、设备配网成功后，界面将跳转至「设备详情」页，设置可用范围等信息后点击「绑定设备」。可用范围人员指允许在此台设备打卡的人员，需要在这台设备打卡的人员则添加到设备可用范围。
@@ -35,7 +35,7 @@ crawl_date: "2026-03-26"
 **若设备二维码贴纸遗失或损坏，管理员可在【企业微信工作台->企业管理->硬件管理->添加设备】路径中选择蓝牙发现或输入SN编码进行设备绑定。（SN编码在设备背面）**
 ![](https://wework.qpic.cn/wwpic/995177_dSsLAHSsRn27c2U_1667713623/0)
 
-### [](https://open.work.weixin.qq.com)四、ZK-T1录入指纹
+### 四、ZK-T1录入指纹
 
 1、管理员操作录入-在设备录入
 设置入口：【手机端->工作台->管理企业->硬件管理->设备详情>指纹信息】
@@ -49,7 +49,7 @@ crawl_date: "2026-03-26"
 
 ![](https://wework.qpic.cn/wwpic/108658_HrUqItyaRNONrsV_1667714167/0)
 
-### [](https://open.work.weixin.qq.com)五、手机端操作-管理设备
+### 五、手机端操作-管理设备
 
 绑定智慧硬件后，超级管理员和具有硬件管理权限的分级管理员，可在手机端和管理后台查看和管理设备。
 手机端设置入口：【手机端->工作台->管理企业->硬件管理】、【手机端->工作台->打卡->考勤机】
@@ -64,7 +64,7 @@ crawl_date: "2026-03-26"
 移除此设备
 移除后，设备将会与企业解绑，设备内的成员身份信息将被抹除，但不影响使用企业内其他包含身份信息的硬件。
 
-### [](https://open.work.weixin.qq.com)六、产品安装方式
+### 六、产品安装方式
 
 桌面安装使用图示![](https://wework.qpic.cn/wwpic/269399_cQXLHRsoTSmbXVh_1667712158/0)
 挂墙安装图示![](https://wework.qpic.cn/wwpic/339454_fvzCLP8-S12Ws-w_1667712171/0)
@@ -76,7 +76,7 @@ crawl_date: "2026-03-26"
 6、最后先将电源线插入设备，再将设备推入后盖，锁紧设备上下面的螺丝即可。
 ![](https://wework.qpic.cn/wwpic/896340_76OiqZHGSqCicbu_1667712374/0)
 
-### [](https://open.work.weixin.qq.com)七、常见问题
+### 七、常见问题
 
 1、为什么操作打卡后，没有原始打卡记录。
 请确认是否有关闭打卡应用，若关闭打卡应用可重新开启，但历史打卡记录不会重传。

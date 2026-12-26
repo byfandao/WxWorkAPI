@@ -2,7 +2,7 @@
 title: "监听BLE设备特征值变化"
 source: "https://developer.work.weixin.qq.com/document/path/100566"
 last_update: "2024/11/13"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # 监听BLE设备特征值变化
@@ -17,15 +17,14 @@ crawl_date: "2026-02-17"
 
 必须先启用 notify 才能接收到设备推送的 notification。
 
-      **
-      
+**
+
 ```ts
 ww.onBLECharacteristicValueChange(function(event) {
   console.log(event)
 })
 ```
 
-    
 ### 参数说明
 
 #### callback: Function
@@ -45,7 +44,6 @@ ww.onBLECharacteristicValueChange(function(event) {
 
 ### 示例代码
 
-      
 ```javascript
 // ArrayBuffer转16进度字符串示例
 function ab2hex(buffer) {

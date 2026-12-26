@@ -1,12 +1,12 @@
 ---
 title: "DMARC指引"
 source: "https://open.work.weixin.qq.com/help2/pc/19819"
-crawl_date: "2026-03-26"
+crawl_date: "2026-12-26"
 ---
 
 # DMARC指引
 
-### [](https://open.work.weixin.qq.com)一、了解DMARC（Domain-based Message Authentication, Reporting & Conformance）
+### 一、了解DMARC（Domain-based Message Authentication, Reporting & Conformance）
 
 DMARC是一种基于现有的SPF和DKIM协议的可扩展电子邮件认证协议，在邮件收发双方建立了邮件反馈机制，便于邮件发送方和邮件接收方共同对域名的管理进行完善和监督。
 DMARC要求域名所有者在DNS记录中设置SPF记录和DKIM记录，并明确声明对验证失败邮件的处理策略。邮件接收方接收邮件时，首先通过DNS获取DMARC记录，再对邮件来源进行SPF验证和DKIM验证，对验证失败的邮件根据DMARC记录进行处理，并将处理结果反馈给发送方。
@@ -14,7 +14,7 @@ DMARC能够有效识别并拦截欺诈邮件和钓鱼邮件，保障用户个人
 例子：paypal.com的dmarc记录
 _dmarc.paypal.com text = “v=DMARC1\; p=reject\; rua=mailto:d@rua.agari.com\; ruf=mailto:dk@bounce.paypal.com,mailto:d@ruf.agari.com”
 
-### [](https://open.work.weixin.qq.com)二、DMARC记录中常用参数
+### 二、DMARC记录中常用参数
 
 adkim：（纯文本；可选的；默认为“r”）表明域名所有者要求使用严格的或者宽松的DKIM身份校验模式，有效值如下：
     r: relaxed mode
@@ -39,7 +39,7 @@ ruf：发送消息详细故障信息的邮件地址（逗号分隔的DMARC URI�
 sp：要求邮件接收者对所有子域使用的策略（纯文本；可选的），若缺省，则“p”指定的策略将应用到该域名和子域中。
 v：版本（纯文本；必要的）值为“DMARC1”，必须作为第一个标签。
 
-### [](https://open.work.weixin.qq.com)三、格式定义
+### 三、格式定义
 
 dmarc-uri = URI [ “!” 1*DIGIT [ “k” / “m” / “g” / “t” ] ]
 例如：“mailto:reports@example.com!50m”表示要求通过邮件发送给“Example Domain”的报告的有效载荷不超过50MB。
@@ -70,7 +70,7 @@ dmarc-rfmt = “rf= Keyword (:Keyword)”
            ; 仅用于报告格式注册
 dmarc-percent = “pct=13DIGIT”
 
-### [](https://open.work.weixin.qq.com)四、举例说明
+### 四、举例说明
 
 1、用dig命令查询DMARC记录
 % dig +short TXT _dmarc.example.com.

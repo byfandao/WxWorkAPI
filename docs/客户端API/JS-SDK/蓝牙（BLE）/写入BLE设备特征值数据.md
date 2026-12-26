@@ -2,7 +2,7 @@
 title: "写入BLE设备特征值数据"
 source: "https://developer.work.weixin.qq.com/document/path/100564"
 last_update: "2024/11/13"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # 写入BLE设备特征值数据
@@ -15,8 +15,8 @@ crawl_date: "2026-02-17"
 
 向低功耗蓝牙设备特征值中写入二进制数据。
 
-      **
-      
+**
+
 ```ts
 ww.writeBLECharacteristicValue({
   deviceId: deviceId,
@@ -26,7 +26,6 @@ ww.writeBLECharacteristicValue({
 })
 ```
 
-    
 ### 参数说明
 
 #### params: Object
@@ -63,7 +62,6 @@ ww.writeBLECharacteristicValue({
 
 ### 示例代码
 
-      
 ```javascript
 // 向蓝牙设备发送一个0x00的16进制数据
 let buffer = new ArrayBuffer(1)

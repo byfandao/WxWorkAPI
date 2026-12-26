@@ -1,21 +1,21 @@
 ---
 title: "如何将本地部署Exchange的所有邮箱访问权限授予邮箱管理员账号"
 source: "https://open.work.weixin.qq.com/help2/pc/21496"
-crawl_date: "2026-03-26"
+crawl_date: "2026-12-26"
 ---
 
 # 如何将本地部署Exchange的所有邮箱访问权限授予邮箱管理员账号
 
-### [](https://open.work.weixin.qq.com)一、什么是“邮箱访问权限”
+### 一、什么是“邮箱访问权限”
 
 “邮箱访问权限”是允许便其他用户能够打开此邮箱以及查看、添加和删除邮箱的内容的权限。
 可以通过赋予管理员邮箱此权限，实现迁移历史邮件。
 
-### [](https://open.work.weixin.qq.com)二、如何设置“邮箱访问权限”
+### 二、如何设置“邮箱访问权限”
 
 你可以通过以下两种办法设置：
 
-#### [](https://open.work.weixin.qq.com)方法一：使用Windows PowerShell向管理员授予所有用户邮箱的访问权限
+#### 方法一：使用Windows PowerShell向管理员授予所有用户邮箱的访问权限
 
 步骤 1：Windows电脑左下角搜索PowerShell，选中Windows PowerShell，右键，然后单击“以管理员身份运行”
 ![](https://wework.qpic.cn/wwpic3az/530378_siAb1quNTQqJ0oI_1733797534/0)
@@ -41,7 +41,7 @@ crawl_date: "2026-03-26"
 
 ---
 
-#### [](https://open.work.weixin.qq.com)方式二： 通过 Exchange 管理中心邮箱向管理员授予所有用户邮箱的访问权限
+#### 方式二： 通过 Exchange 管理中心邮箱向管理员授予所有用户邮箱的访问权限
 
 步骤1.在 EAC 中，导航到收件人>邮箱。
 ![](https://wework.qpic.cn/wwpic3az/330569_8ceX_piJRUe33OX_1734925602/0)

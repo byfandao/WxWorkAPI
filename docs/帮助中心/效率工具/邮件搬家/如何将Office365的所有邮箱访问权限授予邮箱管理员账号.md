@@ -1,21 +1,21 @@
 ---
 title: "如何将Office365的所有邮箱访问权限授予邮箱管理员账号"
 source: "https://open.work.weixin.qq.com/help2/pc/21495"
-crawl_date: "2026-03-26"
+crawl_date: "2026-12-26"
 ---
 
 # 如何将Office365的所有邮箱访问权限授予邮箱管理员账号
 
-### [](https://open.work.weixin.qq.com)一、什么是“邮箱访问权限”
+### 一、什么是“邮箱访问权限”
 
 “邮箱访问权限”是允许便其他用户能够打开此邮箱以及查看、添加和删除邮箱的内容的权限。
 可以通过赋予管理员邮箱此权限，实现迁移历史邮件。
 
-### [](https://open.work.weixin.qq.com)二、如何设置“邮箱访问权限”
+### 二、如何设置“邮箱访问权限”
 
 你可以通过以下两种办法设置：
 
-#### [](https://open.work.weixin.qq.com)方法一：使用Windows PowerShell向管理员授予对 Microsoft 365 中所有用户邮箱的访问权限
+#### 方法一：使用Windows PowerShell向管理员授予对 Microsoft 365 中所有用户邮箱的访问权限
 
 步骤 1：Windows电脑左下角搜索PowerShell，选中Windows PowerShell，右键，然后单击“以管理员身份运行”
 ![](https://wework.qpic.cn/wwpic3az/222857_ADd3zM_9Q_WaEWQ_1733797032/0)
@@ -36,7 +36,7 @@ crawl_date: "2026-03-26"
 注意将以下命令中的 [AdministratorAccount@contoso.com](https://open.work.weixin.qq.commailto:AdministratorAccount@contoso.com) 替换为需要你的授权管理员账号
 `Get-Mailbox -ResultSize unlimited -Filter {(RecipientTypeDetails -eq 'UserMailbox') -and (Alias -ne 'Admin')} | Add-MailboxPermission -User [AdministratorAccount@contoso.com](https://open.work.weixin.qq.commailto:AdministratorAccount@contoso.com) -AccessRights fullaccess -InheritanceType all`
 
-#### [](https://open.work.weixin.qq.com)方法二：Exchange 管理中心邮箱委派
+#### 方法二：Exchange 管理中心邮箱委派
 
 步骤1：使用管理员账号登录进入 Exchange 管理中心
 国际版 Exchange 管理中心地址

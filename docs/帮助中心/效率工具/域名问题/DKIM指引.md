@@ -1,17 +1,17 @@
 ---
 title: "DKIM指引"
 source: "https://open.work.weixin.qq.com/help2/pc/20058"
-crawl_date: "2026-03-26"
+crawl_date: "2026-12-26"
 ---
 
 # DKIM指引
 
-### [](https://open.work.weixin.qq.com)一、DKIM（DomainKeys Identified Mail）
+### 一、DKIM（DomainKeys Identified Mail）
 
 DKIM是一种防范电子邮件欺诈的验证技术，通过消息加密认证的方式对邮件发送域名进行验证。
 邮件发送方发送邮件时，利用本域私钥加密邮件生成DKIM签名，将DKIM签名及其相关信息插入邮件头。邮件接收方接收邮件时，通过DNS查询获得公钥，验证邮件DKIM签名的有效性。从而确认在邮件发送的过程中，防止邮件被恶意篡改，保证邮件内容的完整性。
 
-### [](https://open.work.weixin.qq.com)二、DKIM签名头字段参数
+### 二、DKIM签名头字段参数
 
 1、例子：
 DKIM-Signature: v=1; a=rsa-sha256; d=example.net; s=brisbane;
@@ -80,7 +80,7 @@ z= 复制的头字段（dkim-quoted-printable，可选的，默认为null）
 
 sig-z-tag-copy= hdr-name”:”qp-hdr-value
 
-### [](https://open.work.weixin.qq.com)三、DKIM DNS TXT记录
+### 三、DKIM DNS TXT记录
 
 1、例子：
 
@@ -130,7 +130,7 @@ t= 标记，表示以冒号分隔的名称列表（纯文本，可选的，默�
 
 注意：所有DKIM密钥存储在一个子域，命名为“_domainkey”。给定DKIM签名字段d=example.com，s=foo.bar，DNS查询为：“foo.bar._domainkey.example.com”。
 
-### [](https://open.work.weixin.qq.com)四、规范化算法
+### 四、规范化算法
 
 1、头部规范化算法
 （1）“simple”头部规范化算法
@@ -209,7 +209,7 @@ relaxed:
 
 D < SP> E < CRLF>
 
-### [](https://open.work.weixin.qq.com)五、签名算法
+### 五、签名算法
 
 1、签名算法的伪代码：
 
@@ -245,7 +245,7 @@ selector:“s”参数指定的selector值。
 
 注意：许多数字签名API提供RSA私钥的哈希和应用，使用原始的“sign()”。当使用这样的API时，算法的最后两个步骤可能会合并成一个调用，执行“a-hash-alg”和“sig-alg”。
 
-### [](https://open.work.weixin.qq.com)六、验证结果
+### 六、验证结果
 
 签名验证结果的三种状态：
 
@@ -255,7 +255,7 @@ selector:“s”参数指定的selector值。
 
 3、TEMPFAIL:返回一个暂时的、可恢复的错误，例如DNS查询超时
 
-### [](https://open.work.weixin.qq.com)七、签名者操作
+### 七、签名者操作
 
 签名者按下面步骤顺序执行。
 

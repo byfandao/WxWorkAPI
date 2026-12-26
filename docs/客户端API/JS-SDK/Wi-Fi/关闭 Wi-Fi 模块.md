@@ -2,7 +2,7 @@
 title: "关闭 Wi-Fi 模块"
 source: "https://developer.work.weixin.qq.com/document/path/100542"
 last_update: "2024/11/13"
-crawl_date: "2026-04-15"
+crawl_date: "2026-08-17"
 ---
 
 # 关闭 Wi-Fi 模块
@@ -15,13 +15,12 @@ crawl_date: "2026-04-15"
 
 关闭 Wi-Fi 模块。
 
-      **
-      
+**
+
 ```ts
 ww.stopWifi()
 ```
 
-    
 ### 参数说明
 
 #### params: Object
@@ -46,7 +45,6 @@ ww.stopWifi()
 
 ### 示例代码
 
-      
 ```javascript
 wx.stopWifi({
   success: function(res) {

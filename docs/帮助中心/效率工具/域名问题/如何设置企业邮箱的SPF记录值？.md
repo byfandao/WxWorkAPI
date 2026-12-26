@@ -1,17 +1,17 @@
 ---
 title: "如何设置企业邮箱的SPF记录值？"
 source: "https://open.work.weixin.qq.com/help2/pc/19817"
-crawl_date: "2026-03-26"
+crawl_date: "2026-12-26"
 ---
 
 # 如何设置企业邮箱的SPF记录值？
 
-### [](https://open.work.weixin.qq.com)一、什么是SPF？
+### 一、什么是SPF？
 
 (Sender Policy Framework) 的缩写，一种以IP地址认证电子邮件发件人身份的技术，是非常高效的垃圾邮件解决方案。
 接收邮件方会首先检查域名的SPF记录，来确定发件人的IP地址是否被包含在SPF记录里面，如果在，就认为是一封正确的邮件，否则会认为是一封伪造的邮件进行退回。
 
-### [](https://open.work.weixin.qq.com)二、如何设置企业邮箱的SPF？
+### 二、如何设置企业邮箱的SPF？
 
 SPF是通过域名的TXT记录来进行设置的。
 

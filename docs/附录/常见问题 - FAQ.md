@@ -2,7 +2,7 @@
 title: "常见问题 - FAQ"
 source: "https://developer.work.weixin.qq.com/document/path/90315"
 last_update: "2025/10/29"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # 常见问题 - FAQ
@@ -86,7 +86,6 @@ crawl_date: "2026-02-17"
 
 以企业微信的UA既包含微信的user agent，也包含企业微信的user agent。这样做的原因，是为了兼容已有的系统。
 
-        
 | 手机系统 | 示例 |
 | --- | --- |
 | iPhone | Mozilla/5.0 (iPhone; CPU iPhone OS 10_3_2 like Mac OS X) AppleWebKit/603.2.4 (KHTML, like Gecko) Mobile/14F89 wxwork/2.2.0 MicroMessenger/6.3.2 |
@@ -203,9 +202,8 @@ crawl_date: "2026-02-17"
 
 	对于硬件接口，若请求发生错误（系统错误或逻辑错误）时，返回结果新增了suggestion和interval字段，给出处理本次请求失败的建议。
 
-	**返回结果：** 
+ **返回结果：** 
 
-      
 ```javascript
 {
 		"headers": {
@@ -218,11 +216,9 @@ crawl_date: "2026-02-17"
 	}
 ```
 
-    
-	**参数说明：** 
-	
+ **参数说明：** 
+ 
 
-        
 | 参数名 | 描述 |
 | --- | --- |
 | req_id | 透传请求的req_id |

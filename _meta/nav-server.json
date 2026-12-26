@@ -2,3676 +2,4429 @@
   {
     "dir": "开发指南",
     "file": "开发前必读",
-    "url": "/document/path/90664"
+    "url": "/document/path/90664",
+    "doc_id": 14952
   },
   {
     "dir": "开发指南",
     "file": "基本概念介绍",
-    "url": "/document/path/90665"
+    "url": "/document/path/90665",
+    "doc_id": 14953
   },
   {
     "dir": "开发指南",
     "file": "获取access_token",
-    "url": "/document/path/91039"
+    "url": "/document/path/91039",
+    "doc_id": 15074
   },
   {
     "dir": "开发指南",
     "file": "回调配置",
-    "url": "/document/path/90930"
+    "url": "/document/path/90930",
+    "doc_id": 14961
   },
   {
     "dir": "开发指南",
     "file": "获取企业微信接口IP段",
-    "url": "/document/path/92520"
+    "url": "/document/path/92520",
+    "doc_id": 19995
   },
   {
     "dir": "开发指南",
     "file": "获取企业微信回调IP段",
-    "url": "/document/path/92521"
+    "url": "/document/path/92521",
+    "doc_id": 19996
   },
   {
     "dir": "账号ID",
     "file": "概述",
-    "url": "/document/path/98728"
+    "url": "/document/path/98728",
+    "doc_id": 39763
   },
   {
     "dir": "账号ID",
     "file": "自建应用与第三方应用的对接",
-    "url": "/document/path/95884"
+    "url": "/document/path/95884",
+    "doc_id": 39558
   },
   {
     "dir": "账号ID",
     "file": "自建应用与智能机器人的对接",
-    "url": "/document/path/101521"
+    "url": "/document/path/101521",
+    "doc_id": 61328
   },
   {
     "dir": "账号ID",
     "file": "tmp_external_userid的转换",
-    "url": "/document/path/98729"
+    "url": "/document/path/98729",
+    "doc_id": 46252
   },
   {
     "dir": "通讯录管理",
     "file": "概述",
-    "url": "/document/path/90193"
+    "url": "/document/path/90193",
+    "doc_id": 10016
   },
   {
     "dir": "通讯录管理/成员管理",
     "file": "成员扩展属性",
-    "url": "/document/path/100067"
+    "url": "/document/path/100067",
+    "doc_id": 54430
   },
   {
     "dir": "通讯录管理/成员管理",
     "file": "创建成员",
-    "url": "/document/path/90195"
+    "url": "/document/path/90195",
+    "doc_id": 10018
   },
   {
     "dir": "通讯录管理/成员管理",
     "file": "读取成员",
-    "url": "/document/path/90196"
+    "url": "/document/path/90196",
+    "doc_id": 10019
   },
   {
     "dir": "通讯录管理/成员管理",
     "file": "更新成员",
-    "url": "/document/path/90197"
+    "url": "/document/path/90197",
+    "doc_id": 10020
   },
   {
     "dir": "通讯录管理/成员管理",
     "file": "删除成员",
-    "url": "/document/path/90198"
+    "url": "/document/path/90198",
+    "doc_id": 10030
   },
   {
     "dir": "通讯录管理/成员管理",
     "file": "批量删除成员",
-    "url": "/document/path/90199"
+    "url": "/document/path/90199",
+    "doc_id": 10060
   },
   {
     "dir": "通讯录管理/成员管理",
     "file": "获取部门成员",
-    "url": "/document/path/90200"
+    "url": "/document/path/90200",
+    "doc_id": 10061
   },
   {
     "dir": "通讯录管理/成员管理",
     "file": "获取部门成员详情",
-    "url": "/document/path/90201"
+    "url": "/document/path/90201",
+    "doc_id": 10063
   },
   {
     "dir": "通讯录管理/成员管理",
     "file": "userid与openid互换",
-    "url": "/document/path/90202"
+    "url": "/document/path/90202",
+    "doc_id": 11279
   },
   {
     "dir": "通讯录管理/成员管理",
     "file": "登录二次验证",
-    "url": "/document/path/90203"
+    "url": "/document/path/90203",
+    "doc_id": 11378
   },
   {
     "dir": "通讯录管理/成员管理",
     "file": "邀请成员",
-    "url": "/document/path/90975"
+    "url": "/document/path/90975",
+    "doc_id": 12543
   },
   {
     "dir": "通讯录管理/成员管理",
     "file": "获取加入企业二维码",
-    "url": "/document/path/91714"
+    "url": "/document/path/91714",
+    "doc_id": 16888
   },
   {
     "dir": "通讯录管理/成员管理",
     "file": "手机号获取userid",
-    "url": "/document/path/95402"
+    "url": "/document/path/95402",
+    "doc_id": 16820
   },
   {
     "dir": "通讯录管理/成员管理",
     "file": "邮箱获取userid",
-    "url": "/document/path/95895"
+    "url": "/document/path/95895",
+    "doc_id": 39794
   },
   {
     "dir": "通讯录管理/成员管理",
     "file": "获取成员ID列表",
-    "url": "/document/path/96067"
+    "url": "/document/path/96067",
+    "doc_id": 40856
   },
   {
     "dir": "通讯录管理/部门管理",
     "file": "创建部门",
-    "url": "/document/path/90205"
+    "url": "/document/path/90205",
+    "doc_id": 10076
   },
   {
     "dir": "通讯录管理/部门管理",
     "file": "更新部门",
-    "url": "/document/path/90206"
+    "url": "/document/path/90206",
+    "doc_id": 10077
   },
   {
     "dir": "通讯录管理/部门管理",
     "file": "删除部门",
-    "url": "/document/path/90207"
+    "url": "/document/path/90207",
+    "doc_id": 10079
   },
   {
     "dir": "通讯录管理/部门管理",
     "file": "获取部门列表",
-    "url": "/document/path/90208"
+    "url": "/document/path/90208",
+    "doc_id": 10093
   },
   {
     "dir": "通讯录管理/部门管理",
     "file": "获取子部门ID列表",
-    "url": "/document/path/95350"
+    "url": "/document/path/95350",
+    "doc_id": 36259
   },
   {
     "dir": "通讯录管理/部门管理",
     "file": "获取单个部门详情",
-    "url": "/document/path/95351"
+    "url": "/document/path/95351",
+    "doc_id": 36260
   },
   {
     "dir": "通讯录管理/标签管理",
     "file": "创建标签",
-    "url": "/document/path/90210"
+    "url": "/document/path/90210",
+    "doc_id": 10915
   },
   {
     "dir": "通讯录管理/标签管理",
     "file": "更新标签名字",
-    "url": "/document/path/90211"
+    "url": "/document/path/90211",
+    "doc_id": 10919
   },
   {
     "dir": "通讯录管理/标签管理",
     "file": "删除标签",
-    "url": "/document/path/90212"
+    "url": "/document/path/90212",
+    "doc_id": 10920
   },
   {
     "dir": "通讯录管理/标签管理",
     "file": "获取标签成员",
-    "url": "/document/path/90213"
+    "url": "/document/path/90213",
+    "doc_id": 10921
   },
   {
     "dir": "通讯录管理/标签管理",
     "file": "增加标签成员",
-    "url": "/document/path/90214"
+    "url": "/document/path/90214",
+    "doc_id": 10923
   },
   {
     "dir": "通讯录管理/标签管理",
     "file": "删除标签成员",
-    "url": "/document/path/90215"
+    "url": "/document/path/90215",
+    "doc_id": 10925
   },
   {
     "dir": "通讯录管理/标签管理",
     "file": "获取标签列表",
-    "url": "/document/path/90216"
+    "url": "/document/path/90216",
+    "doc_id": 10926
   },
   {
     "dir": "通讯录管理/通讯录查看权限管理",
     "file": "创建规则",
-    "url": "/document/path/101536"
+    "url": "/document/path/101536",
+    "doc_id": 61404
   },
   {
     "dir": "通讯录管理/通讯录查看权限管理",
     "file": "读取规则列表",
-    "url": "/document/path/101537"
+    "url": "/document/path/101537",
+    "doc_id": 61405
   },
   {
     "dir": "通讯录管理/通讯录查看权限管理",
     "file": "修改规则",
-    "url": "/document/path/101539"
+    "url": "/document/path/101539",
+    "doc_id": 61407
   },
   {
     "dir": "通讯录管理/通讯录查看权限管理",
     "file": "删除规则",
-    "url": "/document/path/101540"
+    "url": "/document/path/101540",
+    "doc_id": 61408
   },
   {
     "dir": "通讯录管理/异步导入接口",
     "file": "概述",
-    "url": "/document/path/90979"
+    "url": "/document/path/90979",
+    "doc_id": 15013
   },
   {
     "dir": "通讯录管理/异步导入接口",
     "file": "增量更新成员",
-    "url": "/document/path/90980"
+    "url": "/document/path/90980",
+    "doc_id": 15014
   },
   {
     "dir": "通讯录管理/异步导入接口",
     "file": "全量覆盖成员",
-    "url": "/document/path/90981"
+    "url": "/document/path/90981",
+    "doc_id": 15015
   },
   {
     "dir": "通讯录管理/异步导入接口",
     "file": "全量覆盖部门",
-    "url": "/document/path/90982"
+    "url": "/document/path/90982",
+    "doc_id": 15016
   },
   {
     "dir": "通讯录管理/异步导入接口",
     "file": "获取异步任务结果",
-    "url": "/document/path/90983"
+    "url": "/document/path/90983",
+    "doc_id": 15017
   },
   {
     "dir": "通讯录管理/异步导出接口",
     "file": "概述",
-    "url": "/document/path/94850"
+    "url": "/document/path/94850",
+    "doc_id": 31877
   },
   {
     "dir": "通讯录管理/异步导出接口",
     "file": "导出成员",
-    "url": "/document/path/94849"
+    "url": "/document/path/94849",
+    "doc_id": 31876
   },
   {
     "dir": "通讯录管理/异步导出接口",
     "file": "导出成员详情",
-    "url": "/document/path/94851"
+    "url": "/document/path/94851",
+    "doc_id": 31880
   },
   {
     "dir": "通讯录管理/异步导出接口",
     "file": "导出部门",
-    "url": "/document/path/94852"
+    "url": "/document/path/94852",
+    "doc_id": 31882
   },
   {
     "dir": "通讯录管理/异步导出接口",
     "file": "导出标签成员",
-    "url": "/document/path/94853"
+    "url": "/document/path/94853",
+    "doc_id": 31883
   },
   {
     "dir": "通讯录管理/异步导出接口",
     "file": "获取导出结果",
-    "url": "/document/path/94854"
+    "url": "/document/path/94854",
+    "doc_id": 31884
   },
   {
     "dir": "通讯录管理/异步导出接口",
     "file": "导出任务完成通知",
-    "url": "/document/path/94946"
+    "url": "/document/path/94946",
+    "doc_id": 34052
   },
   {
     "dir": "通讯录管理/通讯录回调通知",
     "file": "概述",
-    "url": "/document/path/90967"
+    "url": "/document/path/90967",
+    "doc_id": 15002
   },
   {
     "dir": "通讯录管理/通讯录回调通知",
     "file": "成员变更通知",
-    "url": "/document/path/90970"
+    "url": "/document/path/90970",
+    "doc_id": 15004
   },
   {
     "dir": "通讯录管理/通讯录回调通知",
     "file": "部门变更通知",
-    "url": "/document/path/90971"
+    "url": "/document/path/90971",
+    "doc_id": 15005
   },
   {
     "dir": "通讯录管理/通讯录回调通知",
     "file": "标签变更通知",
-    "url": "/document/path/90972"
+    "url": "/document/path/90972",
+    "doc_id": 15006
   },
   {
     "dir": "通讯录管理/通讯录回调通知",
     "file": "异步任务完成通知",
-    "url": "/document/path/90973"
+    "url": "/document/path/90973",
+    "doc_id": 15011
   },
   {
     "dir": "通讯录管理",
     "file": "通讯录同步接口调整",
-    "url": "/document/path/96079"
+    "url": "/document/path/96079",
+    "doc_id": 40802
   },
   {
     "dir": "身份验证/网页授权登录",
     "file": "开始开发",
-    "url": "/document/path/91335"
+    "url": "/document/path/91335",
+    "doc_id": 15232
   },
   {
     "dir": "身份验证/网页授权登录",
     "file": "构造网页授权链接",
-    "url": "/document/path/91022"
+    "url": "/document/path/91022",
+    "doc_id": 15048
   },
   {
     "dir": "身份验证/网页授权登录",
     "file": "获取访问用户身份",
-    "url": "/document/path/91023"
+    "url": "/document/path/91023",
+    "doc_id": 15047
   },
   {
     "dir": "身份验证/网页授权登录",
     "file": "获取访问用户敏感信息",
-    "url": "/document/path/95833"
+    "url": "/document/path/95833",
+    "doc_id": 39323
   },
   {
     "dir": "身份验证/企业微信Web登录",
     "file": "开始开发",
-    "url": "/document/path/98151"
+    "url": "/document/path/98151",
+    "doc_id": 45751
   },
   {
     "dir": "身份验证/企业微信Web登录",
     "file": "Web登录组件",
-    "url": "/document/path/98152"
+    "url": "/document/path/98152",
+    "doc_id": 45752
   },
   {
     "dir": "身份验证/企业微信Web登录",
     "file": "获取用户登录身份",
-    "url": "/document/path/98176"
+    "url": "/document/path/98176",
+    "doc_id": 45858
   },
   {
     "dir": "身份验证/二次验证",
     "file": "概述",
-    "url": "/document/path/99519"
+    "url": "/document/path/99519",
+    "doc_id": 50769
   },
   {
     "dir": "身份验证/二次验证",
     "file": "获取用户二次验证信息",
-    "url": "/document/path/99499"
+    "url": "/document/path/99499",
+    "doc_id": 50693
   },
   {
     "dir": "身份验证/二次验证",
     "file": "登录二次验证",
-    "url": "/document/path/99521"
+    "url": "/document/path/99521",
+    "doc_id": 11378
   },
   {
     "dir": "身份验证/二次验证",
     "file": "使用二次验证",
-    "url": "/document/path/99500"
+    "url": "/document/path/99500",
+    "doc_id": 50695
   },
   {
     "dir": "企业互联",
     "file": "概述",
-    "url": "/document/path/93360"
+    "url": "/document/path/93360",
+    "doc_id": 24909
   },
   {
     "dir": "企业互联",
     "file": "获取应用共享信息",
-    "url": "/document/path/93403"
+    "url": "/document/path/93403",
+    "doc_id": 25951
   },
   {
     "dir": "企业互联",
     "file": "获取下级/下游企业的access_token",
-    "url": "/document/path/93359"
+    "url": "/document/path/93359",
+    "doc_id": 24919
   },
   {
     "dir": "企业互联",
     "file": "获取下级/下游企业小程序session",
-    "url": "/document/path/93355"
+    "url": "/document/path/93355",
+    "doc_id": 25574
   },
   {
     "dir": "上下游",
     "file": "概述",
-    "url": "/document/path/97213"
+    "url": "/document/path/97213",
+    "doc_id": 42599
   },
   {
     "dir": "上下游/基础接口",
     "file": "获取应用共享信息",
-    "url": "/document/path/95813"
+    "url": "/document/path/95813",
+    "doc_id": 25951
   },
   {
     "dir": "上下游/基础接口",
     "file": "获取下级/下游企业的access_token",
-    "url": "/document/path/95816"
+    "url": "/document/path/95816",
+    "doc_id": 24919
   },
   {
     "dir": "上下游/基础接口",
     "file": "获取下级/下游企业小程序session",
-    "url": "/document/path/95817"
+    "url": "/document/path/95817",
+    "doc_id": 25574
   },
   {
     "dir": "上下游/基础接口",
     "file": "上下游关联客户信息-已添加客户",
-    "url": "/document/path/95818"
+    "url": "/document/path/95818",
+    "doc_id": 35987
   },
   {
     "dir": "上下游/基础接口",
     "file": "上下游关联客户信息-未添加客户",
-    "url": "/document/path/97357"
+    "url": "/document/path/97357",
+    "doc_id": 43378
   },
   {
     "dir": "上下游/上下游通讯录管理",
     "file": "获取上下游信息",
-    "url": "/document/path/95820"
+    "url": "/document/path/95820",
+    "doc_id": 35438
   },
   {
     "dir": "上下游/上下游通讯录管理",
     "file": "批量导入上下游联系人",
-    "url": "/document/path/95821"
+    "url": "/document/path/95821",
+    "doc_id": 38752
   },
   {
     "dir": "上下游/上下游通讯录管理",
     "file": "获取异步任务结果",
-    "url": "/document/path/95823"
+    "url": "/document/path/95823",
+    "doc_id": 38785
   },
   {
     "dir": "上下游/上下游通讯录管理",
     "file": "移除企业",
-    "url": "/document/path/95822"
+    "url": "/document/path/95822",
+    "doc_id": 38769
   },
   {
     "dir": "上下游/上下游通讯录管理",
     "file": "查询成员自定义id",
-    "url": "/document/path/97441"
+    "url": "/document/path/97441",
+    "doc_id": 43913
   },
   {
     "dir": "上下游/上下游通讯录管理",
     "file": "获取下级企业加入的上下游",
-    "url": "/document/path/97442"
+    "url": "/document/path/97442",
+    "doc_id": 43918
   },
   {
     "dir": "上下游/上下游规则",
     "file": "获取对接规则id列表",
-    "url": "/document/path/95631"
+    "url": "/document/path/95631",
+    "doc_id": 38131
   },
   {
     "dir": "上下游/上下游规则",
     "file": "删除对接规则",
-    "url": "/document/path/95632"
+    "url": "/document/path/95632",
+    "doc_id": 38133
   },
   {
     "dir": "上下游/上下游规则",
     "file": "获取对接规则详情",
-    "url": "/document/path/95633"
+    "url": "/document/path/95633",
+    "doc_id": 38134
   },
   {
     "dir": "上下游/上下游规则",
     "file": "新增对接规则",
-    "url": "/document/path/95634"
+    "url": "/document/path/95634",
+    "doc_id": 38135
   },
   {
     "dir": "上下游/上下游规则",
     "file": "更新对接规则",
-    "url": "/document/path/95635"
+    "url": "/document/path/95635",
+    "doc_id": 38136
   },
   {
     "dir": "上下游/回调事件",
     "file": "概述",
-    "url": "/document/path/95794"
+    "url": "/document/path/95794",
+    "doc_id": 39114
   },
   {
     "dir": "上下游/回调事件",
     "file": "上下游变更回调",
-    "url": "/document/path/95796"
+    "url": "/document/path/95796",
+    "doc_id": 38768
   },
   {
     "dir": "上下游/回调事件",
     "file": "异步任务完成通知",
-    "url": "/document/path/95797"
+    "url": "/document/path/95797",
+    "doc_id": 38773
   },
   {
     "dir": "安全管理",
     "file": "文件防泄漏",
-    "url": "/document/path/98079"
+    "url": "/document/path/98079",
+    "doc_id": 45230
   },
   {
     "dir": "安全管理",
     "file": "设备管理",
-    "url": "/document/path/98920"
+    "url": "/document/path/98920",
+    "doc_id": 47801
   },
   {
     "dir": "安全管理",
     "file": "截屏/录屏管理",
-    "url": "/document/path/100128"
+    "url": "/document/path/100128",
+    "doc_id": 55153
   },
   {
     "dir": "安全管理/高级功能账号管理",
     "file": "分配高级功能账号",
-    "url": "/document/path/99503"
+    "url": "/document/path/99503",
+    "doc_id": 50728
   },
   {
     "dir": "安全管理/高级功能账号管理",
     "file": "取消高级功能账号",
-    "url": "/document/path/99505"
+    "url": "/document/path/99505",
+    "doc_id": 50731
   },
   {
     "dir": "安全管理/高级功能账号管理",
     "file": "获取高级功能账号列表",
-    "url": "/document/path/99506"
+    "url": "/document/path/99506",
+    "doc_id": 50733
   },
   {
     "dir": "安全管理/操作日志",
     "file": "获取成员操作记录",
-    "url": "/document/path/100178"
+    "url": "/document/path/100178",
+    "doc_id": 55393
   },
   {
     "dir": "安全管理/操作日志",
     "file": "获取管理端操作日志",
-    "url": "/document/path/100179"
+    "url": "/document/path/100179",
+    "doc_id": 55394
   },
   {
     "dir": "安全管理",
     "file": "获取企业微信域名IP信息",
-    "url": "/document/path/100079"
+    "url": "/document/path/100079",
+    "doc_id": 54776
   },
   {
     "dir": "安全管理",
     "file": "回调通知",
-    "url": "/document/path/100080"
+    "url": "/document/path/100080",
+    "doc_id": 54785
   },
   {
     "dir": "消息接收与发送",
     "file": "概述",
-    "url": "/document/path/90235"
+    "url": "/document/path/90235",
+    "doc_id": 12739
   },
   {
     "dir": "消息接收与发送",
     "file": "发送应用消息",
-    "url": "/document/path/90236"
+    "url": "/document/path/90236",
+    "doc_id": 10167
   },
   {
     "dir": "消息接收与发送",
     "file": "更新模版卡片消息",
-    "url": "/document/path/94888"
+    "url": "/document/path/94888",
+    "doc_id": 32086
   },
   {
     "dir": "消息接收与发送",
     "file": "撤回应用消息",
-    "url": "/document/path/94867"
+    "url": "/document/path/94867",
+    "doc_id": 31947
   },
   {
     "dir": "消息接收与发送/接收消息与事件",
     "file": "概述",
-    "url": "/document/path/90238"
+    "url": "/document/path/90238",
+    "doc_id": 12977
   },
   {
     "dir": "消息接收与发送/接收消息与事件",
     "file": "消息格式",
-    "url": "/document/path/90239"
+    "url": "/document/path/90239",
+    "doc_id": 12973
   },
   {
     "dir": "消息接收与发送/接收消息与事件",
     "file": "事件格式",
-    "url": "/document/path/90240"
+    "url": "/document/path/90240",
+    "doc_id": 12974
   },
   {
     "dir": "消息接收与发送/接收消息与事件",
     "file": "被动回复消息格式",
-    "url": "/document/path/90241"
+    "url": "/document/path/90241",
+    "doc_id": 12975
   },
   {
     "dir": "消息接收与发送/应用发送消息到群聊会话",
     "file": "概述",
-    "url": "/document/path/90244"
+    "url": "/document/path/90244",
+    "doc_id": 13308
   },
   {
     "dir": "消息接收与发送/应用发送消息到群聊会话",
     "file": "创建群聊会话",
-    "url": "/document/path/90245"
+    "url": "/document/path/90245",
+    "doc_id": 13288
   },
   {
     "dir": "消息接收与发送/应用发送消息到群聊会话",
     "file": "修改群聊会话",
-    "url": "/document/path/98913"
+    "url": "/document/path/98913",
+    "doc_id": 13292
   },
   {
     "dir": "消息接收与发送/应用发送消息到群聊会话",
     "file": "获取群聊会话",
-    "url": "/document/path/98914"
+    "url": "/document/path/98914",
+    "doc_id": 13293
   },
   {
     "dir": "消息接收与发送/应用发送消息到群聊会话",
     "file": "应用推送消息",
-    "url": "/document/path/90248"
+    "url": "/document/path/90248",
+    "doc_id": 13294
   },
   {
     "dir": "消息接收与发送/家校消息推送",
     "file": "发送「学校通知」",
-    "url": "/document/path/91609"
+    "url": "/document/path/91609",
+    "doc_id": 16504
   },
   {
     "dir": "消息接收与发送/消息推送（原“群机器人”）",
     "file": "消息推送配置说明",
-    "url": "/document/path/99110"
+    "url": "/document/path/99110",
+    "doc_id": 14404
   },
   {
     "dir": "消息接收与发送/智能机器人",
     "file": "概述",
-    "url": "/document/path/101039"
+    "url": "/document/path/101039",
+    "doc_id": 59174
   },
   {
     "dir": "消息接收与发送/智能机器人",
     "file": "接收消息",
-    "url": "/document/path/100719"
+    "url": "/document/path/100719",
+    "doc_id": 57141
   },
   {
     "dir": "消息接收与发送/智能机器人",
     "file": "接收事件",
-    "url": "/document/path/101027"
+    "url": "/document/path/101027",
+    "doc_id": 59058
   },
   {
     "dir": "消息接收与发送/智能机器人",
     "file": "被动回复消息",
-    "url": "/document/path/101031"
+    "url": "/document/path/101031",
+    "doc_id": 59068
   },
   {
     "dir": "消息接收与发送/智能机器人",
     "file": "模板卡片类型",
-    "url": "/document/path/101032"
+    "url": "/document/path/101032",
+    "doc_id": 59098
   },
   {
     "dir": "消息接收与发送/智能机器人",
     "file": "回调和回复的加解密方案",
-    "url": "/document/path/101033"
+    "url": "/document/path/101033",
+    "doc_id": 59137
   },
   {
     "dir": "消息接收与发送/智能机器人",
     "file": "主动回复消息",
-    "url": "/document/path/101138"
+    "url": "/document/path/101138",
+    "doc_id": 59947
   },
   {
     "dir": "消息接收与发送/智能机器人",
     "file": "智能机器人长连接",
-    "url": "/document/path/101463"
+    "url": "/document/path/101463",
+    "doc_id": 60904
   },
   {
     "dir": "消息接收与发送/智能机器人",
     "file": "API模式机器人文档使用说明",
-    "url": "/document/path/101468"
+    "url": "/document/path/101468",
+    "doc_id": 60967
   },
   {
     "dir": "消息接收与发送/智能表格自动化创建的群聊",
     "file": "获取群聊列表",
-    "url": "/document/path/100989"
+    "url": "/document/path/100989",
+    "doc_id": 58887
   },
   {
     "dir": "消息接收与发送/智能表格自动化创建的群聊",
     "file": "获取群聊会话",
-    "url": "/document/path/101028"
+    "url": "/document/path/101028",
+    "doc_id": 59062
   },
   {
     "dir": "消息接收与发送/智能表格自动化创建的群聊",
     "file": "修改群聊会话",
-    "url": "/document/path/101029"
+    "url": "/document/path/101029",
+    "doc_id": 59063
   },
   {
     "dir": "应用管理",
     "file": "概述",
-    "url": "/document/path/90226"
+    "url": "/document/path/90226",
+    "doc_id": 10025
   },
   {
     "dir": "应用管理",
     "file": "获取应用",
-    "url": "/document/path/90227"
+    "url": "/document/path/90227",
+    "doc_id": 10087
   },
   {
     "dir": "应用管理",
     "file": "设置应用",
-    "url": "/document/path/90228"
+    "url": "/document/path/90228",
+    "doc_id": 10088
   },
   {
     "dir": "应用管理/自定义菜单",
     "file": "创建菜单",
-    "url": "/document/path/90231"
+    "url": "/document/path/90231",
+    "doc_id": 10786
   },
   {
     "dir": "应用管理/自定义菜单",
     "file": "获取菜单",
-    "url": "/document/path/90232"
+    "url": "/document/path/90232",
+    "doc_id": 10787
   },
   {
     "dir": "应用管理/自定义菜单",
     "file": "删除菜单",
-    "url": "/document/path/90233"
+    "url": "/document/path/90233",
+    "doc_id": 10788
   },
   {
     "dir": "应用管理",
     "file": "设置工作台自定义展示",
-    "url": "/document/path/92535"
+    "url": "/document/path/92535",
+    "doc_id": 20102
   },
   {
     "dir": "素材管理",
     "file": "概述",
-    "url": "/document/path/91054"
+    "url": "/document/path/91054",
+    "doc_id": 15104
   },
   {
     "dir": "素材管理",
     "file": "上传临时素材",
-    "url": "/document/path/90253"
+    "url": "/document/path/90253",
+    "doc_id": 10112
   },
   {
     "dir": "素材管理",
     "file": "上传图片",
-    "url": "/document/path/90256"
+    "url": "/document/path/90256",
+    "doc_id": 13219
   },
   {
     "dir": "素材管理",
     "file": "获取临时素材",
-    "url": "/document/path/90254"
+    "url": "/document/path/90254",
+    "doc_id": 10115
   },
   {
     "dir": "素材管理",
     "file": "获取高清语音素材",
-    "url": "/document/path/90255"
+    "url": "/document/path/90255",
+    "doc_id": 12250
   },
   {
     "dir": "素材管理",
     "file": "异步上传临时素材",
-    "url": "/document/path/96219"
+    "url": "/document/path/96219",
+    "doc_id": 42044
   },
   {
     "dir": "电子发票",
     "file": "概述",
-    "url": "/document/path/90283"
+    "url": "/document/path/90283",
+    "doc_id": 11630
   },
   {
     "dir": "电子发票",
     "file": "查询电子发票",
-    "url": "/document/path/90284"
+    "url": "/document/path/90284",
+    "doc_id": 11631
   },
   {
     "dir": "电子发票",
     "file": "更新发票状态",
-    "url": "/document/path/90285"
+    "url": "/document/path/90285",
+    "doc_id": 11633
   },
   {
     "dir": "电子发票",
     "file": "批量更新发票状态",
-    "url": "/document/path/90286"
+    "url": "/document/path/90286",
+    "doc_id": 11634
   },
   {
     "dir": "电子发票",
     "file": "批量查询电子发票",
-    "url": "/document/path/90287"
+    "url": "/document/path/90287",
+    "doc_id": 11974
   },
   {
     "dir": "数据与智能专区",
     "file": "概述",
-    "url": "/document/path/99941"
+    "url": "/document/path/99941",
+    "doc_id": 53988
   },
   {
     "dir": "数据与智能专区",
     "file": "基本概念介绍",
-    "url": "/document/path/99942"
+    "url": "/document/path/99942",
+    "doc_id": 53989
   },
   {
     "dir": "数据与智能专区",
     "file": "接入指引",
-    "url": "/document/path/99871"
+    "url": "/document/path/99871",
+    "doc_id": 53575
   },
   {
     "dir": "数据与智能专区",
     "file": "专区程序开发指引",
-    "url": "/document/path/100057"
+    "url": "/document/path/100057",
+    "doc_id": 54006
   },
   {
     "dir": "数据与智能专区",
     "file": "专区程序示例",
-    "url": "/document/path/100052"
+    "url": "/document/path/100052",
+    "doc_id": 54166
   },
   {
     "dir": "数据与智能专区",
     "file": "专区程序SDK和示例下载",
-    "url": "/document/path/100249"
+    "url": "/document/path/100249",
+    "doc_id": 55652
   },
   {
     "dir": "数据与智能专区",
     "file": "镜像文件配置指引",
-    "url": "/document/path/99955"
+    "url": "/document/path/99955",
+    "doc_id": 54090
   },
   {
     "dir": "数据与智能专区",
     "file": "会话展示组件",
-    "url": "/document/path/100076"
+    "url": "/document/path/100076",
+    "doc_id": 50920
   },
   {
     "dir": "数据与智能专区",
-    "file": "文档存档",
-    "url": "/document/path/101501"
+    "file": "文件内容存档",
+    "url": "/document/path/101501",
+    "doc_id": 61189
   },
   {
     "dir": "数据与智能专区/基础接口",
     "file": "设置公钥",
-    "url": "/document/path/99961"
+    "url": "/document/path/99961",
+    "doc_id": 51799
   },
   {
     "dir": "数据与智能专区/基础接口",
-    "file": "获取授权存档的成员列表",
-    "url": "/document/path/99962"
+    "file": "获取会话存档授权成员列表",
+    "url": "/document/path/99962",
+    "doc_id": 52569
   },
   {
     "dir": "数据与智能专区/基础接口",
     "file": "设置专区接收回调事件",
-    "url": "/document/path/99963"
+    "url": "/document/path/99963",
+    "doc_id": 53411
   },
   {
     "dir": "数据与智能专区/基础接口",
     "file": "会话组件敏感信息隐藏设置",
-    "url": "/document/path/100139"
+    "url": "/document/path/100139",
+    "doc_id": 52390
   },
   {
     "dir": "数据与智能专区/基础接口",
     "file": "设置日志打印级别",
-    "url": "/document/path/100108"
+    "url": "/document/path/100108",
+    "doc_id": 54963
   },
   {
     "dir": "数据与智能专区/基础接口",
     "file": "上传临时文件到专区",
-    "url": "/document/path/100174"
+    "url": "/document/path/100174",
+    "doc_id": 55293
+  },
+  {
+    "dir": "数据与智能专区/基础接口",
+    "file": "获取文件内容存档授权成员列表",
+    "url": "/document/path/101873",
+    "doc_id": 61827
   },
   {
     "dir": "数据与智能专区/应用调用专区程序",
     "file": "概述",
-    "url": "/document/path/99964"
+    "url": "/document/path/99964",
+    "doc_id": 53337
   },
   {
     "dir": "数据与智能专区/应用调用专区程序",
     "file": "应用同步调用专区程序",
-    "url": "/document/path/99965"
+    "url": "/document/path/99965",
+    "doc_id": 53295
   },
   {
     "dir": "数据与智能专区/应用调用专区程序",
     "file": "应用异步调用专区程序",
-    "url": "/document/path/99966"
+    "url": "/document/path/99966",
+    "doc_id": 53296
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "概述",
-    "url": "/document/path/99967"
+    "url": "/document/path/99967",
+    "doc_id": 53336
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "获取会话记录",
-    "url": "/document/path/99968"
+    "url": "/document/path/99968",
+    "doc_id": 53341
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "获取会话同意情况",
-    "url": "/document/path/99969"
+    "url": "/document/path/99969",
+    "doc_id": 53343
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "获取内部群信息",
-    "url": "/document/path/99970"
+    "url": "/document/path/99970",
+    "doc_id": 53342
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "会话名称搜索",
-    "url": "/document/path/99971"
+    "url": "/document/path/99971",
+    "doc_id": 53294
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "会话消息搜索",
-    "url": "/document/path/99972"
+    "url": "/document/path/99972",
+    "doc_id": 53335
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "员工或客户名称搜索",
-    "url": "/document/path/100243"
+    "url": "/document/path/100243",
+    "doc_id": 55520
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "关键词规则管理",
-    "url": "/document/path/99973"
+    "url": "/document/path/99973",
+    "doc_id": 53346
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "获取命中关键词规则的会话记录",
-    "url": "/document/path/99974"
+    "url": "/document/path/99974",
+    "doc_id": 53347
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
-    "file": "管理企业知识集",
-    "url": "/document/path/99975"
+    "file": "管理知识集",
+    "url": "/document/path/99975",
+    "doc_id": 53353
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "通用模型",
-    "url": "/document/path/99875"
+    "url": "/document/path/99875",
+    "doc_id": 53707
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "话术推荐模型",
-    "url": "/document/path/99977"
+    "url": "/document/path/99977",
+    "doc_id": 53351
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "客户标签模型",
-    "url": "/document/path/99979"
+    "url": "/document/path/99979",
+    "doc_id": 53350
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "会话摘要模型",
-    "url": "/document/path/99980"
+    "url": "/document/path/99980",
+    "doc_id": 53349
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "情感分析模型",
-    "url": "/document/path/99983"
+    "url": "/document/path/99983",
+    "doc_id": 53348
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "自有模型分析",
-    "url": "/document/path/99985"
+    "url": "/document/path/99985",
+    "doc_id": 53352
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "会话反垃圾分析",
-    "url": "/document/path/99986"
+    "url": "/document/path/99986",
+    "doc_id": 53354
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "会话内容导出",
-    "url": "/document/path/99987"
+    "url": "/document/path/99987",
+    "doc_id": 53355
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "异步调用自有分析程序",
-    "url": "/document/path/99988"
+    "url": "/document/path/99988",
+    "doc_id": 53659
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "上报异步任务结果",
-    "url": "/document/path/99989"
+    "url": "/document/path/99989",
+    "doc_id": 53367
   },
   {
     "dir": "数据与智能专区/专区程序调用sdk",
     "file": "专区通知应用",
-    "url": "/document/path/99990"
+    "url": "/document/path/99990",
+    "doc_id": 53408
   },
   {
     "dir": "数据与智能专区/专区程序接收事件通知",
     "file": "概述",
-    "url": "/document/path/99992"
+    "url": "/document/path/99992",
+    "doc_id": 53419
   },
   {
     "dir": "数据与智能专区/专区程序接收事件通知",
     "file": "客户同意进行聊天内容存档事件回调",
-    "url": "/document/path/99993"
+    "url": "/document/path/99993",
+    "doc_id": 53356
   },
   {
     "dir": "数据与智能专区/专区程序接收事件通知",
     "file": "产生会话回调通知",
-    "url": "/document/path/99994"
+    "url": "/document/path/99994",
+    "doc_id": 53357
   },
   {
     "dir": "数据与智能专区/专区程序接收事件通知",
     "file": "命中关键词规则通知",
-    "url": "/document/path/99995"
+    "url": "/document/path/99995",
+    "doc_id": 53358
   },
   {
     "dir": "数据与智能专区/专区程序接收事件通知",
     "file": "知识集管理回调",
-    "url": "/document/path/99996"
+    "url": "/document/path/99996",
+    "doc_id": 53081
   },
   {
     "dir": "数据与智能专区/专区程序接收事件通知",
     "file": "会话内容导出完成通知",
-    "url": "/document/path/99997"
+    "url": "/document/path/99997",
+    "doc_id": 53540
   },
   {
     "dir": "数据与智能专区/应用接收专区通知",
     "file": "应用接收专区通知",
-    "url": "/document/path/99998"
+    "url": "/document/path/99998",
+    "doc_id": 53360
   },
   {
     "dir": "数据与智能专区/专区调试模式",
     "file": "调试说明",
-    "url": "/document/path/100086"
+    "url": "/document/path/100086",
+    "doc_id": 54809
   },
   {
     "dir": "数据与智能专区/专区调试模式",
     "file": "开启专区调试模式",
-    "url": "/document/path/100087"
+    "url": "/document/path/100087",
+    "doc_id": 54810
   },
   {
     "dir": "数据与智能专区/专区调试模式",
     "file": "关闭专区调试模式",
-    "url": "/document/path/100088"
+    "url": "/document/path/100088",
+    "doc_id": 54811
   },
   {
     "dir": "数据与智能专区/专区调试模式",
     "file": "获取专区调试模式状态",
-    "url": "/document/path/100113"
+    "url": "/document/path/100113",
+    "doc_id": 55039
   },
   {
     "dir": "数据与智能专区",
     "file": "常见问题",
-    "url": "/document/path/100142"
+    "url": "/document/path/100142",
+    "doc_id": 55301
   },
   {
     "dir": "客户联系",
     "file": "概述",
-    "url": "/document/path/92109"
+    "url": "/document/path/92109",
+    "doc_id": 13473
   },
   {
     "dir": "客户联系",
     "file": "成员对外信息",
-    "url": "/document/path/92230"
+    "url": "/document/path/92230",
+    "doc_id": 13450
   },
   {
     "dir": "客户联系/企业服务人员管理",
     "file": "获取配置了客户联系功能的成员列表",
-    "url": "/document/path/92571"
+    "url": "/document/path/92571",
+    "doc_id": 15642
   },
   {
     "dir": "客户联系/客户管理",
     "file": "获取客户列表",
-    "url": "/document/path/92113"
+    "url": "/document/path/92113",
+    "doc_id": 15445
   },
   {
     "dir": "客户联系/客户管理",
     "file": "获取客户详情",
-    "url": "/document/path/92114"
+    "url": "/document/path/92114",
+    "doc_id": 13878
   },
   {
     "dir": "客户联系/客户管理",
     "file": "批量获取客户详情",
-    "url": "/document/path/92994"
+    "url": "/document/path/92994",
+    "doc_id": 23414
   },
   {
     "dir": "客户联系/客户管理",
     "file": "修改客户备注信息",
-    "url": "/document/path/92115"
+    "url": "/document/path/92115",
+    "doc_id": 16662
   },
   {
     "dir": "客户联系/客户管理",
     "file": "客户联系规则组管理",
-    "url": "/document/path/94883"
+    "url": "/document/path/94883",
+    "doc_id": 32023
   },
   {
     "dir": "客户联系/客户标签管理",
     "file": "管理企业标签",
-    "url": "/document/path/92117"
+    "url": "/document/path/92117",
+    "doc_id": 17298
   },
   {
     "dir": "客户联系/客户标签管理",
     "file": "管理企业规则组下的客户标签",
-    "url": "/document/path/94882"
+    "url": "/document/path/94882",
+    "doc_id": 32022
   },
   {
     "dir": "客户联系/客户标签管理",
     "file": "编辑客户企业标签",
-    "url": "/document/path/92118"
+    "url": "/document/path/92118",
+    "doc_id": 16666
   },
   {
     "dir": "客户联系/在职继承",
     "file": "分配在职成员的客户",
-    "url": "/document/path/92125"
+    "url": "/document/path/92125",
+    "doc_id": 27271
   },
   {
     "dir": "客户联系/在职继承",
     "file": "查询客户接替状态",
-    "url": "/document/path/94088"
+    "url": "/document/path/94088",
+    "doc_id": 27284
   },
   {
     "dir": "客户联系/在职继承",
     "file": "分配在职成员的客户群",
-    "url": "/document/path/95703"
+    "url": "/document/path/95703",
+    "doc_id": 38681
   },
   {
     "dir": "客户联系/离职继承",
     "file": "获取待分配的离职成员列表",
-    "url": "/document/path/92124"
+    "url": "/document/path/92124",
+    "doc_id": 16248
   },
   {
     "dir": "客户联系/离职继承",
     "file": "分配离职成员的客户",
-    "url": "/document/path/94081"
+    "url": "/document/path/94081",
+    "doc_id": 27272
   },
   {
     "dir": "客户联系/离职继承",
     "file": "查询客户接替状态",
-    "url": "/document/path/94082"
+    "url": "/document/path/94082",
+    "doc_id": 27286
   },
   {
     "dir": "客户联系/离职继承",
     "file": "分配离职成员的客户群",
-    "url": "/document/path/92127"
+    "url": "/document/path/92127",
+    "doc_id": 19416
   },
   {
     "dir": "客户联系/客户群管理",
     "file": "获取客户群列表",
-    "url": "/document/path/92120"
+    "url": "/document/path/92120",
+    "doc_id": 19409
   },
   {
     "dir": "客户联系/客户群管理",
     "file": "获取客户群详情",
-    "url": "/document/path/92122"
+    "url": "/document/path/92122",
+    "doc_id": 19412
   },
   {
     "dir": "客户联系/客户群管理",
     "file": "客户群opengid转换",
-    "url": "/document/path/94822"
+    "url": "/document/path/94822",
+    "doc_id": 31650
   },
   {
     "dir": "客户联系/联系我与客户入群方式",
     "file": "客户联系「联系我」管理",
-    "url": "/document/path/92228"
+    "url": "/document/path/92228",
+    "doc_id": 15645
   },
   {
     "dir": "客户联系/联系我与客户入群方式",
     "file": "客户群「加入群聊」管理",
-    "url": "/document/path/92229"
+    "url": "/document/path/92229",
+    "doc_id": 19243
   },
   {
     "dir": "客户联系/客户朋友圈",
     "file": "概述",
-    "url": "/document/path/93506"
+    "url": "/document/path/93506",
+    "doc_id": 26595
   },
   {
     "dir": "客户联系/客户朋友圈",
     "file": "企业发表内容到客户的朋友圈",
-    "url": "/document/path/95094"
+    "url": "/document/path/95094",
+    "doc_id": 34646
   },
   {
     "dir": "客户联系/客户朋友圈",
     "file": "停止发表企业朋友圈",
-    "url": "/document/path/97612"
+    "url": "/document/path/97612",
+    "doc_id": 44259
   },
   {
     "dir": "客户联系/客户朋友圈",
     "file": "获取客户朋友圈全部的发表记录",
-    "url": "/document/path/93333"
+    "url": "/document/path/93333",
+    "doc_id": 25254
   },
   {
     "dir": "客户联系/客户朋友圈",
     "file": "客户朋友圈规则组管理",
-    "url": "/document/path/94890"
+    "url": "/document/path/94890",
+    "doc_id": 32104
   },
   {
     "dir": "客户联系/获客助手",
     "file": "获客链接管理",
-    "url": "/document/path/97297"
+    "url": "/document/path/97297",
+    "doc_id": 42921
   },
   {
     "dir": "客户联系/获客助手",
     "file": "获取由获客链接添加的客户信息",
-    "url": "/document/path/97298"
+    "url": "/document/path/97298",
+    "doc_id": 42923
   },
   {
     "dir": "客户联系/获客助手",
     "file": "获客助手额度管理与使用统计",
-    "url": "/document/path/97375"
+    "url": "/document/path/97375",
+    "doc_id": 43599
   },
   {
     "dir": "客户联系/获客助手",
     "file": "提升广告有效率",
-    "url": "/document/path/99596"
+    "url": "/document/path/99596",
+    "doc_id": 51881
   },
   {
     "dir": "客户联系/获客助手",
     "file": "获取成员多次收消息详情",
-    "url": "/document/path/100130"
+    "url": "/document/path/100130",
+    "doc_id": 55183
   },
   {
     "dir": "客户联系/消息推送",
     "file": "创建企业群发",
-    "url": "/document/path/92135"
+    "url": "/document/path/92135",
+    "doc_id": 15836
   },
   {
     "dir": "客户联系/消息推送",
     "file": "提醒成员群发",
-    "url": "/document/path/97610"
+    "url": "/document/path/97610",
+    "doc_id": 44255
   },
   {
     "dir": "客户联系/消息推送",
     "file": "停止企业群发",
-    "url": "/document/path/97611"
+    "url": "/document/path/97611",
+    "doc_id": 44257
   },
   {
     "dir": "客户联系/消息推送",
     "file": "获取企业的全部群发记录",
-    "url": "/document/path/93338"
+    "url": "/document/path/93338",
+    "doc_id": 25429
   },
   {
     "dir": "客户联系/消息推送",
     "file": "发送新客户欢迎语",
-    "url": "/document/path/92137"
+    "url": "/document/path/92137",
+    "doc_id": 16489
   },
   {
     "dir": "客户联系/消息推送",
     "file": "入群欢迎语素材管理",
-    "url": "/document/path/92366"
+    "url": "/document/path/92366",
+    "doc_id": 19635
   },
   {
     "dir": "客户联系/统计管理",
     "file": "获取「联系客户统计」数据",
-    "url": "/document/path/92132"
+    "url": "/document/path/92132",
+    "doc_id": 16392
   },
   {
     "dir": "客户联系/统计管理",
     "file": "获取「群聊数据统计」数据",
-    "url": "/document/path/92133"
+    "url": "/document/path/92133",
+    "doc_id": 19418
   },
   {
     "dir": "客户联系/回调通知",
     "file": "概述",
-    "url": "/document/path/92129"
+    "url": "/document/path/92129",
+    "doc_id": 15608
   },
   {
     "dir": "客户联系/回调通知",
     "file": "事件格式",
-    "url": "/document/path/92130"
+    "url": "/document/path/92130",
+    "doc_id": 15260
   },
   {
     "dir": "客户联系/回调通知",
     "file": "获客助手事件通知",
-    "url": "/document/path/97299"
+    "url": "/document/path/97299",
+    "doc_id": 42924
   },
   {
     "dir": "客户联系",
     "file": "管理商品图册",
-    "url": "/document/path/95096"
+    "url": "/document/path/95096",
+    "doc_id": 34655
   },
   {
     "dir": "客户联系",
     "file": "管理聊天敏感词",
-    "url": "/document/path/95097"
+    "url": "/document/path/95097",
+    "doc_id": 34656
   },
   {
     "dir": "客户联系",
     "file": "上传附件资源",
-    "url": "/document/path/95098"
+    "url": "/document/path/95098",
+    "doc_id": 34657
   },
   {
     "dir": "客户联系",
     "file": "获取已服务的外部联系人",
-    "url": "/document/path/99434"
+    "url": "/document/path/99434",
+    "doc_id": 50223
   },
   {
     "dir": "微信客服",
     "file": "概述",
-    "url": "/document/path/94638"
+    "url": "/document/path/94638",
+    "doc_id": 31106
   },
   {
     "dir": "微信客服/客服账号管理",
     "file": "添加客服账号",
-    "url": "/document/path/94662"
+    "url": "/document/path/94662",
+    "doc_id": 31140
   },
   {
     "dir": "微信客服/客服账号管理",
     "file": "删除客服账号",
-    "url": "/document/path/94663"
+    "url": "/document/path/94663",
+    "doc_id": 31141
   },
   {
     "dir": "微信客服/客服账号管理",
     "file": "修改客服账号",
-    "url": "/document/path/94664"
+    "url": "/document/path/94664",
+    "doc_id": 31142
   },
   {
     "dir": "微信客服/客服账号管理",
     "file": "获取客服账号列表",
-    "url": "/document/path/94661"
+    "url": "/document/path/94661",
+    "doc_id": 31139
   },
   {
     "dir": "微信客服/客服账号管理",
     "file": "获取客服账号链接",
-    "url": "/document/path/94665"
+    "url": "/document/path/94665",
+    "doc_id": 31144
   },
   {
     "dir": "微信客服/接待人员管理",
     "file": "添加接待人员",
-    "url": "/document/path/94646"
+    "url": "/document/path/94646",
+    "doc_id": 31065
   },
   {
     "dir": "微信客服/接待人员管理",
     "file": "删除接待人员",
-    "url": "/document/path/94647"
+    "url": "/document/path/94647",
+    "doc_id": 31066
   },
   {
     "dir": "微信客服/接待人员管理",
     "file": "获取接待人员列表",
-    "url": "/document/path/94645"
+    "url": "/document/path/94645",
+    "doc_id": 31064
   },
   {
     "dir": "微信客服/会话分配与消息收发",
     "file": "分配客服会话",
-    "url": "/document/path/94669"
+    "url": "/document/path/94669",
+    "doc_id": 31080
   },
   {
     "dir": "微信客服/会话分配与消息收发",
     "file": "接收消息和事件",
-    "url": "/document/path/94670"
+    "url": "/document/path/94670",
+    "doc_id": 31078
   },
   {
     "dir": "微信客服/会话分配与消息收发",
     "file": "发送消息",
-    "url": "/document/path/94677"
+    "url": "/document/path/94677",
+    "doc_id": 31152
   },
   {
     "dir": "微信客服/会话分配与消息收发",
     "file": "发送欢迎语等事件响应消息",
-    "url": "/document/path/95122"
+    "url": "/document/path/95122",
+    "doc_id": 32344
   },
   {
     "dir": "微信客服",
     "file": "「升级服务」配置",
-    "url": "/document/path/94674"
+    "url": "/document/path/94674",
+    "doc_id": 31085
   },
   {
     "dir": "微信客服/其他基础信息获取",
     "file": "获取客户基础信息",
-    "url": "/document/path/95159"
+    "url": "/document/path/95159",
+    "doc_id": 31072
   },
   {
     "dir": "微信客服/统计管理",
     "file": "获取「客户数据统计」企业汇总数据",
-    "url": "/document/path/95489"
+    "url": "/document/path/95489",
+    "doc_id": 37457
   },
   {
     "dir": "微信客服/统计管理",
     "file": "获取「客户数据统计」接待人员明细数据",
-    "url": "/document/path/95490"
+    "url": "/document/path/95490",
+    "doc_id": 37469
   },
   {
     "dir": "微信客服/机器人管理",
     "file": "知识库分组管理",
-    "url": "/document/path/95971"
+    "url": "/document/path/95971",
+    "doc_id": 40159
   },
   {
     "dir": "微信客服/机器人管理",
     "file": "知识库问答管理",
-    "url": "/document/path/95972"
+    "url": "/document/path/95972",
+    "doc_id": 40162
   },
   {
     "dir": "微信客服",
     "file": "回调通知",
-    "url": "/document/path/97712"
+    "url": "/document/path/97712",
+    "doc_id": 42945
   },
   {
     "dir": "企业支付",
     "file": "概述",
-    "url": "/document/path/90273"
+    "url": "/document/path/90273",
+    "doc_id": 11478
   },
   {
     "dir": "企业支付/企业红包",
     "file": "发放企业红包",
-    "url": "/document/path/90275"
+    "url": "/document/path/90275",
+    "doc_id": 11543
   },
   {
     "dir": "企业支付/企业红包",
     "file": "查询红包记录",
-    "url": "/document/path/90276"
+    "url": "/document/path/90276",
+    "doc_id": 11544
   },
   {
     "dir": "企业支付/向员工付款",
     "file": "向员工付款",
-    "url": "/document/path/90278"
+    "url": "/document/path/90278",
+    "doc_id": 11545
   },
   {
     "dir": "企业支付/向员工付款",
     "file": "查询付款记录",
-    "url": "/document/path/90279"
+    "url": "/document/path/90279",
+    "doc_id": 11546
   },
   {
     "dir": "企业支付",
     "file": "向员工收款",
-    "url": "/document/path/90280"
+    "url": "/document/path/90280",
+    "doc_id": 11438
   },
   {
     "dir": "企业支付/对外收款",
     "file": "概述",
-    "url": "/document/path/93665"
+    "url": "/document/path/93665",
+    "doc_id": 24952
   },
   {
     "dir": "企业支付/对外收款",
     "file": "收款商户号管理",
-    "url": "/document/path/93666"
+    "url": "/document/path/93666",
+    "doc_id": 24953
   },
   {
     "dir": "企业支付/对外收款",
     "file": "获取对外收款记录",
-    "url": "/document/path/93667"
+    "url": "/document/path/93667",
+    "doc_id": 24937
   },
   {
     "dir": "企业支付/对外收款",
     "file": "获取收款项目的商户单号",
-    "url": "/document/path/95944"
+    "url": "/document/path/95944",
+    "doc_id": 39973
   },
   {
     "dir": "企业支付/对外收款",
     "file": "获取资金流水",
-    "url": "/document/path/98100"
+    "url": "/document/path/98100",
+    "doc_id": 45410
   },
   {
     "dir": "企业支付",
     "file": "签名算法",
-    "url": "/document/path/90281"
+    "url": "/document/path/90281",
+    "doc_id": 11652
   },
   {
     "dir": "企业支付/创建对外收款账户",
     "file": "提交创建对外收款账户的申请单",
-    "url": "/document/path/98973"
+    "url": "/document/path/98973",
+    "doc_id": 47983
   },
   {
     "dir": "企业支付/创建对外收款账户",
     "file": "查询申请单状态",
-    "url": "/document/path/98974"
+    "url": "/document/path/98974",
+    "doc_id": 47984
   },
   {
     "dir": "企业支付/创建对外收款账户",
     "file": "提交图片",
-    "url": "/document/path/98972"
+    "url": "/document/path/98972",
+    "doc_id": 47982
   },
   {
     "dir": "小程序接入对外收款",
     "file": "概述",
-    "url": "/document/path/98723"
+    "url": "/document/path/98723",
+    "doc_id": 46465
   },
   {
     "dir": "小程序接入对外收款/普通支付",
     "file": "小程序下单",
-    "url": "/document/path/97322"
+    "url": "/document/path/97322",
+    "doc_id": 43090
   },
   {
     "dir": "小程序接入对外收款/普通支付",
     "file": "查询订单",
-    "url": "/document/path/97323"
+    "url": "/document/path/97323",
+    "doc_id": 43091
   },
   {
     "dir": "小程序接入对外收款/普通支付",
     "file": "关闭订单",
-    "url": "/document/path/97324"
+    "url": "/document/path/97324",
+    "doc_id": 43092
   },
   {
     "dir": "小程序接入对外收款/普通支付",
     "file": "获取支付签名",
-    "url": "/document/path/98130"
+    "url": "/document/path/98130",
+    "doc_id": 45655
   },
   {
     "dir": "小程序接入对外收款/退款",
     "file": "申请退款",
-    "url": "/document/path/97333"
+    "url": "/document/path/97333",
+    "doc_id": 43147
   },
   {
     "dir": "小程序接入对外收款/退款",
     "file": "查询退款",
-    "url": "/document/path/97352"
+    "url": "/document/path/97352",
+    "doc_id": 43336
   },
   {
     "dir": "小程序接入对外收款/回调通知",
     "file": "概述",
-    "url": "/document/path/97478"
+    "url": "/document/path/97478",
+    "doc_id": 43984
   },
   {
     "dir": "小程序接入对外收款/回调通知",
     "file": "支付通知",
-    "url": "/document/path/97335"
+    "url": "/document/path/97335",
+    "doc_id": 43149
   },
   {
     "dir": "小程序接入对外收款/回调通知",
     "file": "退款通知",
-    "url": "/document/path/97338"
+    "url": "/document/path/97338",
+    "doc_id": 43165
   },
   {
     "dir": "小程序接入对外收款/账单",
     "file": "交易账单申请",
-    "url": "/document/path/98115"
+    "url": "/document/path/98115",
+    "doc_id": 45445
   },
   {
     "dir": "会话内容存档",
     "file": "概述",
-    "url": "/document/path/91360"
+    "url": "/document/path/91360",
+    "doc_id": 15329
   },
   {
     "dir": "会话内容存档",
     "file": "使用前帮助",
-    "url": "/document/path/91361"
+    "url": "/document/path/91361",
+    "doc_id": 15330
   },
   {
     "dir": "会话内容存档",
     "file": "获取会话内容",
-    "url": "/document/path/91774"
+    "url": "/document/path/91774",
+    "doc_id": 17312
   },
   {
     "dir": "会话内容存档",
     "file": "开发案例演示",
-    "url": "/document/path/91551"
+    "url": "/document/path/91551",
+    "doc_id": 16316
   },
   {
     "dir": "会话内容存档",
     "file": "常见问题解答",
-    "url": "/document/path/91552"
+    "url": "/document/path/91552",
+    "doc_id": 16318
   },
   {
     "dir": "会话内容存档",
     "file": "获取会话内容存档开启成员列表",
-    "url": "/document/path/91614"
+    "url": "/document/path/91614",
+    "doc_id": 16547
   },
   {
     "dir": "会话内容存档",
     "file": "获取会话同意情况",
-    "url": "/document/path/91782"
+    "url": "/document/path/91782",
+    "doc_id": 17367
   },
   {
     "dir": "会话内容存档",
     "file": "客户同意进行聊天内容存档事件回调",
-    "url": "/document/path/92005"
+    "url": "/document/path/92005",
+    "doc_id": 18890
   },
   {
     "dir": "会话内容存档",
     "file": "获取会话内容存档内部群信息",
-    "url": "/document/path/92951"
+    "url": "/document/path/92951",
+    "doc_id": 23100
   },
   {
     "dir": "会话内容存档",
     "file": "产生会话回调事件",
-    "url": "/document/path/95039"
+    "url": "/document/path/95039",
+    "doc_id": 34444
   },
   {
     "dir": "家校沟通",
     "file": "概述",
-    "url": "/document/path/91638"
+    "url": "/document/path/91638",
+    "doc_id": 16678
   },
   {
     "dir": "家校沟通/基础接口",
     "file": "获取「学校通知」二维码",
-    "url": "/document/path/92320"
+    "url": "/document/path/92320",
+    "doc_id": 17427
   },
   {
     "dir": "家校沟通/基础接口",
     "file": "管理「学校通知」的关注模式",
-    "url": "/document/path/92318"
+    "url": "/document/path/92318",
+    "doc_id": 17929
   },
   {
     "dir": "家校沟通/基础接口",
     "file": "发送「学校通知」",
-    "url": "/document/path/92321"
+    "url": "/document/path/92321",
+    "doc_id": 16504
   },
   {
     "dir": "家校沟通/基础接口",
     "file": "管理「班级群创建方式」",
-    "url": "/document/path/92430"
+    "url": "/document/path/92430",
+    "doc_id": 19804
   },
   {
     "dir": "家校沟通/基础接口",
     "file": "外部联系人openid转换",
-    "url": "/document/path/92323"
+    "url": "/document/path/92323",
+    "doc_id": 18820
   },
   {
     "dir": "家校沟通/基础接口",
     "file": "获取可使用的家长范围",
-    "url": "/document/path/94895"
+    "url": "/document/path/94895",
+    "doc_id": 32243
   },
   {
     "dir": "家校沟通/网页授权登录",
     "file": "开始开发",
-    "url": "/document/path/91856"
+    "url": "/document/path/91856",
+    "doc_id": 17911
   },
   {
     "dir": "家校沟通/网页授权登录",
     "file": "构造网页授权链接",
-    "url": "/document/path/91857"
+    "url": "/document/path/91857",
+    "doc_id": 17912
   },
   {
     "dir": "家校沟通/网页授权登录",
     "file": "获取访问用户身份",
-    "url": "/document/path/91707"
+    "url": "/document/path/91707",
+    "doc_id": 16881
   },
   {
     "dir": "家校沟通/网页授权登录",
     "file": "获取家校访问用户身份",
-    "url": "/document/path/95791"
+    "url": "/document/path/95791",
+    "doc_id": 39090
   },
   {
     "dir": "家校沟通/学生与家长管理",
     "file": "创建学生",
-    "url": "/document/path/92325"
+    "url": "/document/path/92325",
+    "doc_id": 18815
   },
   {
     "dir": "家校沟通/学生与家长管理",
     "file": "删除学生",
-    "url": "/document/path/92326"
+    "url": "/document/path/92326",
+    "doc_id": 18821
   },
   {
     "dir": "家校沟通/学生与家长管理",
     "file": "更新学生",
-    "url": "/document/path/92327"
+    "url": "/document/path/92327",
+    "doc_id": 18825
   },
   {
     "dir": "家校沟通/学生与家长管理",
     "file": "批量创建学生",
-    "url": "/document/path/92328"
+    "url": "/document/path/92328",
+    "doc_id": 18904
   },
   {
     "dir": "家校沟通/学生与家长管理",
     "file": "批量删除学生",
-    "url": "/document/path/92329"
+    "url": "/document/path/92329",
+    "doc_id": 18834
   },
   {
     "dir": "家校沟通/学生与家长管理",
     "file": "批量更新学生",
-    "url": "/document/path/92330"
+    "url": "/document/path/92330",
+    "doc_id": 18911
   },
   {
     "dir": "家校沟通/学生与家长管理",
     "file": "创建家长",
-    "url": "/document/path/92331"
+    "url": "/document/path/92331",
+    "doc_id": 19143
   },
   {
     "dir": "家校沟通/学生与家长管理",
     "file": "删除家长",
-    "url": "/document/path/92332"
+    "url": "/document/path/92332",
+    "doc_id": 19151
   },
   {
     "dir": "家校沟通/学生与家长管理",
     "file": "更新家长",
-    "url": "/document/path/92333"
+    "url": "/document/path/92333",
+    "doc_id": 19181
   },
   {
     "dir": "家校沟通/学生与家长管理",
     "file": "批量创建家长",
-    "url": "/document/path/92334"
+    "url": "/document/path/92334",
+    "doc_id": 19145
   },
   {
     "dir": "家校沟通/学生与家长管理",
     "file": "批量删除家长",
-    "url": "/document/path/92335"
+    "url": "/document/path/92335",
+    "doc_id": 19153
   },
   {
     "dir": "家校沟通/学生与家长管理",
     "file": "批量更新家长",
-    "url": "/document/path/92336"
+    "url": "/document/path/92336",
+    "doc_id": 19149
   },
   {
     "dir": "家校沟通/学生与家长管理",
     "file": "读取学生或家长",
-    "url": "/document/path/92337"
+    "url": "/document/path/92337",
+    "doc_id": 18819
   },
   {
     "dir": "家校沟通/学生与家长管理",
     "file": "获取部门学生详情",
-    "url": "/document/path/92338"
+    "url": "/document/path/92338",
+    "doc_id": 18835
   },
   {
     "dir": "家校沟通/学生与家长管理",
     "file": "设置家校通讯录自动同步模式",
-    "url": "/document/path/92345"
+    "url": "/document/path/92345",
+    "doc_id": 19139
   },
   {
     "dir": "家校沟通/学生与家长管理",
     "file": "获取部门家长详情",
-    "url": "/document/path/92446"
+    "url": "/document/path/92446",
+    "doc_id": 19870
   },
   {
     "dir": "家校沟通/部门管理",
     "file": "创建部门",
-    "url": "/document/path/92340"
+    "url": "/document/path/92340",
+    "doc_id": 18816
   },
   {
     "dir": "家校沟通/部门管理",
     "file": "更新部门",
-    "url": "/document/path/92341"
+    "url": "/document/path/92341",
+    "doc_id": 18837
   },
   {
     "dir": "家校沟通/部门管理",
     "file": "删除部门",
-    "url": "/document/path/92342"
+    "url": "/document/path/92342",
+    "doc_id": 18839
   },
   {
     "dir": "家校沟通/部门管理",
     "file": "获取部门列表",
-    "url": "/document/path/92343"
+    "url": "/document/path/92343",
+    "doc_id": 18840
   },
   {
     "dir": "家校沟通/部门管理",
     "file": "标准年级对照表",
-    "url": "/document/path/92344"
+    "url": "/document/path/92344",
+    "doc_id": 19199
   },
   {
     "dir": "家校沟通/部门管理",
     "file": "修改自动升年级的配置",
-    "url": "/document/path/92949"
+    "url": "/document/path/92949",
+    "doc_id": 23095
   },
   {
     "dir": "家校沟通/家校通讯录变更回调",
     "file": "成员变更事件",
-    "url": "/document/path/92032"
+    "url": "/document/path/92032",
+    "doc_id": 18903
   },
   {
     "dir": "家校沟通/家校通讯录变更回调",
     "file": "部门变更事件",
-    "url": "/document/path/92052"
+    "url": "/document/path/92052",
+    "doc_id": 19031
   },
   {
     "dir": "家校应用/健康上报",
     "file": "获取健康上报使用统计",
-    "url": "/document/path/93676"
+    "url": "/document/path/93676",
+    "doc_id": 22028
   },
   {
     "dir": "家校应用/健康上报",
     "file": "获取健康上报任务ID列表",
-    "url": "/document/path/93677"
+    "url": "/document/path/93677",
+    "doc_id": 22038
   },
   {
     "dir": "家校应用/健康上报",
     "file": "获取健康上报任务详情",
-    "url": "/document/path/93678"
+    "url": "/document/path/93678",
+    "doc_id": 22041
   },
   {
     "dir": "家校应用/健康上报",
     "file": "获取用户填写答案",
-    "url": "/document/path/93679"
+    "url": "/document/path/93679",
+    "doc_id": 22062
   },
   {
     "dir": "家校应用/上课直播",
     "file": "获取老师直播ID列表",
-    "url": "/document/path/93739"
+    "url": "/document/path/93739",
+    "doc_id": 21632
   },
   {
     "dir": "家校应用/上课直播",
     "file": "获取直播详情",
-    "url": "/document/path/93740"
+    "url": "/document/path/93740",
+    "doc_id": 21636
   },
   {
     "dir": "家校应用/上课直播",
     "file": "获取观看直播统计",
-    "url": "/document/path/93741"
+    "url": "/document/path/93741",
+    "doc_id": 21657
   },
   {
     "dir": "家校应用/上课直播",
     "file": "获取未观看直播统计",
-    "url": "/document/path/93742"
+    "url": "/document/path/93742",
+    "doc_id": 21653
   },
   {
     "dir": "家校应用/上课直播",
     "file": "删除直播回放",
-    "url": "/document/path/93743"
+    "url": "/document/path/93743",
+    "doc_id": 25244
   },
   {
     "dir": "家校应用/上课直播",
     "file": "获取观看直播统计V2",
-    "url": "/document/path/95793"
+    "url": "/document/path/95793",
+    "doc_id": 39112
   },
   {
     "dir": "家校应用/上课直播",
     "file": "获取未观看直播统计V2",
-    "url": "/document/path/95795"
+    "url": "/document/path/95795",
+    "doc_id": 39116
   },
   {
     "dir": "家校应用/班级收款",
     "file": "获取学生付款结果",
-    "url": "/document/path/94470"
+    "url": "/document/path/94470",
+    "doc_id": 30127
   },
   {
     "dir": "家校应用/班级收款",
     "file": "获取订单详情",
-    "url": "/document/path/94471"
+    "url": "/document/path/94471",
+    "doc_id": 30132
   },
   {
     "dir": "政民沟通/配置网格结构",
     "file": "概述",
-    "url": "/document/path/94557"
+    "url": "/document/path/94557",
+    "doc_id": 30633
   },
   {
     "dir": "政民沟通/配置网格结构",
     "file": "添加网格",
-    "url": "/document/path/94478"
+    "url": "/document/path/94478",
+    "doc_id": 30068
   },
   {
     "dir": "政民沟通/配置网格结构",
     "file": "编辑网格",
-    "url": "/document/path/94479"
+    "url": "/document/path/94479",
+    "doc_id": 30078
   },
   {
     "dir": "政民沟通/配置网格结构",
     "file": "删除网格",
-    "url": "/document/path/94480"
+    "url": "/document/path/94480",
+    "doc_id": 30079
   },
   {
     "dir": "政民沟通/配置网格结构",
     "file": "获取网格列表",
-    "url": "/document/path/94481"
+    "url": "/document/path/94481",
+    "doc_id": 30080
   },
   {
     "dir": "政民沟通/配置网格结构",
     "file": "获取用户负责及参与的网格列表",
-    "url": "/document/path/94482"
+    "url": "/document/path/94482",
+    "doc_id": 30081
   },
   {
     "dir": "政民沟通/配置事件类别",
     "file": "添加事件类别",
-    "url": "/document/path/94536"
+    "url": "/document/path/94536",
+    "doc_id": 30082
   },
   {
     "dir": "政民沟通/配置事件类别",
     "file": "修改事件类别",
-    "url": "/document/path/94537"
+    "url": "/document/path/94537",
+    "doc_id": 30083
   },
   {
     "dir": "政民沟通/配置事件类别",
     "file": "删除事件类别",
-    "url": "/document/path/94538"
+    "url": "/document/path/94538",
+    "doc_id": 30084
   },
   {
     "dir": "政民沟通/配置事件类别",
     "file": "获取事件类别列表",
-    "url": "/document/path/94540"
+    "url": "/document/path/94540",
+    "doc_id": 30455
   },
   {
     "dir": "政民沟通/巡查上报",
     "file": "概述",
-    "url": "/document/path/93520"
+    "url": "/document/path/93520",
+    "doc_id": 25814
   },
   {
     "dir": "政民沟通/巡查上报",
     "file": "获取配置的网格及网格负责人",
-    "url": "/document/path/93531"
+    "url": "/document/path/93531",
+    "doc_id": 25653
   },
   {
     "dir": "政民沟通/巡查上报",
     "file": "获取单位巡查上报数据统计",
-    "url": "/document/path/93532"
+    "url": "/document/path/93532",
+    "doc_id": 25652
   },
   {
     "dir": "政民沟通/巡查上报",
     "file": "获取个人巡查上报数据统计",
-    "url": "/document/path/93533"
+    "url": "/document/path/93533",
+    "doc_id": 25650
   },
   {
     "dir": "政民沟通/巡查上报",
     "file": "获取上报事件分类统计",
-    "url": "/document/path/93534"
+    "url": "/document/path/93534",
+    "doc_id": 25649
   },
   {
     "dir": "政民沟通/巡查上报",
     "file": "获取巡查上报事件列表",
-    "url": "/document/path/93536"
+    "url": "/document/path/93536",
+    "doc_id": 25914
   },
   {
     "dir": "政民沟通/巡查上报",
     "file": "获取巡查上报的事件详情信息",
-    "url": "/document/path/93535"
+    "url": "/document/path/93535",
+    "doc_id": 25651
   },
   {
     "dir": "政民沟通/居民上报",
     "file": "概述",
-    "url": "/document/path/93513"
+    "url": "/document/path/93513",
+    "doc_id": 25813
   },
   {
     "dir": "政民沟通/居民上报",
     "file": "获取配置的网格及网格负责人",
-    "url": "/document/path/93514"
+    "url": "/document/path/93514",
+    "doc_id": 25638
   },
   {
     "dir": "政民沟通/居民上报",
     "file": "获取单位居民上报数据统计",
-    "url": "/document/path/93515"
+    "url": "/document/path/93515",
+    "doc_id": 25637
   },
   {
     "dir": "政民沟通/居民上报",
     "file": "获取个人居民上报数据统计",
-    "url": "/document/path/93516"
+    "url": "/document/path/93516",
+    "doc_id": 25635
   },
   {
     "dir": "政民沟通/居民上报",
     "file": "获取上报事件分类统计",
-    "url": "/document/path/93517"
+    "url": "/document/path/93517",
+    "doc_id": 25634
   },
   {
     "dir": "政民沟通/居民上报",
     "file": "获取居民上报事件列表",
-    "url": "/document/path/93518"
+    "url": "/document/path/93518",
+    "doc_id": 25908
   },
   {
     "dir": "政民沟通/居民上报",
     "file": "获取居民上报的事件详情信息",
-    "url": "/document/path/93519"
+    "url": "/document/path/93519",
+    "doc_id": 25636
   },
   {
     "dir": "邮件",
     "file": "概述",
-    "url": "/document/path/95486"
+    "url": "/document/path/95486",
+    "doc_id": 37468
   },
   {
     "dir": "邮件/发送邮件",
     "file": "发送普通邮件",
-    "url": "/document/path/97445"
+    "url": "/document/path/97445",
+    "doc_id": 43932
   },
   {
     "dir": "邮件/发送邮件",
     "file": "发送日程邮件",
-    "url": "/document/path/97854"
+    "url": "/document/path/97854",
+    "doc_id": 44632
   },
   {
     "dir": "邮件/发送邮件",
     "file": "发送会议邮件",
-    "url": "/document/path/97855"
+    "url": "/document/path/97855",
+    "doc_id": 44633
   },
   {
     "dir": "邮件/获取接收的邮件",
     "file": "获取收件箱邮件列表",
-    "url": "/document/path/97369"
+    "url": "/document/path/97369",
+    "doc_id": 43518
   },
   {
     "dir": "邮件/获取接收的邮件",
     "file": "获取邮件内容",
-    "url": "/document/path/97979"
+    "url": "/document/path/97979",
+    "doc_id": 44689
   },
   {
     "dir": "邮件/管理应用邮箱账号",
     "file": "更新应用邮箱账号",
-    "url": "/document/path/97373"
+    "url": "/document/path/97373",
+    "doc_id": 43526
   },
   {
     "dir": "邮件/管理应用邮箱账号",
     "file": "查询应用邮箱账号",
-    "url": "/document/path/97991"
+    "url": "/document/path/97991",
+    "doc_id": 44692
   },
   {
     "dir": "邮件/管理邮件群组",
     "file": "创建邮件群组",
-    "url": "/document/path/95510"
+    "url": "/document/path/95510",
+    "doc_id": 37503
   },
   {
     "dir": "邮件/管理邮件群组",
     "file": "更新邮件群组",
-    "url": "/document/path/97995"
+    "url": "/document/path/97995",
+    "doc_id": 44701
   },
   {
     "dir": "邮件/管理邮件群组",
     "file": "删除邮件群组",
-    "url": "/document/path/97996"
+    "url": "/document/path/97996",
+    "doc_id": 44702
   },
   {
     "dir": "邮件/管理邮件群组",
     "file": "获取邮件群组详情",
-    "url": "/document/path/97997"
+    "url": "/document/path/97997",
+    "doc_id": 44703
   },
   {
     "dir": "邮件/管理邮件群组",
     "file": "模糊搜索邮件群组",
-    "url": "/document/path/97998"
+    "url": "/document/path/97998",
+    "doc_id": 44705
   },
   {
     "dir": "邮件/管理公共邮箱",
     "file": "创建公共邮箱",
-    "url": "/document/path/95511"
+    "url": "/document/path/95511",
+    "doc_id": 37504
   },
   {
     "dir": "邮件/管理公共邮箱",
     "file": "更新公共邮箱",
-    "url": "/document/path/98000"
+    "url": "/document/path/98000",
+    "doc_id": 44710
   },
   {
     "dir": "邮件/管理公共邮箱",
     "file": "删除公共邮箱",
-    "url": "/document/path/98001"
+    "url": "/document/path/98001",
+    "doc_id": 44711
   },
   {
     "dir": "邮件/管理公共邮箱",
     "file": "获取公共邮箱详情",
-    "url": "/document/path/98002"
+    "url": "/document/path/98002",
+    "doc_id": 44712
   },
   {
     "dir": "邮件/管理公共邮箱",
     "file": "模糊搜索公共邮箱",
-    "url": "/document/path/98003"
+    "url": "/document/path/98003",
+    "doc_id": 44713
   },
   {
     "dir": "邮件/管理公共邮箱",
     "file": "回调通知",
-    "url": "/document/path/100180"
+    "url": "/document/path/100180",
+    "doc_id": 55395
   },
   {
     "dir": "邮件/管理公共邮箱",
     "file": "获取客户端专用密码列表",
-    "url": "/document/path/100183"
+    "url": "/document/path/100183",
+    "doc_id": 55435
   },
   {
     "dir": "邮件/管理公共邮箱",
     "file": "删除客户端专用密码",
-    "url": "/document/path/100184"
+    "url": "/document/path/100184",
+    "doc_id": 55438
   },
   {
     "dir": "邮件/高级功能账号管理",
     "file": "分配高级功能账号",
-    "url": "/document/path/99316"
+    "url": "/document/path/99316",
+    "doc_id": 49575
   },
   {
     "dir": "邮件/高级功能账号管理",
     "file": "取消高级功能账号",
-    "url": "/document/path/99317"
+    "url": "/document/path/99317",
+    "doc_id": 49576
   },
   {
     "dir": "邮件/高级功能账号管理",
     "file": "获取高级功能账号列表",
-    "url": "/document/path/99318"
+    "url": "/document/path/99318",
+    "doc_id": 49577
   },
   {
     "dir": "邮件",
     "file": "禁用/启用邮箱账号",
-    "url": "/document/path/95512"
+    "url": "/document/path/95512",
+    "doc_id": 37505
   },
   {
     "dir": "邮件/其他邮件客户端登录设置",
     "file": "获取用户功能属性",
-    "url": "/document/path/95513"
+    "url": "/document/path/95513",
+    "doc_id": 37506
   },
   {
     "dir": "邮件/其他邮件客户端登录设置",
     "file": "更改用户功能属性",
-    "url": "/document/path/98008"
+    "url": "/document/path/98008",
+    "doc_id": 44727
   },
   {
     "dir": "邮件",
     "file": "获取邮件未读数",
-    "url": "/document/path/95514"
+    "url": "/document/path/95514",
+    "doc_id": 37507
   },
   {
     "dir": "邮件",
     "file": "回调通知",
-    "url": "/document/path/97495"
+    "url": "/document/path/97495",
+    "doc_id": 44020
   },
   {
     "dir": "文档",
     "file": "概述",
-    "url": "/document/path/97392"
+    "url": "/document/path/97392",
+    "doc_id": 43883
   },
   {
     "dir": "文档/管理文档",
     "file": "新建文档",
-    "url": "/document/path/97460"
+    "url": "/document/path/97460",
+    "doc_id": 43939
   },
   {
     "dir": "文档/管理文档",
     "file": "重命名文档",
-    "url": "/document/path/97736"
+    "url": "/document/path/97736",
+    "doc_id": 44593
   },
   {
     "dir": "文档/管理文档",
     "file": "删除文档",
-    "url": "/document/path/97735"
+    "url": "/document/path/97735",
+    "doc_id": 44592
   },
   {
     "dir": "文档/管理文档",
     "file": "获取文档基础信息",
-    "url": "/document/path/97734"
+    "url": "/document/path/97734",
+    "doc_id": 44590
   },
   {
     "dir": "文档/管理文档",
     "file": "分享文档",
-    "url": "/document/path/97733"
+    "url": "/document/path/97733",
+    "doc_id": 44589
   },
   {
     "dir": "文档/管理文档内容",
     "file": "编辑文档内容",
-    "url": "/document/path/97626"
+    "url": "/document/path/97626",
+    "doc_id": 44293
   },
   {
     "dir": "文档/管理文档内容",
     "file": "获取文档数据",
-    "url": "/document/path/101161"
+    "url": "/document/path/101161",
+    "doc_id": 44378
   },
   {
     "dir": "文档/管理表格内容",
     "file": "编辑表格内容",
-    "url": "/document/path/101168"
+    "url": "/document/path/101168",
+    "doc_id": 60079
   },
   {
     "dir": "文档/管理表格内容",
     "file": "获取表格行列信息",
-    "url": "/document/path/97711"
+    "url": "/document/path/97711",
+    "doc_id": 44543
   },
   {
     "dir": "文档/管理表格内容",
     "file": "获取表格数据",
-    "url": "/document/path/97661"
+    "url": "/document/path/97661",
+    "doc_id": 44380
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "添加子表",
-    "url": "/document/path/99896"
+    "url": "/document/path/99896",
+    "doc_id": 53106
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "删除子表",
-    "url": "/document/path/99899"
+    "url": "/document/path/99899",
+    "doc_id": 53107
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "更新子表",
-    "url": "/document/path/99898"
+    "url": "/document/path/99898",
+    "doc_id": 53108
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "查询子表",
-    "url": "/document/path/101154"
+    "url": "/document/path/101154",
+    "doc_id": 53109
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "添加视图",
-    "url": "/document/path/99900"
+    "url": "/document/path/99900",
+    "doc_id": 53110
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "删除视图",
-    "url": "/document/path/99901"
+    "url": "/document/path/99901",
+    "doc_id": 53111
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "更新视图",
-    "url": "/document/path/99902"
+    "url": "/document/path/99902",
+    "doc_id": 53113
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "查询视图",
-    "url": "/document/path/101155"
+    "url": "/document/path/101155",
+    "doc_id": 53112
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "添加字段",
-    "url": "/document/path/99904"
+    "url": "/document/path/99904",
+    "doc_id": 53114
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "删除字段",
-    "url": "/document/path/99905"
+    "url": "/document/path/99905",
+    "doc_id": 53115
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "更新字段",
-    "url": "/document/path/99906"
+    "url": "/document/path/99906",
+    "doc_id": 53116
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "查询字段",
-    "url": "/document/path/101157"
+    "url": "/document/path/101157",
+    "doc_id": 53117
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "添加记录",
-    "url": "/document/path/99907"
+    "url": "/document/path/99907",
+    "doc_id": 53118
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "删除记录",
-    "url": "/document/path/99908"
+    "url": "/document/path/99908",
+    "doc_id": 53119
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "更新记录",
-    "url": "/document/path/99909"
+    "url": "/document/path/99909",
+    "doc_id": 53120
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "查询记录",
-    "url": "/document/path/101158"
+    "url": "/document/path/101158",
+    "doc_id": 53121
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "添加编组",
-    "url": "/document/path/101100"
+    "url": "/document/path/101100",
+    "doc_id": 59536
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "删除编组",
-    "url": "/document/path/101102"
+    "url": "/document/path/101102",
+    "doc_id": 59538
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "更新编组",
-    "url": "/document/path/101101"
+    "url": "/document/path/101101",
+    "doc_id": 59537
   },
   {
     "dir": "文档/管理智能表格内容",
     "file": "获取编组",
-    "url": "/document/path/101103"
+    "url": "/document/path/101103",
+    "doc_id": 59539
   },
   {
     "dir": "文档/管理智能文档内容",
     "file": "添加页面",
-    "url": "/document/path/101620"
+    "url": "/document/path/101620",
+    "doc_id": 61635
   },
   {
     "dir": "文档/管理智能文档内容",
     "file": "更新页面",
-    "url": "/document/path/101621"
+    "url": "/document/path/101621",
+    "doc_id": 61638
   },
   {
     "dir": "文档/管理智能文档内容",
     "file": "删除页面",
-    "url": "/document/path/101622"
+    "url": "/document/path/101622",
+    "doc_id": 61642
   },
   {
     "dir": "文档/管理智能文档内容",
     "file": "获取页面结构",
-    "url": "/document/path/101619"
+    "url": "/document/path/101619",
+    "doc_id": 61632
   },
   {
     "dir": "文档/管理智能文档内容",
     "file": "添加内容块",
-    "url": "/document/path/101623"
+    "url": "/document/path/101623",
+    "doc_id": 61643
   },
   {
     "dir": "文档/管理智能文档内容",
     "file": "更新内容块",
-    "url": "/document/path/101624"
+    "url": "/document/path/101624",
+    "doc_id": 61665
   },
   {
     "dir": "文档/管理智能文档内容",
     "file": "删除内容块",
-    "url": "/document/path/101625"
+    "url": "/document/path/101625",
+    "doc_id": 61691
   },
   {
     "dir": "文档/管理智能文档内容",
     "file": "获取内容块列表",
-    "url": "/document/path/101626"
+    "url": "/document/path/101626",
+    "doc_id": 61692
   },
   {
     "dir": "文档/管理智能文档内容",
     "file": "导出内容块",
-    "url": "/document/path/101627"
+    "url": "/document/path/101627",
+    "doc_id": 61694
   },
   {
     "dir": "文档/管理智能文档内容",
     "file": "获取数据源",
-    "url": "/document/path/101628"
+    "url": "/document/path/101628",
+    "doc_id": 61707
   },
   {
     "dir": "文档/管理智能文档内容",
     "file": "添加数据表",
-    "url": "/document/path/101629"
+    "url": "/document/path/101629",
+    "doc_id": 61708
   },
   {
     "dir": "文档/管理智能文档内容",
     "file": "删除数据表",
-    "url": "/document/path/101630"
+    "url": "/document/path/101630",
+    "doc_id": 61709
   },
   {
     "dir": "文档/管理智能文档内容",
     "file": "更新数据表",
-    "url": "/document/path/101631"
+    "url": "/document/path/101631",
+    "doc_id": 61741
   },
   {
     "dir": "文档/管理智能文档内容",
     "file": "发布智能文档",
-    "url": "/document/path/101616"
+    "url": "/document/path/101616",
+    "doc_id": 61622
   },
   {
     "dir": "文档/管理智能文档内容",
     "file": "取消发布智能文档",
-    "url": "/document/path/101617"
+    "url": "/document/path/101617",
+    "doc_id": 61628
   },
   {
     "dir": "文档/管理智能文档内容",
     "file": "修改发布页可查看范围",
-    "url": "/document/path/101618"
+    "url": "/document/path/101618",
+    "doc_id": 61630
   },
   {
     "dir": "文档/设置文档权限",
     "file": "获取文档权限信息",
-    "url": "/document/path/97461"
+    "url": "/document/path/97461",
+    "doc_id": 43941
   },
   {
     "dir": "文档/设置文档权限",
     "file": "修改文档加入规则",
-    "url": "/document/path/97778"
+    "url": "/document/path/97778",
+    "doc_id": 44606
   },
   {
     "dir": "文档/设置文档权限",
     "file": "修改文档成员与权限",
-    "url": "/document/path/97781"
+    "url": "/document/path/97781",
+    "doc_id": 44607
   },
   {
     "dir": "文档/设置文档权限",
     "file": "修改文档安全设置",
-    "url": "/document/path/97782"
+    "url": "/document/path/97782",
+    "doc_id": 44608
   },
   {
     "dir": "文档/设置文档权限",
     "file": "管理智能表格内容权限",
-    "url": "/document/path/99935"
+    "url": "/document/path/99935",
+    "doc_id": 53864
   },
   {
     "dir": "文档/管理收集表",
     "file": "创建收集表",
-    "url": "/document/path/97462"
+    "url": "/document/path/97462",
+    "doc_id": 43942
   },
   {
     "dir": "文档/管理收集表",
     "file": "编辑收集表",
-    "url": "/document/path/97816"
+    "url": "/document/path/97816",
+    "doc_id": 44610
   },
   {
     "dir": "文档/管理收集表",
     "file": "获取收集表信息",
-    "url": "/document/path/97817"
+    "url": "/document/path/97817",
+    "doc_id": 44611
   },
   {
     "dir": "文档/管理收集表",
     "file": "收集表的统计信息查询",
-    "url": "/document/path/97818"
+    "url": "/document/path/97818",
+    "doc_id": 44612
   },
   {
     "dir": "文档/管理收集表",
     "file": "读取收集表答案",
-    "url": "/document/path/97819"
+    "url": "/document/path/97819",
+    "doc_id": 44613
   },
   {
     "dir": "文档/回调通知",
     "file": "概述",
-    "url": "/document/path/97316"
+    "url": "/document/path/97316",
+    "doc_id": 43019
   },
   {
     "dir": "文档/回调通知",
     "file": "修改文档成员事件",
-    "url": "/document/path/97833"
+    "url": "/document/path/97833",
+    "doc_id": 44621
   },
   {
     "dir": "文档/回调通知",
     "file": "删除文档事件",
-    "url": "/document/path/97834"
+    "url": "/document/path/97834",
+    "doc_id": 44622
   },
   {
     "dir": "文档/回调通知",
     "file": "收集表完成事件",
-    "url": "/document/path/97835"
+    "url": "/document/path/97835",
+    "doc_id": 44623
   },
   {
     "dir": "文档/回调通知",
     "file": "删除收集表事件",
-    "url": "/document/path/98095"
+    "url": "/document/path/98095",
+    "doc_id": 45066
   },
   {
     "dir": "文档/回调通知",
     "file": "修改收集表设置事件",
-    "url": "/document/path/98096"
+    "url": "/document/path/98096",
+    "doc_id": 45068
   },
   {
     "dir": "文档/回调通知",
     "file": "字段变更事件",
-    "url": "/document/path/100987"
+    "url": "/document/path/100987",
+    "doc_id": 58864
   },
   {
     "dir": "文档/回调通知",
     "file": "记录变更事件",
-    "url": "/document/path/100986"
+    "url": "/document/path/100986",
+    "doc_id": 58863
   },
   {
     "dir": "文档/接收外部数据到智能表格",
     "file": "概述",
-    "url": "/document/path/101239"
+    "url": "/document/path/101239",
+    "doc_id": 60593
   },
   {
     "dir": "文档/接收外部数据到智能表格",
     "file": "添加记录",
-    "url": "/document/path/101240"
+    "url": "/document/path/101240",
+    "doc_id": 60594
   },
   {
     "dir": "文档/接收外部数据到智能表格",
     "file": "更新记录",
-    "url": "/document/path/101241"
+    "url": "/document/path/101241",
+    "doc_id": 60595
   },
   {
     "dir": "文档/高级功能账号管理",
     "file": "分配高级功能账号",
-    "url": "/document/path/99516"
+    "url": "/document/path/99516",
+    "doc_id": 50761
   },
   {
     "dir": "文档/高级功能账号管理",
     "file": "取消高级功能账号",
-    "url": "/document/path/99517"
+    "url": "/document/path/99517",
+    "doc_id": 50763
   },
   {
     "dir": "文档/高级功能账号管理",
     "file": "获取高级功能账号列表",
-    "url": "/document/path/99518"
+    "url": "/document/path/99518",
+    "doc_id": 50764
   },
   {
     "dir": "文档/素材管理",
     "file": "上传文档图片",
-    "url": "/document/path/99933"
+    "url": "/document/path/99933",
+    "doc_id": 53863
+  },
+  {
+    "dir": "文档/素材管理",
+    "file": "上传文档文件",
+    "url": "/document/path/101870",
+    "doc_id": 62456
+  },
+  {
+    "dir": "文档/素材管理",
+    "file": "分块上传文档文件",
+    "url": "/document/path/101871",
+    "doc_id": 62457
   },
   {
     "dir": "日程",
     "file": "概述",
-    "url": "/document/path/93624"
+    "url": "/document/path/93624",
+    "doc_id": 18555
   },
   {
     "dir": "日程/管理日历",
     "file": "创建日历",
-    "url": "/document/path/93647"
+    "url": "/document/path/93647",
+    "doc_id": 26902
   },
   {
     "dir": "日程/管理日历",
     "file": "更新日历",
-    "url": "/document/path/97716"
+    "url": "/document/path/97716",
+    "doc_id": 44557
   },
   {
     "dir": "日程/管理日历",
     "file": "获取日历详情",
-    "url": "/document/path/97717"
+    "url": "/document/path/97717",
+    "doc_id": 44558
   },
   {
     "dir": "日程/管理日历",
     "file": "删除日历",
-    "url": "/document/path/97718"
+    "url": "/document/path/97718",
+    "doc_id": 44559
   },
   {
     "dir": "日程/管理日程",
     "file": "创建日程",
-    "url": "/document/path/93648"
+    "url": "/document/path/93648",
+    "doc_id": 26903
   },
   {
     "dir": "日程/管理日程",
     "file": "更新日程",
-    "url": "/document/path/97720"
+    "url": "/document/path/97720",
+    "doc_id": 44567
   },
   {
     "dir": "日程/管理日程",
     "file": "更新重复日程",
-    "url": "/document/path/96204"
+    "url": "/document/path/96204",
+    "doc_id": 41941
   },
   {
     "dir": "日程/管理日程",
     "file": "新增日程参与者",
-    "url": "/document/path/97721"
+    "url": "/document/path/97721",
+    "doc_id": 44568
   },
   {
     "dir": "日程/管理日程",
     "file": "删除日程参与者",
-    "url": "/document/path/97722"
+    "url": "/document/path/97722",
+    "doc_id": 44569
   },
   {
     "dir": "日程/管理日程",
     "file": "获取日历下的日程列表",
-    "url": "/document/path/97723"
+    "url": "/document/path/97723",
+    "doc_id": 44570
   },
   {
     "dir": "日程/管理日程",
     "file": "获取日程详情",
-    "url": "/document/path/97724"
+    "url": "/document/path/97724",
+    "doc_id": 44571
   },
   {
     "dir": "日程/管理日程",
     "file": "取消日程",
-    "url": "/document/path/97725"
+    "url": "/document/path/97725",
+    "doc_id": 44573
   },
   {
     "dir": "日程/回调通知",
     "file": "概述",
-    "url": "/document/path/93651"
+    "url": "/document/path/93651",
+    "doc_id": 26904
   },
   {
     "dir": "日程/回调通知",
     "file": "删除日历事件",
-    "url": "/document/path/97728"
+    "url": "/document/path/97728",
+    "doc_id": 44583
   },
   {
     "dir": "日程/回调通知",
     "file": "修改日历事件",
-    "url": "/document/path/97730"
+    "url": "/document/path/97730",
+    "doc_id": 44584
   },
   {
     "dir": "日程/回调通知",
     "file": "修改日程事件",
-    "url": "/document/path/97731"
+    "url": "/document/path/97731",
+    "doc_id": 44585
   },
   {
     "dir": "日程/回调通知",
     "file": "删除日程事件",
-    "url": "/document/path/97732"
+    "url": "/document/path/97732",
+    "doc_id": 44587
   },
   {
     "dir": "日程/回调通知",
     "file": "日程回执事件",
-    "url": "/document/path/98111"
+    "url": "/document/path/98111",
+    "doc_id": 45406
   },
   {
     "dir": "待办",
     "file": "获取待办详情",
-    "url": "/document/path/101524"
+    "url": "/document/path/101524",
+    "doc_id": 61341
   },
   {
     "dir": "待办",
     "file": "更新待办状态",
-    "url": "/document/path/101534"
+    "url": "/document/path/101534",
+    "doc_id": 61393
   },
   {
     "dir": "会议",
     "file": "概述",
-    "url": "/document/path/93626"
+    "url": "/document/path/93626",
+    "doc_id": 25775
   },
   {
     "dir": "会议/预约会议基础管理",
     "file": "创建预约会议",
-    "url": "/document/path/99104"
+    "url": "/document/path/99104",
+    "doc_id": 25245
   },
   {
     "dir": "会议/预约会议基础管理",
     "file": "修改预约会议",
-    "url": "/document/path/99047"
+    "url": "/document/path/99047",
+    "doc_id": 25434
   },
   {
     "dir": "会议/预约会议基础管理",
     "file": "取消预约会议",
-    "url": "/document/path/99048"
+    "url": "/document/path/99048",
+    "doc_id": 25248
   },
   {
     "dir": "会议/预约会议基础管理",
     "file": "获取会议详情",
-    "url": "/document/path/99049"
+    "url": "/document/path/99049",
+    "doc_id": 25246
   },
   {
     "dir": "会议/预约会议基础管理",
     "file": "获取成员会议ID列表",
-    "url": "/document/path/99050"
+    "url": "/document/path/99050",
+    "doc_id": 25438
   },
   {
     "dir": "会议/会议统计管理",
     "file": "获取会议发起记录",
-    "url": "/document/path/99651"
+    "url": "/document/path/99651",
+    "doc_id": 52624
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "创建预约会议",
-    "url": "/document/path/98148"
+    "url": "/document/path/98148",
+    "doc_id": 45733
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "修改预约会议",
-    "url": "/document/path/98154"
+    "url": "/document/path/98154",
+    "doc_id": 45762
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "取消预约会议",
-    "url": "/document/path/98153"
+    "url": "/document/path/98153",
+    "doc_id": 45756
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "获取会议详情",
-    "url": "/document/path/98149"
+    "url": "/document/path/98149",
+    "doc_id": 45739
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "获取会议受邀成员列表",
-    "url": "/document/path/98160"
+    "url": "/document/path/98160",
+    "doc_id": 45799
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "更新会议受邀成员列表",
-    "url": "/document/path/98162"
+    "url": "/document/path/98162",
+    "doc_id": 45821
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "获取成员会议ID列表",
-    "url": "/document/path/98714"
+    "url": "/document/path/98714",
+    "doc_id": 25438
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "创建用户专属参会链接",
-    "url": "/document/path/98818"
+    "url": "/document/path/98818",
+    "doc_id": 47223
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "获取用户专属参会链接",
-    "url": "/document/path/98819"
+    "url": "/document/path/98819",
+    "doc_id": 47225
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "获取实时会中成员列表",
-    "url": "/document/path/98157"
+    "url": "/document/path/98157",
+    "doc_id": 45780
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "获取已参会成员列表",
-    "url": "/document/path/98156"
+    "url": "/document/path/98156",
+    "doc_id": 45769
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "获取实时等候室成员列表",
-    "url": "/document/path/98163"
+    "url": "/document/path/98163",
+    "doc_id": 45824
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "获取等候室成员记录",
-    "url": "/document/path/98164"
+    "url": "/document/path/98164",
+    "doc_id": 45825
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "获取成员设备是否入会",
-    "url": "/document/path/98165"
+    "url": "/document/path/98165",
+    "doc_id": 45835
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "获取会议嘉宾列表",
-    "url": "/document/path/99039"
+    "url": "/document/path/99039",
+    "doc_id": 47248
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "更新会议嘉宾列表",
-    "url": "/document/path/99040"
+    "url": "/document/path/99040",
+    "doc_id": 47249
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "获取会议健康度",
-    "url": "/document/path/98821"
+    "url": "/document/path/98821",
+    "doc_id": 47227
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "修改会议报名配置",
-    "url": "/document/path/98797"
+    "url": "/document/path/98797",
+    "doc_id": 47185
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "获取会议报名配置",
-    "url": "/document/path/98800"
+    "url": "/document/path/98800",
+    "doc_id": 47194
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "获取会议成员报名 ID",
-    "url": "/document/path/98794"
+    "url": "/document/path/98794",
+    "doc_id": 47182
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "获取会议报名信息",
-    "url": "/document/path/98810"
+    "url": "/document/path/98810",
+    "doc_id": 47207
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "审批会议报名信息",
-    "url": "/document/path/98807"
+    "url": "/document/path/98807",
+    "doc_id": 47204
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "导入会议报名信息",
-    "url": "/document/path/98816"
+    "url": "/document/path/98816",
+    "doc_id": 47221
   },
   {
     "dir": "会议/预约会议高级管理",
     "file": "删除会议报名信息",
-    "url": "/document/path/98817"
+    "url": "/document/path/98817",
+    "doc_id": 47222
   },
   {
     "dir": "会议/会中控制管理",
     "file": "管理会中设置",
-    "url": "/document/path/98175"
+    "url": "/document/path/98175",
+    "doc_id": 45855
   },
   {
     "dir": "会议/会中控制管理",
     "file": "管理联席主持人",
-    "url": "/document/path/98180"
+    "url": "/document/path/98180",
+    "doc_id": 45860
   },
   {
     "dir": "会议/会中控制管理",
     "file": "静音成员",
-    "url": "/document/path/98184"
+    "url": "/document/path/98184",
+    "doc_id": 45865
   },
   {
     "dir": "会议/会中控制管理",
     "file": "关闭或开启成员视频",
-    "url": "/document/path/98189"
+    "url": "/document/path/98189",
+    "doc_id": 45886
   },
   {
     "dir": "会议/会中控制管理",
     "file": "关闭成员屏幕共享",
-    "url": "/document/path/98185"
+    "url": "/document/path/98185",
+    "doc_id": 45866
   },
   {
     "dir": "会议/会中控制管理",
     "file": "修改成员在会中显示的昵称",
-    "url": "/document/path/98188"
+    "url": "/document/path/98188",
+    "doc_id": 45876
   },
   {
     "dir": "会议/会中控制管理",
     "file": "管理等候室成员",
-    "url": "/document/path/98186"
+    "url": "/document/path/98186",
+    "doc_id": 45873
   },
   {
     "dir": "会议/会中控制管理",
     "file": "移出成员",
-    "url": "/document/path/98181"
+    "url": "/document/path/98181",
+    "doc_id": 45862
   },
   {
     "dir": "会议/会中控制管理",
     "file": "结束会议",
-    "url": "/document/path/98187"
+    "url": "/document/path/98187",
+    "doc_id": 45875
   },
   {
     "dir": "会议/会中控制管理",
     "file": "创建会议投票主题",
-    "url": "/document/path/98834"
+    "url": "/document/path/98834",
+    "doc_id": 47252
   },
   {
     "dir": "会议/会中控制管理",
     "file": "修改会议投票主题",
-    "url": "/document/path/98835"
+    "url": "/document/path/98835",
+    "doc_id": 47253
   },
   {
     "dir": "会议/会中控制管理",
     "file": "获取会议投票列表",
-    "url": "/document/path/98836"
+    "url": "/document/path/98836",
+    "doc_id": 47255
   },
   {
     "dir": "会议/会中控制管理",
     "file": "获取会议投票主题信息",
-    "url": "/document/path/98837"
+    "url": "/document/path/98837",
+    "doc_id": 47258
   },
   {
     "dir": "会议/会中控制管理",
     "file": "获取会议投票详情",
-    "url": "/document/path/98838"
+    "url": "/document/path/98838",
+    "doc_id": 47263
   },
   {
     "dir": "会议/会中控制管理",
     "file": "删除会议投票",
-    "url": "/document/path/98839"
+    "url": "/document/path/98839",
+    "doc_id": 47270
   },
   {
     "dir": "会议/会中控制管理",
     "file": "发起会议投票",
-    "url": "/document/path/98840"
+    "url": "/document/path/98840",
+    "doc_id": 47276
   },
   {
     "dir": "会议/会中控制管理",
     "file": "结束会议投票",
-    "url": "/document/path/98841"
+    "url": "/document/path/98841",
+    "doc_id": 47277
   },
   {
     "dir": "会议/网络研讨会 (Webinar) 管理",
     "file": "创建网络研讨会",
-    "url": "/document/path/98842"
+    "url": "/document/path/98842",
+    "doc_id": 47278
   },
   {
     "dir": "会议/网络研讨会 (Webinar) 管理",
     "file": "修改网络研讨会",
-    "url": "/document/path/98843"
+    "url": "/document/path/98843",
+    "doc_id": 47279
   },
   {
     "dir": "会议/网络研讨会 (Webinar) 管理",
     "file": "取消网络研讨会",
-    "url": "/document/path/98870"
+    "url": "/document/path/98870",
+    "doc_id": 47378
   },
   {
     "dir": "会议/网络研讨会 (Webinar) 管理",
     "file": "获取网络研讨会详情",
-    "url": "/document/path/98860"
+    "url": "/document/path/98860",
+    "doc_id": 47342
   },
   {
     "dir": "会议/网络研讨会 (Webinar) 管理",
     "file": "获取网络研讨会嘉宾列表",
-    "url": "/document/path/98871"
+    "url": "/document/path/98871",
+    "doc_id": 47380
   },
   {
     "dir": "会议/网络研讨会 (Webinar) 管理",
     "file": "更新网络研讨会嘉宾列表",
-    "url": "/document/path/98872"
+    "url": "/document/path/98872",
+    "doc_id": 47382
   },
   {
     "dir": "会议/网络研讨会 (Webinar) 管理",
     "file": "管理网络研讨会暖场配置",
-    "url": "/document/path/98882"
+    "url": "/document/path/98882",
+    "doc_id": 47416
   },
   {
     "dir": "会议/网络研讨会 (Webinar) 管理",
     "file": "修改网络研讨会报名配置",
-    "url": "/document/path/98875"
+    "url": "/document/path/98875",
+    "doc_id": 47398
   },
   {
     "dir": "会议/网络研讨会 (Webinar) 管理",
     "file": "获取网络研讨会报名配置",
-    "url": "/document/path/98874"
+    "url": "/document/path/98874",
+    "doc_id": 47395
   },
   {
     "dir": "会议/网络研讨会 (Webinar) 管理",
     "file": "获取网络研讨会成员报名 ID",
-    "url": "/document/path/98873"
+    "url": "/document/path/98873",
+    "doc_id": 47383
   },
   {
     "dir": "会议/网络研讨会 (Webinar) 管理",
     "file": "获取网络研讨会报名信息",
-    "url": "/document/path/98876"
+    "url": "/document/path/98876",
+    "doc_id": 47399
   },
   {
     "dir": "会议/网络研讨会 (Webinar) 管理",
     "file": "审批网络研讨会报名信息",
-    "url": "/document/path/98877"
+    "url": "/document/path/98877",
+    "doc_id": 47401
   },
   {
     "dir": "会议/网络研讨会 (Webinar) 管理",
     "file": "导入网络研讨会报名信息",
-    "url": "/document/path/98880"
+    "url": "/document/path/98880",
+    "doc_id": 47413
   },
   {
     "dir": "会议/网络研讨会 (Webinar) 管理",
     "file": "删除网络研讨会报名信息",
-    "url": "/document/path/98881"
+    "url": "/document/path/98881",
+    "doc_id": 47414
   },
   {
     "dir": "会议/电话入会（PSTN）管理",
     "file": "批量外呼",
-    "url": "/document/path/98823"
+    "url": "/document/path/98823",
+    "doc_id": 47228
   },
   {
     "dir": "会议/电话入会（PSTN）管理",
     "file": "获取会议的外呼状态",
-    "url": "/document/path/98824"
+    "url": "/document/path/98824",
+    "doc_id": 47229
   },
   {
     "dir": "会议/电话入会（PSTN）管理",
     "file": "获取电话入会的成员ID",
-    "url": "/document/path/98825"
+    "url": "/document/path/98825",
+    "doc_id": 47230
   },
   {
     "dir": "会议/Rooms会议室管理",
     "file": "预定Rooms会议室",
-    "url": "/document/path/98791"
+    "url": "/document/path/98791",
+    "doc_id": 47179
   },
   {
     "dir": "会议/Rooms会议室管理",
     "file": "释放Rooms会议室",
-    "url": "/document/path/98792"
+    "url": "/document/path/98792",
+    "doc_id": 47180
   },
   {
     "dir": "会议/Rooms会议室管理",
     "file": "获取Rooms会议室列表",
-    "url": "/document/path/98795"
+    "url": "/document/path/98795",
+    "doc_id": 47183
   },
   {
     "dir": "会议/Rooms会议室管理",
     "file": "获取Rooms会议室详情",
-    "url": "/document/path/98793"
+    "url": "/document/path/98793",
+    "doc_id": 47181
   },
   {
     "dir": "会议/Rooms会议室管理",
     "file": "获取Rooms会议室配置项",
-    "url": "/document/path/98802"
+    "url": "/document/path/98802",
+    "doc_id": 47197
   },
   {
     "dir": "会议/Rooms会议室管理",
     "file": "获取Rooms会议室下的会议列表",
-    "url": "/document/path/98796"
+    "url": "/document/path/98796",
+    "doc_id": 47184
   },
   {
     "dir": "会议/Rooms会议室管理",
     "file": "获取设备列表",
-    "url": "/document/path/98798"
+    "url": "/document/path/98798",
+    "doc_id": 47186
   },
   {
     "dir": "会议/Rooms会议室管理",
     "file": "获取控制器列表",
-    "url": "/document/path/98799"
+    "url": "/document/path/98799",
+    "doc_id": 47189
   },
   {
     "dir": "会议/Rooms会议室管理",
     "file": "获取Rooms会议室资源",
-    "url": "/document/path/98809"
+    "url": "/document/path/98809",
+    "doc_id": 47206
   },
   {
     "dir": "会议/Rooms会议室管理",
     "file": "呼叫Rooms会议室",
-    "url": "/document/path/98804"
+    "url": "/document/path/98804",
+    "doc_id": 47200
   },
   {
     "dir": "会议/Rooms会议室管理",
     "file": "取消呼叫Rooms会议室",
-    "url": "/document/path/98805"
+    "url": "/document/path/98805",
+    "doc_id": 47202
   },
   {
     "dir": "会议/Rooms会议室管理",
     "file": "获取Rooms会议室应答状态",
-    "url": "/document/path/98806"
+    "url": "/document/path/98806",
+    "doc_id": 47203
   },
   {
     "dir": "会议/会议室连接器（MRA）管理",
     "file": "获取 MRA 状态信息",
-    "url": "/document/path/98786"
+    "url": "/document/path/98786",
+    "doc_id": 47165
   },
   {
     "dir": "会议/会议室连接器（MRA）管理",
     "file": "切换 MRA 默认布局",
-    "url": "/document/path/98787"
+    "url": "/document/path/98787",
+    "doc_id": 47174
   },
   {
     "dir": "会议/会议室连接器（MRA）管理",
     "file": "设置 MRA 举手或手放下",
-    "url": "/document/path/98788"
+    "url": "/document/path/98788",
+    "doc_id": 47177
   },
   {
     "dir": "会议/会议室连接器（MRA）管理",
     "file": "挂断 MRA 呼叫",
-    "url": "/document/path/98789"
+    "url": "/document/path/98789",
+    "doc_id": 47178
   },
   {
     "dir": "会议/会议布局和背景管理",
     "file": "获取布局模板列表",
-    "url": "/document/path/98844"
+    "url": "/document/path/98844",
+    "doc_id": 47291
   },
   {
     "dir": "会议/会议布局和背景管理",
     "file": "添加会议基础布局",
-    "url": "/document/path/98845"
+    "url": "/document/path/98845",
+    "doc_id": 47292
   },
   {
     "dir": "会议/会议布局和背景管理",
     "file": "添加会议高级布局",
-    "url": "/document/path/98861"
+    "url": "/document/path/98861",
+    "doc_id": 47359
   },
   {
     "dir": "会议/会议布局和背景管理",
     "file": "修改会议基础布局",
-    "url": "/document/path/98846"
+    "url": "/document/path/98846",
+    "doc_id": 47293
   },
   {
     "dir": "会议/会议布局和背景管理",
     "file": "修改会议高级布局",
-    "url": "/document/path/98868"
+    "url": "/document/path/98868",
+    "doc_id": 47367
   },
   {
     "dir": "会议/会议布局和背景管理",
     "file": "设置会议默认布局",
-    "url": "/document/path/98847"
+    "url": "/document/path/98847",
+    "doc_id": 47294
   },
   {
     "dir": "会议/会议布局和背景管理",
     "file": "设置高级布局",
-    "url": "/document/path/98869"
+    "url": "/document/path/98869",
+    "doc_id": 47368
   },
   {
     "dir": "会议/会议布局和背景管理",
     "file": "获取会议布局列表",
-    "url": "/document/path/98862"
+    "url": "/document/path/98862",
+    "doc_id": 47360
   },
   {
     "dir": "会议/会议布局和背景管理",
     "file": "获取用户布局",
-    "url": "/document/path/98865"
+    "url": "/document/path/98865",
+    "doc_id": 47365
   },
   {
     "dir": "会议/会议布局和背景管理",
     "file": "批量删除布局",
-    "url": "/document/path/98866"
+    "url": "/document/path/98866",
+    "doc_id": 47366
   },
   {
     "dir": "会议/会议布局和背景管理",
     "file": "添加会议背景",
-    "url": "/document/path/98851"
+    "url": "/document/path/98851",
+    "doc_id": 47298
   },
   {
     "dir": "会议/会议布局和背景管理",
     "file": "设置会议默认背景",
-    "url": "/document/path/98852"
+    "url": "/document/path/98852",
+    "doc_id": 47299
   },
   {
     "dir": "会议/会议布局和背景管理",
     "file": "获取会议背景列表",
-    "url": "/document/path/98856"
+    "url": "/document/path/98856",
+    "doc_id": 47302
   },
   {
     "dir": "会议/会议布局和背景管理",
     "file": "删除会议背景",
-    "url": "/document/path/98853"
+    "url": "/document/path/98853",
+    "doc_id": 47300
   },
   {
     "dir": "会议/会议布局和背景管理",
     "file": "批量删除会议背景",
-    "url": "/document/path/98854"
+    "url": "/document/path/98854",
+    "doc_id": 47301
   },
   {
     "dir": "会议/录制管理",
     "file": "获取会议录制列表",
-    "url": "/document/path/98192"
+    "url": "/document/path/98192",
+    "doc_id": 45889
   },
   {
     "dir": "会议/录制管理",
     "file": "获取录制文件访问统计",
-    "url": "/document/path/98209"
+    "url": "/document/path/98209",
+    "doc_id": 45914
   },
   {
     "dir": "会议/录制管理",
     "file": "修改会议录制共享设置",
-    "url": "/document/path/98208"
+    "url": "/document/path/98208",
+    "doc_id": 45912
   },
   {
     "dir": "会议/录制管理",
     "file": "删除会议录制",
-    "url": "/document/path/98206"
+    "url": "/document/path/98206",
+    "doc_id": 45909
   },
   {
     "dir": "会议/录制管理",
     "file": "删除单个录制文件",
-    "url": "/document/path/98207"
+    "url": "/document/path/98207",
+    "doc_id": 45910
   },
   {
     "dir": "会议/录制管理",
     "file": "获取单个录制文件详情",
-    "url": "/document/path/98205"
+    "url": "/document/path/98205",
+    "doc_id": 45905
   },
   {
     "dir": "会议/录制管理",
     "file": "获取会议录制地址",
-    "url": "/document/path/98196"
+    "url": "/document/path/98196",
+    "doc_id": 45897
   },
   {
     "dir": "会议/录制管理",
     "file": "获取录制转写段落信息",
-    "url": "/document/path/98212"
+    "url": "/document/path/98212",
+    "doc_id": 45920
   },
   {
     "dir": "会议/录制管理",
     "file": "获取录制转写详情",
-    "url": "/document/path/98211"
+    "url": "/document/path/98211",
+    "doc_id": 45916
   },
   {
     "dir": "会议/录制管理",
     "file": "获取录制转写搜索结果",
-    "url": "/document/path/98213"
+    "url": "/document/path/98213",
+    "doc_id": 45921
   },
   {
     "dir": "会议/高级功能账号管理",
     "file": "分配高级功能账号",
-    "url": "/document/path/99508"
+    "url": "/document/path/99508",
+    "doc_id": 50750
   },
   {
     "dir": "会议/高级功能账号管理",
     "file": "取消高级功能账号",
-    "url": "/document/path/99509"
+    "url": "/document/path/99509",
+    "doc_id": 50756
   },
   {
     "dir": "会议/高级功能账号管理",
     "file": "获取高级功能账号列表",
-    "url": "/document/path/99510"
+    "url": "/document/path/99510",
+    "doc_id": 50757
   },
   {
     "dir": "会议/回调通知",
     "file": "概述",
-    "url": "/document/path/99103"
+    "url": "/document/path/99103",
+    "doc_id": 48645
   },
   {
     "dir": "会议/回调通知",
     "file": "修改会议事件",
-    "url": "/document/path/99081"
+    "url": "/document/path/99081",
+    "doc_id": 48488
   },
   {
     "dir": "会议/回调通知",
     "file": "取消会议事件",
-    "url": "/document/path/99082"
+    "url": "/document/path/99082",
+    "doc_id": 48489
   },
   {
     "dir": "会议/回调通知",
     "file": "会议开始事件",
-    "url": "/document/path/98333"
+    "url": "/document/path/98333",
+    "doc_id": 46054
   },
   {
     "dir": "会议/回调通知",
     "file": "会议结束事件",
-    "url": "/document/path/98337"
+    "url": "/document/path/98337",
+    "doc_id": 46059
   },
   {
     "dir": "会议/回调通知",
     "file": "会议全体静音事件",
-    "url": "/document/path/98341"
+    "url": "/document/path/98341",
+    "doc_id": 46063
   },
   {
     "dir": "会议/回调通知",
     "file": "会议解除全体静音事件",
-    "url": "/document/path/98345"
+    "url": "/document/path/98345",
+    "doc_id": 46067
   },
   {
     "dir": "会议/回调通知",
     "file": "成员入会事件",
-    "url": "/document/path/98348"
+    "url": "/document/path/98348",
+    "doc_id": 46070
   },
   {
     "dir": "会议/回调通知",
     "file": "成员离会事件",
-    "url": "/document/path/98352"
+    "url": "/document/path/98352",
+    "doc_id": 46078
   },
   {
     "dir": "会议/回调通知",
     "file": "成员等待主持人入会事件",
-    "url": "/document/path/98353"
+    "url": "/document/path/98353",
+    "doc_id": 46079
   },
   {
     "dir": "会议/回调通知",
     "file": "成员进入等候室事件",
-    "url": "/document/path/98354"
+    "url": "/document/path/98354",
+    "doc_id": 46081
   },
   {
     "dir": "会议/回调通知",
     "file": "成员离开等候室事件",
-    "url": "/document/path/98355"
+    "url": "/document/path/98355",
+    "doc_id": 46082
   },
   {
     "dir": "会议/回调通知",
     "file": "成员从等候室进入会议事件",
-    "url": "/document/path/98393"
+    "url": "/document/path/98393",
+    "doc_id": 46179
   },
   {
     "dir": "会议/回调通知",
     "file": "成员从会议中被移入等候室事件",
-    "url": "/document/path/98394"
+    "url": "/document/path/98394",
+    "doc_id": 46180
   },
   {
     "dir": "会议/回调通知",
     "file": "共享屏幕开启事件",
-    "url": "/document/path/98395"
+    "url": "/document/path/98395",
+    "doc_id": 46181
   },
   {
     "dir": "会议/回调通知",
     "file": "共享屏幕结束事件",
-    "url": "/document/path/98396"
+    "url": "/document/path/98396",
+    "doc_id": 46182
   },
   {
     "dir": "会议/回调通知",
     "file": "会议成员角色变更事件",
-    "url": "/document/path/98397"
+    "url": "/document/path/98397",
+    "doc_id": 46186
   },
   {
     "dir": "会议/回调通知",
     "file": "网络研讨会成员角色变更事件",
-    "url": "/document/path/98771"
+    "url": "/document/path/98771",
+    "doc_id": 47133
   },
   {
     "dir": "会议/回调通知",
     "file": "网络研讨会暖场上传结果",
-    "url": "/document/path/98773"
+    "url": "/document/path/98773",
+    "doc_id": 47138
   },
   {
     "dir": "会议/回调通知",
     "file": "PSTN 外呼状态更新事件",
-    "url": "/document/path/98774"
+    "url": "/document/path/98774",
+    "doc_id": 47142
   },
   {
     "dir": "会议/回调通知",
     "file": "素材上传结果",
-    "url": "/document/path/98775"
+    "url": "/document/path/98775",
+    "doc_id": 47145
   },
   {
     "dir": "会议/回调通知",
     "file": "开始云录制事件",
-    "url": "/document/path/98398"
+    "url": "/document/path/98398",
+    "doc_id": 46187
   },
   {
     "dir": "会议/回调通知",
     "file": "暂停云录制事件",
-    "url": "/document/path/98399"
+    "url": "/document/path/98399",
+    "doc_id": 46188
   },
   {
     "dir": "会议/回调通知",
     "file": "恢复云录制事件",
-    "url": "/document/path/98400"
+    "url": "/document/path/98400",
+    "doc_id": 46190
   },
   {
     "dir": "会议/回调通知",
     "file": "停止云录制事件",
-    "url": "/document/path/98401"
+    "url": "/document/path/98401",
+    "doc_id": 46191
   },
   {
     "dir": "会议/回调通知",
     "file": "云录制已完成事件",
-    "url": "/document/path/98402"
+    "url": "/document/path/98402",
+    "doc_id": 46192
   },
   {
     "dir": "会议/回调通知",
     "file": "删除云录制事件",
-    "url": "/document/path/98404"
+    "url": "/document/path/98404",
+    "doc_id": 46194
   },
   {
     "dir": "会议/回调通知",
     "file": "用户报名事件",
-    "url": "/document/path/98781"
+    "url": "/document/path/98781",
+    "doc_id": 47152
   },
   {
     "dir": "会议/回调通知",
     "file": "用户取消报名事件",
-    "url": "/document/path/98782"
+    "url": "/document/path/98782",
+    "doc_id": 47153
   },
   {
     "dir": "会议/回调通知",
     "file": "会议室应答事件",
-    "url": "/document/path/98783"
+    "url": "/document/path/98783",
+    "doc_id": 47154
   },
   {
     "dir": "会议/回调通知",
     "file": "会议发起事件",
-    "url": "/document/path/99648"
+    "url": "/document/path/99648",
+    "doc_id": 52619
   },
   {
     "dir": "微盘",
     "file": "概述",
-    "url": "/document/path/93654"
+    "url": "/document/path/93654",
+    "doc_id": 23784
   },
   {
     "dir": "微盘/管理空间",
     "file": "新建空间",
-    "url": "/document/path/93655"
+    "url": "/document/path/93655",
+    "doc_id": 26911
   },
   {
     "dir": "微盘/管理空间",
     "file": "重命名空间",
-    "url": "/document/path/97856"
+    "url": "/document/path/97856",
+    "doc_id": 44634
   },
   {
     "dir": "微盘/管理空间",
     "file": "解散空间",
-    "url": "/document/path/97857"
+    "url": "/document/path/97857",
+    "doc_id": 44636
   },
   {
     "dir": "微盘/管理空间",
     "file": "获取空间信息",
-    "url": "/document/path/97858"
+    "url": "/document/path/97858",
+    "doc_id": 44639
   },
   {
     "dir": "微盘/管理空间权限",
     "file": "添加成员/部门",
-    "url": "/document/path/93656"
+    "url": "/document/path/93656",
+    "doc_id": 26912
   },
   {
     "dir": "微盘/管理空间权限",
     "file": "移除成员/部门",
-    "url": "/document/path/97875"
+    "url": "/document/path/97875",
+    "doc_id": 44652
   },
   {
     "dir": "微盘/管理空间权限",
     "file": "安全设置",
-    "url": "/document/path/97876"
+    "url": "/document/path/97876",
+    "doc_id": 44653
   },
   {
     "dir": "微盘/管理空间权限",
     "file": "获取邀请链接",
-    "url": "/document/path/97877"
+    "url": "/document/path/97877",
+    "doc_id": 44654
   },
   {
     "dir": "微盘/管理空间权限",
     "file": "获取空间信息",
-    "url": "/document/path/97878"
+    "url": "/document/path/97878",
+    "doc_id": 44655
   },
   {
     "dir": "微盘/管理文件",
     "file": "获取文件列表",
-    "url": "/document/path/93657"
+    "url": "/document/path/93657",
+    "doc_id": 26913
   },
   {
     "dir": "微盘/管理文件",
     "file": "上传文件",
-    "url": "/document/path/97880"
+    "url": "/document/path/97880",
+    "doc_id": 44657
   },
   {
     "dir": "微盘/管理文件",
     "file": "文件分块上传",
-    "url": "/document/path/98004"
+    "url": "/document/path/98004",
+    "doc_id": 40102
   },
   {
     "dir": "微盘/管理文件",
     "file": "下载文件",
-    "url": "/document/path/97881"
+    "url": "/document/path/97881",
+    "doc_id": 44658
   },
   {
     "dir": "微盘/管理文件",
     "file": "新建文件夹/文档",
-    "url": "/document/path/97882"
+    "url": "/document/path/97882",
+    "doc_id": 44659
   },
   {
     "dir": "微盘/管理文件",
     "file": "重命名文件",
-    "url": "/document/path/97883"
+    "url": "/document/path/97883",
+    "doc_id": 44660
   },
   {
     "dir": "微盘/管理文件",
     "file": "移动文件",
-    "url": "/document/path/97884"
+    "url": "/document/path/97884",
+    "doc_id": 44661
   },
   {
     "dir": "微盘/管理文件",
     "file": "删除文件",
-    "url": "/document/path/97885"
+    "url": "/document/path/97885",
+    "doc_id": 44662
   },
   {
     "dir": "微盘/管理文件",
     "file": "获取文件信息",
-    "url": "/document/path/97886"
+    "url": "/document/path/97886",
+    "doc_id": 44663
   },
   {
     "dir": "微盘/管理文件权限",
     "file": "新增成员",
-    "url": "/document/path/93658"
+    "url": "/document/path/93658",
+    "doc_id": 26914
   },
   {
     "dir": "微盘/管理文件权限",
     "file": "删除成员",
-    "url": "/document/path/97888"
+    "url": "/document/path/97888",
+    "doc_id": 44665
   },
   {
     "dir": "微盘/管理文件权限",
     "file": "分享设置",
-    "url": "/document/path/97889"
+    "url": "/document/path/97889",
+    "doc_id": 44666
   },
   {
     "dir": "微盘/管理文件权限",
     "file": "获取分享链接",
-    "url": "/document/path/97890"
+    "url": "/document/path/97890",
+    "doc_id": 44667
   },
   {
     "dir": "微盘/管理文件权限",
     "file": "获取文件权限信息",
-    "url": "/document/path/97891"
+    "url": "/document/path/97891",
+    "doc_id": 44668
   },
   {
     "dir": "微盘/管理文件权限",
     "file": "修改文件安全设置",
-    "url": "/document/path/97892"
+    "url": "/document/path/97892",
+    "doc_id": 44669
   },
   {
     "dir": "微盘/回调通知",
     "file": "概述",
-    "url": "/document/path/97482"
+    "url": "/document/path/97482",
+    "doc_id": 39419
   },
   {
     "dir": "微盘/回调通知",
     "file": "微盘容量不足事件",
-    "url": "/document/path/97898"
+    "url": "/document/path/97898",
+    "doc_id": 44676
   },
   {
     "dir": "微盘/回调通知",
     "file": "空间变更事件",
-    "url": "/document/path/97899"
+    "url": "/document/path/97899",
+    "doc_id": 44677
   },
   {
     "dir": "微盘/回调通知",
     "file": "文件变更事件",
-    "url": "/document/path/97900"
+    "url": "/document/path/97900",
+    "doc_id": 44678
   },
   {
     "dir": "微盘/回调通知",
     "file": "解散空间",
-    "url": "/document/path/97901"
+    "url": "/document/path/97901",
+    "doc_id": 44679
   },
   {
     "dir": "微盘/回调通知",
     "file": "修改空间成员",
-    "url": "/document/path/97902"
+    "url": "/document/path/97902",
+    "doc_id": 44680
   },
   {
     "dir": "微盘/回调通知",
     "file": "修改空间安全设置",
-    "url": "/document/path/97903"
+    "url": "/document/path/97903",
+    "doc_id": 44681
   },
   {
     "dir": "微盘/高级功能账号管理",
     "file": "分配高级功能账号",
-    "url": "/document/path/99512"
+    "url": "/document/path/99512",
+    "doc_id": 50758
   },
   {
     "dir": "微盘/高级功能账号管理",
     "file": "取消高级功能账号",
-    "url": "/document/path/99513"
+    "url": "/document/path/99513",
+    "doc_id": 50759
   },
   {
     "dir": "微盘/高级功能账号管理",
     "file": "获取高级功能账号列表",
-    "url": "/document/path/99514"
+    "url": "/document/path/99514",
+    "doc_id": 50760
   },
   {
     "dir": "微盘",
     "file": "版本和容量管理",
-    "url": "/document/path/95856"
+    "url": "/document/path/95856",
+    "doc_id": 39471
   },
   {
     "dir": "直播",
     "file": "概述",
-    "url": "/document/path/93633"
+    "url": "/document/path/93633",
+    "doc_id": 25967
   },
   {
     "dir": "直播",
     "file": "创建预约直播",
-    "url": "/document/path/93637"
+    "url": "/document/path/93637",
+    "doc_id": 25240
   },
   {
     "dir": "直播",
     "file": "修改预约直播",
-    "url": "/document/path/93640"
+    "url": "/document/path/93640",
+    "doc_id": 25516
   },
   {
     "dir": "直播",
     "file": "取消预约直播",
-    "url": "/document/path/93638"
+    "url": "/document/path/93638",
+    "doc_id": 25243
   },
   {
     "dir": "直播",
     "file": "删除直播回放",
-    "url": "/document/path/93874"
+    "url": "/document/path/93874",
+    "doc_id": 25244
   },
   {
     "dir": "直播",
     "file": "在微信中观看直播或直播回放",
-    "url": "/document/path/93641"
+    "url": "/document/path/93641",
+    "doc_id": 26465
   },
   {
     "dir": "直播",
     "file": "获取成员直播ID列表",
-    "url": "/document/path/93634"
+    "url": "/document/path/93634",
+    "doc_id": 26267
   },
   {
     "dir": "直播",
     "file": "获取直播详情",
-    "url": "/document/path/93635"
+    "url": "/document/path/93635",
+    "doc_id": 21995
   },
   {
     "dir": "直播",
     "file": "获取直播观看明细",
-    "url": "/document/path/93636"
+    "url": "/document/path/93636",
+    "doc_id": 21999
   },
   {
     "dir": "直播",
     "file": "直播回调事件",
-    "url": "/document/path/94145"
+    "url": "/document/path/94145",
+    "doc_id": 28367
   },
   {
     "dir": "直播",
     "file": "获取跳转小程序商城的直播观众信息",
-    "url": "/document/path/94442"
+    "url": "/document/path/94442",
+    "doc_id": 29984
   },
   {
     "dir": "公费电话",
     "file": "获取公费电话拨打记录",
-    "url": "/document/path/93662"
+    "url": "/document/path/93662",
+    "doc_id": 14744
   },
   {
     "dir": "打卡",
     "file": "获取企业所有打卡规则",
-    "url": "/document/path/93384"
+    "url": "/document/path/93384",
+    "doc_id": 25765
   },
   {
     "dir": "打卡",
     "file": "获取员工打卡规则",
-    "url": "/document/path/90263"
+    "url": "/document/path/90263",
+    "doc_id": 14631
   },
   {
     "dir": "打卡",
     "file": "获取打卡记录数据",
-    "url": "/document/path/90262"
+    "url": "/document/path/90262",
+    "doc_id": 14630
   },
   {
     "dir": "打卡",
     "file": "获取打卡日报数据",
-    "url": "/document/path/93374"
+    "url": "/document/path/93374",
+    "doc_id": 25689
   },
   {
     "dir": "打卡",
     "file": "获取打卡月报数据",
-    "url": "/document/path/93387"
+    "url": "/document/path/93387",
+    "doc_id": 25798
   },
   {
     "dir": "打卡",
     "file": "获取打卡人员排班信息",
-    "url": "/document/path/93380"
+    "url": "/document/path/93380",
+    "doc_id": 25721
   },
   {
     "dir": "打卡",
     "file": "为打卡人员排班",
-    "url": "/document/path/93385"
+    "url": "/document/path/93385",
+    "doc_id": 25766
   },
   {
     "dir": "打卡",
     "file": "为打卡人员补卡",
-    "url": "/document/path/95803"
+    "url": "/document/path/95803",
+    "doc_id": 39157
   },
   {
     "dir": "打卡",
     "file": "添加打卡记录",
-    "url": "/document/path/99647"
+    "url": "/document/path/99647",
+    "doc_id": 52613
   },
   {
     "dir": "打卡",
     "file": "录入打卡人员人脸信息",
-    "url": "/document/path/93378"
+    "url": "/document/path/93378",
+    "doc_id": 25718
   },
   {
     "dir": "打卡",
     "file": "获取设备打卡数据",
-    "url": "/document/path/94126"
+    "url": "/document/path/94126",
+    "doc_id": 16213
   },
   {
     "dir": "打卡",
     "file": "管理打卡规则",
-    "url": "/document/path/98041"
+    "url": "/document/path/98041",
+    "doc_id": 44995
   },
   {
     "dir": "审批",
     "file": "概述",
-    "url": "/document/path/91854"
+    "url": "/document/path/91854",
+    "doc_id": 17893
   },
   {
     "dir": "审批",
     "file": "获取审批模板详情",
-    "url": "/document/path/91982"
+    "url": "/document/path/91982",
+    "doc_id": 18596
   },
   {
     "dir": "审批",
     "file": "提交审批申请",
-    "url": "/document/path/91853"
+    "url": "/document/path/91853",
+    "doc_id": 17891
   },
   {
     "dir": "审批",
     "file": "审批申请状态变化回调通知",
-    "url": "/document/path/91815"
+    "url": "/document/path/91815",
+    "doc_id": 17675
   },
   {
     "dir": "审批",
     "file": "批量获取审批单号",
-    "url": "/document/path/91816"
+    "url": "/document/path/91816",
+    "doc_id": 17676
   },
   {
     "dir": "审批",
     "file": "获取审批申请详情",
-    "url": "/document/path/91983"
+    "url": "/document/path/91983",
+    "doc_id": 18615
   },
   {
     "dir": "审批",
     "file": "获取审批数据（旧）",
-    "url": "/document/path/91530"
+    "url": "/document/path/91530",
+    "doc_id": 11228
   },
   {
     "dir": "审批",
     "file": "获取企业假期管理配置",
-    "url": "/document/path/93375"
+    "url": "/document/path/93375",
+    "doc_id": 25690
   },
   {
     "dir": "审批",
     "file": "获取成员假期余额",
-    "url": "/document/path/93376"
+    "url": "/document/path/93376",
+    "doc_id": 25691
   },
   {
     "dir": "审批",
     "file": "修改成员假期余额",
-    "url": "/document/path/93377"
+    "url": "/document/path/93377",
+    "doc_id": 25692
   },
   {
     "dir": "审批",
     "file": "审批流程引擎",
-    "url": "/document/path/90269"
+    "url": "/document/path/90269",
+    "doc_id": 14584
   },
   {
     "dir": "审批",
     "file": "创建审批模板",
-    "url": "/document/path/97437"
+    "url": "/document/path/97437",
+    "doc_id": 43910
   },
   {
     "dir": "审批",
     "file": "更新审批模板",
-    "url": "/document/path/97438"
+    "url": "/document/path/97438",
+    "doc_id": 43911
   },
   {
     "dir": "汇报",
     "file": "概述",
-    "url": "/document/path/93496"
+    "url": "/document/path/93496",
+    "doc_id": 26566
   },
   {
     "dir": "汇报",
     "file": "批量获取汇报记录单号",
-    "url": "/document/path/93393"
+    "url": "/document/path/93393",
+    "doc_id": 25844
   },
   {
     "dir": "汇报",
     "file": "获取汇报记录详情",
-    "url": "/document/path/93394"
+    "url": "/document/path/93394",
+    "doc_id": 25845
   },
   {
     "dir": "汇报",
     "file": "获取汇报统计数据",
-    "url": "/document/path/93395"
+    "url": "/document/path/93395",
+    "doc_id": 25846
   },
   {
     "dir": "汇报",
     "file": "下载微盘文件",
-    "url": "/document/path/98021"
+    "url": "/document/path/98021",
+    "doc_id": 44913
   },
   {
     "dir": "人事助手/花名册",
     "file": "概述",
-    "url": "/document/path/99130"
+    "url": "/document/path/99130",
+    "doc_id": 48933
   },
   {
     "dir": "人事助手/花名册",
     "file": "获取员工字段配置",
-    "url": "/document/path/99131"
+    "url": "/document/path/99131",
+    "doc_id": 48934
   },
   {
     "dir": "人事助手/花名册",
     "file": "获取员工花名册信息",
-    "url": "/document/path/99132"
+    "url": "/document/path/99132",
+    "doc_id": 48935
   },
   {
     "dir": "人事助手/花名册",
     "file": "更新员工花名册信息",
-    "url": "/document/path/99133"
+    "url": "/document/path/99133",
+    "doc_id": 48936
   },
   {
     "dir": "会议室",
     "file": "概述",
-    "url": "/document/path/93618"
+    "url": "/document/path/93618",
+    "doc_id": 22789
   },
   {
     "dir": "会议室",
     "file": "会议室管理",
-    "url": "/document/path/93619"
+    "url": "/document/path/93619",
+    "doc_id": 22512
   },
   {
     "dir": "会议室",
     "file": "会议室预定管理",
-    "url": "/document/path/93620"
+    "url": "/document/path/93620",
+    "doc_id": 22517
   },
   {
     "dir": "会议室",
     "file": "回调事件",
-    "url": "/document/path/95333"
+    "url": "/document/path/95333",
+    "doc_id": 36019
   },
   {
     "dir": "高级功能",
     "file": "概述",
-    "url": "/document/path/99860"
+    "url": "/document/path/99860",
+    "doc_id": 53457
   },
   {
     "dir": "高级功能",
     "file": "成员申请的提交回调",
-    "url": "/document/path/99876"
+    "url": "/document/path/99876",
+    "doc_id": 53713
   },
   {
     "dir": "高级功能",
     "file": "成员申请的终止回调",
-    "url": "/document/path/99877"
+    "url": "/document/path/99877",
+    "doc_id": 53714
   },
   {
     "dir": "高级功能",
     "file": "设置审批单审批信息",
-    "url": "/document/path/99880"
+    "url": "/document/path/99880",
+    "doc_id": 53717
   },
   {
     "dir": "高级功能",
     "file": "批量获取申请单ID",
-    "url": "/document/path/99883"
+    "url": "/document/path/99883",
+    "doc_id": 53722
   },
   {
     "dir": "高级功能",
     "file": "获取申请单详细信息",
-    "url": "/document/path/99885"
+    "url": "/document/path/99885",
+    "doc_id": 53724
   },
   {
     "dir": "紧急通知应用",
     "file": "概述",
-    "url": "/document/path/91623"
+    "url": "/document/path/91623",
+    "doc_id": 16595
   },
   {
     "dir": "紧急通知应用",
     "file": "发起语音电话",
-    "url": "/document/path/91627"
+    "url": "/document/path/91627",
+    "doc_id": 16654
   },
   {
     "dir": "紧急通知应用",
     "file": "获取接听状态",
-    "url": "/document/path/91628"
+    "url": "/document/path/91628",
+    "doc_id": 16655
   }
 ]

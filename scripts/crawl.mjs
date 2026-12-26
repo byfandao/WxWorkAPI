@@ -118,6 +118,13 @@ function loadNavData() {
   for (const item of clientNav) {
     allTasks.push({ category: '客户端API', dir: item.dir, file: item.file, url: item.url });
   }
+  const robotNavPath = join(META_DIR, 'nav-robot.json');
+  if (existsSync(robotNavPath)) {
+    const robotNav = JSON.parse(readFileSync(robotNavPath, 'utf-8'));
+    for (const item of robotNav) {
+      allTasks.push({ category: '智能机器人开发', dir: item.dir, file: item.file, url: item.url });
+    }
+  }
   const otherNav = JSON.parse(readFileSync(join(META_DIR, 'nav-other.json'), 'utf-8'));
   for (const [cat, items] of Object.entries(otherNav)) {
     for (const item of items) {
@@ -152,9 +159,9 @@ async function crawlPage(page, task) {
   for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
     try {
       if (attempt > 0) await new Promise(r => setTimeout(r, Math.max(DELAY_MS, 2000 * attempt)));
-      await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
+      await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
 
-      await page.waitForSelector('.ep-doc-area-cherry', { timeout: 20000 });
+      await page.waitForSelector('.ep-doc-area-cherry', { timeout: 60000 });
       const result = await page.evaluate(extractPageContent);
       const now = new Date().toISOString().split('T')[0];
       let md = `---\ntitle: "${result.title}"\nsource: "${url}"\n`;
@@ -189,6 +196,8 @@ async function runPool(tasks, context, concurrency) {
   const pages = [];
   for (let i = 0; i < concurrency; i++) {
     pages.push(await context.newPage());
+    const page_ = pages[pages.length - 1];
+    await page_.setViewportSize({ width: 1440, height: 900 });
   }
   let consecutiveFails = 0;
   let aborted = false;

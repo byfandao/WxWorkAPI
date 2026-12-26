@@ -2,7 +2,7 @@
 title: "获取已连接中的 Wi-Fi 信息"
 source: "https://developer.work.weixin.qq.com/document/path/100547"
 last_update: "2024/11/13"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # 获取已连接中的 Wi-Fi 信息
@@ -15,13 +15,12 @@ crawl_date: "2026-02-17"
 
 获取已连接中的 Wi-Fi 信息。
 
-      **
-      
+**
+
 ```ts
 ww.getConnectedWifi()
 ```
 
-    
 ### 参数说明
 
 #### params: Object
@@ -53,7 +52,6 @@ ww.getConnectedWifi()
 
 ### 示例代码
 
-      
 ```javascript
 wx.getConnectedWifi({
    success: function(res){

@@ -2,7 +2,7 @@
 title: "监听 Wi-Fi 连接成功"
 source: "https://developer.work.weixin.qq.com/document/path/100546"
 last_update: "2024/11/13"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # 监听 Wi-Fi 连接成功
@@ -15,15 +15,14 @@ crawl_date: "2026-02-17"
 
 监听 Wi-Fi 连接成功。
 
-      **
-      
+**
+
 ```ts
 ww.onWifiConnected(function(event) {
   console.log(event)
 })
 ```
 
-    
 ### 参数说明
 
 #### callback: Function
@@ -46,7 +45,6 @@ ww.onWifiConnected(function(event) {
 
 ### 示例代码
 
-      
 ```javascript
 wx.onWifiConnected(function(res) {
    console.log(res.wifi)

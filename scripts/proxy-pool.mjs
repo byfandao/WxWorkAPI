@@ -16,22 +16,34 @@
  *   const browser = await pool.launchBrowser(proxyIndex);
  */
 import { chromium } from 'playwright';
-import { execSync, exec } from 'child_process';
+import { execSync } from 'child_process';
+import { existsSync, readFileSync } from 'fs';
+import { dirname, join } from 'path';
+import { fileURLToPath } from 'url';
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
 
 // ─── 代理配置 ───────────────────────────────────────────────
 // 可通过 --exclude-proxy <name> 排除特定代理
+// 外部 SSH 代理节点从本地私有配置 _proxy/ssh-proxies.json 或环境变量 WXWORK_SSH_PROXIES_JSON 读取，不硬编码进公开仓库
 const EXCLUDE_PROXIES = new Set(
   process.argv.filter((_, i, a) => a[i-1] === '--exclude-proxy')
 );
 
+function loadCustomProxies() {
+  if (process.env.WXWORK_SSH_PROXIES_JSON) {
+    return JSON.parse(process.env.WXWORK_SSH_PROXIES_JSON);
+  }
+  const localCfg = join(__dirname, '..', '_proxy', 'ssh-proxies.json');
+  if (existsSync(localCfg)) {
+    return JSON.parse(readFileSync(localCfg, 'utf-8'));
+  }
+  return [];
+}
+
 const ALL_PROXY_CONFIGS = [
   { name: 'direct', server: null, port: null },
-  { name: 'aliyun-dev', server: 'socks5://127.0.0.1:10801',
-    ssh: { host: '8.148.187.233', key: 'C:/Users/dev/.ssh/ali_dev.pem', localPort: 10801 } },
-  { name: 'fandao', server: 'socks5://127.0.0.1:10803',
-    ssh: { host: '47.119.132.15', key: 'C:/Users/dev/.ssh/47.119.132.15_id_ed25519', localPort: 10803 } },
-  { name: 'openclaw', server: 'socks5://127.0.0.1:10804',
-    ssh: { host: '8.163.46.85', key: 'C:/Users/dev/.ssh/claude_code.pem', localPort: 10804 } },
+  ...loadCustomProxies(),
 ];
 
 const PROXY_CONFIGS = ALL_PROXY_CONFIGS.filter(c => !EXCLUDE_PROXIES.has(c.name));

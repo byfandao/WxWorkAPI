@@ -52,6 +52,7 @@ async function main() {
   const context = browser.contexts()[0];
   if (!context) throw new Error(`CDP 未提供浏览器上下文: ${CDP_URL}`);
   const page = await context.newPage();
+  await page.setViewportSize({ width: 1440, height: 900 });
 
   console.log('提取帮助中心导航树...');
   await page.goto(`${BASE}/help2/pc/14506`, { waitUntil: 'domcontentloaded', timeout: 45000 });

@@ -2,7 +2,7 @@
 title: "ww.checkJsApi"
 source: "https://developer.work.weixin.qq.com/document/path/94312"
 last_update: "2024/11/26"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # ww.checkJsApi
@@ -13,15 +13,14 @@ crawl_date: "2026-02-17"
 
 判断当前客户端版本是否支持指定 JS 接口。
 
-      **
-      
+**
+
 ```ts
 ww.checkJsApi({
   jsApiList: ['chooseImage']
 })
 ```
 
-    
 ### 参数说明
 
 #### params: Object
@@ -48,7 +47,6 @@ ww.checkJsApi({
 
 ### 代码示例
 
-      
 ```js
 wx.checkJsApi({
   jsApiList: ['chooseImage'],

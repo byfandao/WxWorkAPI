@@ -2,7 +2,7 @@
 title: "获取私密消息Ticket"
 source: "https://developer.work.weixin.qq.com/document/path/100509"
 last_update: "2025/03/27"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # 获取私密消息Ticket
@@ -15,13 +15,12 @@ crawl_date: "2026-02-17"
 
 获取当前页面打开场景。
 
-      **
-      
+**
+
 ```ts
 ww.getContext()
 ```
 
-    
 ### 参数说明
 
 #### params: Object
@@ -63,7 +62,6 @@ ww.getContext()
 
 ### 示例代码
 
-      
 ```javascript
 wx.invoke('getContext', {
         }, function(res){

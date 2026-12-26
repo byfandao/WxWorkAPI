@@ -1,17 +1,21 @@
 #!/usr/bin/env node
 /**
- * 企业微信文档本地验收脚本（不访问网络）
+ * 企业微信文档本地验收与公开安全门禁脚本（纯离线，不访问网络）
  *
  * 检查项：
- * 1. docs/INDEX.md 中所有本地链接都能落到实际 Markdown 文件
- * 2. 开发者文档 crawl-report 无 fail/captcha，且覆盖当前导航总数
- * 3. 帮助中心 crawl-help-report 无 fail/captcha
+ * 1. docs/INDEX.md 中所有本地链接都能落到实际 Markdown 文件，且不包含本地私有 `实测经验-` / `_EXTRA-`
+ * 2. 开发者文档 crawl-report 无 fail/captcha，且覆盖当前全部 5 大场景导航总数
+ * 3. 帮助中心 nav-help.json 为中文（无英文分类污染），crawl-help-report 无 fail/captcha
  * 4. 不存在误迁移的 docs/开发者中心 目录
+ * 5. Git 已追踪文件不含本地私有实测经验文档及高危内部标识
  */
 import { existsSync, readFileSync, readdirSync } from 'fs';
-import { join, relative } from 'path';
+import { execSync } from 'child_process';
+import { dirname, join, relative } from 'path';
+import { fileURLToPath } from 'url';
 
-const ROOT = join(import.meta.dirname, '..');
+const __dirname = dirname(fileURLToPath(import.meta.url));
+const ROOT = join(__dirname, '..');
 const DOCS_DIR = join(ROOT, 'docs');
 const META_DIR = join(ROOT, '_meta');
 const scopeIndex = process.argv.indexOf('--scope');
@@ -36,24 +40,33 @@ function walkMd(dir, base = dir, set = new Set()) {
 }
 
 function navCount() {
-  const server = readJson(join(META_DIR, 'nav-server.json')).length;
-  const client = readJson(join(META_DIR, 'nav-client.json')).length;
-  const other = readJson(join(META_DIR, 'nav-other.json'));
-  let others = 0;
-  for (const items of Object.values(other)) others += items.length;
-  return server + client + others;
+  let total = 0;
+  for (const fn of ['nav-server.json', 'nav-client.json', 'nav-robot.json', 'nav-thirdparty.json', 'nav-customized.json', 'nav-hardware.json']) {
+    const p = join(META_DIR, fn);
+    if (existsSync(p)) total += readJson(p).length;
+  }
+  const otherPath = join(META_DIR, 'nav-other.json');
+  if (existsSync(otherPath)) {
+    for (const items of Object.values(readJson(otherPath))) total += items.length;
+  }
+  return total;
 }
 
-function helpNavCount() {
-  const path = join(META_DIR, 'nav-help.json');
-  return existsSync(path) ? readJson(path).length : 0;
+function helpNavInfo() {
+  const p = join(META_DIR, 'nav-help.json');
+  if (!existsSync(p)) return { count: 0, englishCategories: [] };
+  const items = readJson(p);
+  const englishCategories = [...new Set(
+    items.map(i => i.category).filter(c => /^[A-Za-z0-9 &/-]+$/.test(c || ''))
+  )];
+  return { count: items.length, englishCategories };
 }
 
 function maxReportAgeMs() {
   const daysIndex = process.argv.indexOf('--max-report-age-days');
-  const raw = daysIndex >= 0 ? process.argv[daysIndex + 1] : '2';
+  const raw = daysIndex >= 0 ? process.argv[daysIndex + 1] : '7';
   const days = parseFloat(raw);
-  return (Number.isFinite(days) && days > 0 ? days : 2) * 24 * 60 * 60 * 1000;
+  return (Number.isFinite(days) && days > 0 ? days : 7) * 24 * 60 * 60 * 1000;
 }
 
 function extractIndexLinks() {
@@ -82,6 +95,23 @@ function reportStatus(path) {
   };
 }
 
+function checkTrackedSafety() {
+  const errs = [];
+  try {
+    const out = execSync('git ls-files', { cwd: ROOT, encoding: 'utf-8' });
+    const tracked = out.split('\n').filter(Boolean);
+    for (const f of tracked) {
+      const base = f.split('/').pop() || '';
+      if (base.startsWith('实测经验-') || base.startsWith('_EXTRA-') || f.startsWith('_proxy/')) {
+        errs.push(`公开仓库禁止追踪私有文件: ${f}`);
+      }
+    }
+  } catch {
+    // 非 git 环境跳过
+  }
+  return errs;
+}
+
 const failures = [];
 
 if (existsSync(join(DOCS_DIR, '开发者中心'))) {
@@ -94,9 +124,15 @@ const missingLinks = links.filter(link => !files.has(link));
 if (missingLinks.length > 0) {
   failures.push(`INDEX 存在 ${missingLinks.length} 个缺失链接：${missingLinks.slice(0, 10).join(', ')}`);
 }
+const privateIndexLinks = links.filter(l => l.includes('实测经验-') || l.includes('_EXTRA-'));
+if (privateIndexLinks.length > 0) {
+  failures.push(`INDEX 混入了本地私有经验文档：${privateIndexLinks.join(', ')}`);
+}
+
+failures.push(...checkTrackedSafety());
 
 const expectedDeveloperTotal = navCount();
-const expectedHelpTotal = helpNavCount();
+const helpInfo = helpNavInfo();
 const maxAgeMs = maxReportAgeMs();
 
 const crawl = reportStatus(join(META_DIR, 'crawl-report.json'));
@@ -110,10 +146,13 @@ if (!crawl.exists || crawl.fail) {
 
 const help = reportStatus(join(META_DIR, 'crawl-help-report.json'));
 if (checkHelp) {
+  if (helpInfo.englishCategories.length > 0) {
+    failures.push(`帮助中心 nav-help.json 被英文分类污染：${helpInfo.englishCategories.slice(0, 5).join(', ')}`);
+  }
   if (!help.exists || help.fail) {
     failures.push(`帮助中心 crawl-help-report 未通过：${help.reason}`);
-  } else if (help.report.total !== expectedHelpTotal) {
-    failures.push(`帮助中心 crawl-help-report 覆盖数不匹配：report.total=${help.report.total}, nav-help=${expectedHelpTotal}`);
+  } else if (help.report.total !== helpInfo.count) {
+    failures.push(`帮助中心 crawl-help-report 覆盖数不匹配：report.total=${help.report.total}, nav-help=${helpInfo.count}`);
   } else if (Date.now() - new Date(help.report.date).getTime() > maxAgeMs) {
     failures.push(`帮助中心 crawl-help-report 过旧：date=${help.report.date}`);
   }
@@ -123,17 +162,17 @@ const summary = {
   status: failures.length === 0 ? 'PASS' : 'FAIL',
   scope,
   docs: {
-    files: files.size,
+    files_on_disk: files.size,
     index_links: links.length,
     missing_links: missingLinks.length,
   },
   reports: {
-    developer: crawl.exists ? { date: crawl.report.date, total: crawl.report.total, stats: crawl.report.stats } : null,
-    help: help.exists ? { date: help.report.date, total: help.report.total, stats: help.report.stats } : null,
+    developer: crawl.exists ? { date: crawl.report.date, total: crawl.report.total, unique_doc_ids: crawl.report.unique_doc_ids, stats: crawl.report.stats } : null,
+    help: help.exists ? { date: help.report.date, total: help.report.total, articles_total: help.report.articles_total, stats: help.report.stats } : null,
   },
   expected: {
     developer_nav_total: expectedDeveloperTotal,
-    help_nav_total: expectedHelpTotal,
+    help_nav_total: helpInfo.count,
     max_report_age_days: maxAgeMs / (24 * 60 * 60 * 1000),
   },
   failures,

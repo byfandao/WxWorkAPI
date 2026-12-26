@@ -3,100 +3,110 @@
     {
       "dir": "",
       "file": "概述",
-      "url": "/document/path/90556"
+      "url": "/document/path/90556",
+      "doc_id": 10012
     },
     {
       "dir": "",
       "file": "简易教程",
-      "url": "/document/path/90487"
+      "url": "/document/path/90487",
+      "doc_id": 14910
     }
   ],
   "工具与资源": [
     {
       "dir": "",
       "file": "开发者工具",
-      "url": "/document/path/90678"
+      "url": "/document/path/90678",
+      "doc_id": 12222
     },
     {
       "dir": "",
       "file": "样式库 WeUI for Work",
-      "url": "/document/path/90305"
+      "url": "/document/path/90305",
+      "doc_id": 12146
     },
     {
       "dir": "",
       "file": "设计资源下载",
-      "url": "/document/path/90306"
+      "url": "/document/path/90306",
+      "doc_id": 11184
     },
     {
       "dir": "",
       "file": "加解密库下载与返回码",
-      "url": "/document/path/90307"
+      "url": "/document/path/90307",
+      "doc_id": 10128
     },
     {
       "dir": "",
       "file": "接口代码参考示例",
-      "url": "/document/path/90308"
+      "url": "/document/path/90308",
+      "doc_id": 10520
     },
     {
       "dir": "",
       "file": "移动端SDK资源下载",
-      "url": "/document/path/91074"
+      "url": "/document/path/91074",
+      "doc_id": 10723
     },
     {
       "dir": "",
       "file": "企业微信应用深色模式色值表",
-      "url": "/document/path/94600"
+      "url": "/document/path/94600",
+      "doc_id": 30752
     }
   ],
   "附录": [
     {
       "dir": "",
       "file": "加解密方案说明",
-      "url": "/document/path/90968"
+      "url": "/document/path/90968",
+      "doc_id": 12976
     },
     {
       "dir": "",
       "file": "访问频率限制",
-      "url": "/document/path/90312"
+      "url": "/document/path/90312",
+      "doc_id": 10785
     },
     {
       "dir": "",
       "file": "全局错误码",
-      "url": "/document/path/90313"
+      "url": "/document/path/90313",
+      "doc_id": 10649
     },
     {
       "dir": "",
       "file": "企业规模与行业信息",
-      "url": "/document/path/90314"
+      "url": "/document/path/90314",
+      "doc_id": 13258
     },
     {
       "dir": "",
       "file": "常见问题 - FAQ",
-      "url": "/document/path/90315"
+      "url": "/document/path/90315",
+      "doc_id": 12067
     },
     {
       "dir": "",
       "file": "与企业号接口差异",
-      "url": "/document/path/90311"
+      "url": "/document/path/90311",
+      "doc_id": 12060
     },
     {
       "dir": "",
       "file": "深色模式适配指南",
-      "url": "/document/path/94555"
+      "url": "/document/path/94555",
+      "doc_id": 30589
     }
   ],
   "更新日志": [
     {
       "dir": "",
       "file": "更新日志",
-      "url": "/document/path/93221"
-    }
-  ],
-  "联系我们": [
-    {
-      "dir": "",
-      "file": "联系我们",
-      "url": "/document/path/90623"
+      "url": "/document/path/93221",
+      "doc_id": 11303
     }
   ]
 }

@@ -2,7 +2,7 @@
 title: "读取BLE设备特征值数据"
 source: "https://developer.work.weixin.qq.com/document/path/100563"
 last_update: "2024/11/13"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # 读取BLE设备特征值数据
@@ -15,8 +15,8 @@ crawl_date: "2026-02-17"
 
 读取低功耗蓝牙设备的特征值的二进制数据值。
 
-      **
-      
+**
+
 ```ts
 ww.readBLECharacteristicValue({
   deviceId: deviceId,
@@ -25,7 +25,6 @@ ww.readBLECharacteristicValue({
 })
 ```
 
-    
 ### 参数说明
 
 #### params: Object
@@ -59,7 +58,6 @@ ww.readBLECharacteristicValue({
 
 ### 示例代码
 
-      
 ```javascript
 // 必须在这里的回调才能获取
 wx.onBLECharacteristicValueChange(function(characteristic) {

@@ -48,6 +48,7 @@ async function main() {
   const context = browser.contexts()[0];
   if (!context) throw new Error(`CDP 未提供浏览器上下文: ${CDP_URL}`);
   const page = await context.newPage();
+  await page.setViewportSize({ width: 1440, height: 900 });
 
   const server = await extract(page, '/document/path/90664');
   writeFileSync(join(META_DIR, 'nav-server.json'), JSON.stringify(server, null, 2));
@@ -56,6 +57,10 @@ async function main() {
   const client = await extract(page, '/document/path/92455');
   writeFileSync(join(META_DIR, 'nav-client.json'), JSON.stringify(client, null, 2));
   console.log('客户端API:', client.length);
+
+  const robot = await extract(page, '/document/path/101750');
+  writeFileSync(join(META_DIR, 'nav-robot.json'), JSON.stringify(robot, null, 2));
+  console.log('智能机器人开发:', robot.length);
 
   const others = {};
   for (const [name, url] of [

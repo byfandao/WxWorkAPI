@@ -2,7 +2,7 @@
 title: "获取当前客户群的群ID"
 source: "https://developer.work.weixin.qq.com/document/path/100747"
 last_update: "2025/11/17"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # 获取当前客户群的群ID
@@ -15,13 +15,12 @@ crawl_date: "2026-02-17"
 
 获取当前客户群的群 ID。
 
-      **
-      
+**
+
 ```ts
 ww.getCurExternalChat()
 ```
 
-    
 ### 使用限制
 
 - 本接口必须使用应用身份进行注册
@@ -29,7 +28,6 @@ ww.getCurExternalChat()
 - 「营销获客」应用仅可获取该应用带来的客户群
 - 不同的入口对应用及用户有相应的限制
 
-        
 | 入口 | getContext 接口返回的 entry 值 | 自建应用 | 第三方应用 | 用户 | 兼容性 |
 | --- | --- | --- | --- | --- | --- |
 | 外部群聊工具栏 | group_chat_tools | 需有客户联系功能权限 | 需有“企业客户权限->客户基础信息”权限 | 配置了客户联系功能 | 企业微信 2.8.17 |
@@ -59,7 +57,6 @@ ww.getCurExternalChat()
 
 ### 错误信息
 
-        
 | errMsg | 说明 |
 | --- | --- |
 | getCurExternalChat:ok | 执行成功 |
@@ -70,7 +67,6 @@ ww.getCurExternalChat()
 
 ### 示例代码
 
-      
 ```javascript
 wx.invoke('getCurExternalChat', {
         }, function(res){

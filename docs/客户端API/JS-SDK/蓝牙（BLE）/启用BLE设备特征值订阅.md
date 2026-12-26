@@ -2,7 +2,7 @@
 title: "启用BLE设备特征值订阅"
 source: "https://developer.work.weixin.qq.com/document/path/100565"
 last_update: "2024/11/13"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # 启用BLE设备特征值订阅
@@ -15,8 +15,8 @@ crawl_date: "2026-02-17"
 
 启用低功耗蓝牙设备特征值变化时的 notify 功能，订阅特征值。
 
-      **
-      
+**
+
 ```ts
 ww.notifyBLECharacteristicValueChange({
   deviceId: deviceId,
@@ -26,7 +26,6 @@ ww.notifyBLECharacteristicValueChange({
 })
 ```
 
-    
 ### 参数说明
 
 #### params: Object
@@ -61,7 +60,6 @@ ww.notifyBLECharacteristicValueChange({
 
 ### 示例代码
 
-      
 ```javascript
 wx.notifyBLECharacteristicValueChange({
   state: true, // 启用 notify 功能

@@ -2,7 +2,7 @@
 title: "获取上下游互联群ID"
 source: "https://developer.work.weixin.qq.com/document/path/100368"
 last_update: "2025/03/27"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # 获取上下游互联群ID
@@ -15,13 +15,12 @@ crawl_date: "2026-02-17"
 
 页面在聊天工具栏中打开时，获取当前上下游互联群的群 ID.
 
-      **
-      
+**
+
 ```javascript
 ww.getCurCorpGroupChat()
 ```
 
-    
 ### 使用限制
 
 - 仅支持上下游聊天工具栏中进入的页面调用，即 getContext 返回 `entry` 为 `chain_single_chat_tools` 或 `chain_group_chat_tools` 的场景
@@ -51,7 +50,6 @@ ww.getCurCorpGroupChat()
 
 ### 错误信息
 
-        
 | errMsg | 说明 |
 | --- | --- |
 | getCurCorpGroupChat:ok | 执行成功 |
@@ -62,7 +60,6 @@ ww.getCurCorpGroupChat()
 
 ### 代码示例
 
-      
 ```javascript
 wx.invoke('getCurCorpGroupChat', {
         }, function(res){

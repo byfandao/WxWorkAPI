@@ -2,7 +2,7 @@
 title: "ww.register"
 source: "https://developer.work.weixin.qq.com/document/path/94313"
 last_update: "2024/11/26"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # ww.register
@@ -13,8 +13,8 @@ crawl_date: "2026-02-17"
 
 注册应用信息。
 
-      **
-      
+**
+
 ```ts
 ww.register({
   corpId: 'ww7ca4776b2a70000',
@@ -23,7 +23,6 @@ ww.register({
 })
 ```
 
-    
 ### 参数说明
 
 #### options: Object
@@ -106,7 +105,6 @@ ww.register({
 
 ### 通过config注入企业身份权限
 
-      
 ```javascript
 wx.config({
     beta: true,// 必须这么写，否则wx.invoke调用形式的jsapi会有问题
@@ -119,18 +117,14 @@ wx.config({
 });
 ```
 
-    
 ### 通过agentConfig注入应用的权限
 
 调用 wx.agentConfig需要引入 jwxwork sdk
 
-      
 ```html
 <script src="https://open.work.weixin.qq.com/wwopen/js/jwxwork-1.0.0.js"></script>
 ```
 
-    
-      
 ```javascript
 wx.agentConfig({
     corpid: '', // 必填，企业微信的corpid，必须与当前登录的企业一致
@@ -150,7 +144,6 @@ wx.agentConfig({
 });
 ```
 
-    
 生成签名算法详见：附录-JS-SDK使用权限签名算法
 
 > 注意，参数agentid为企业微信的应用id

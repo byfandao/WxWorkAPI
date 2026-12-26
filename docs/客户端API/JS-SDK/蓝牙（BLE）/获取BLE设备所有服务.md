@@ -2,7 +2,7 @@
 title: "获取BLE设备所有服务"
 source: "https://developer.work.weixin.qq.com/document/path/100561"
 last_update: "2024/11/13"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # 获取BLE设备所有服务
@@ -15,15 +15,14 @@ crawl_date: "2026-02-17"
 
 获取蓝牙设备所有 service（服务）。
 
-      **
-      
+**
+
 ```ts
 ww.getBLEDeviceServices({
   deviceId: deviceId
 })
 ```
 
-    
 ### 参数说明
 
 #### params: Object
@@ -54,7 +53,6 @@ ww.getBLEDeviceServices({
 
 ### 示例代码
 
-      
 ```javascript
 wx.getBLEDeviceServices({
   // 这里的 deviceId 需要已经通过 createBLEConnection 与对应设备建立链接 

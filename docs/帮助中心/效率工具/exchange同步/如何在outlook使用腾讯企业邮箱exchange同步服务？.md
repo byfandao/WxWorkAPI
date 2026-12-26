@@ -1,13 +1,15 @@
 ---
 title: "如何在outlook使用腾讯企业邮箱exchange同步服务？"
 source: "https://open.work.weixin.qq.com/help2/pc/19875"
-crawl_date: "2026-03-26"
+crawl_date: "2026-12-26"
 ---
 
 # 如何在outlook使用腾讯企业邮箱exchange同步服务？
 
 企业邮箱支持win系统outlook客户端、手机自带邮件软件使用Exchange ActiveSync兼容服务访问邮件、日历、联系人等。
-注：mac自带客户端、mac outlook不支持使用exchange协议配置企业邮箱账号。
+注：
+1、mac自带客户端、mac outlook不支持使用exchange协议配置企业邮箱账号。
+2、若企业开启了信创邮箱，客户端不支持配置exchange 协议；客户端不支持同步邮箱通讯录。
 
 下面以outlook2013为例介绍：
 **1、添加账户**

@@ -2,7 +2,7 @@
 title: "监听 Wi-Fi 列表更新"
 source: "https://developer.work.weixin.qq.com/document/path/100545"
 last_update: "2025/08/19"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # 监听 Wi-Fi 列表更新
@@ -15,15 +15,14 @@ crawl_date: "2026-02-17"
 
 监听 Wi-Fi 列表更新。
 
-      **
-      
+**
+
 ```ts
 ww.onGetWifiList(function(event) {
   console.log(event)
 })
 ```
 
-    
 ### 参数说明
 
 #### callback: Function
@@ -46,7 +45,6 @@ ww.onGetWifiList(function(event) {
 
 ### 示例代码
 
-      
 ```javascript
 wx.onGetWifiList(function(res) {
   if (res.wifiList.length) {

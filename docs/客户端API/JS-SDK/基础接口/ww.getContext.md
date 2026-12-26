@@ -2,7 +2,7 @@
 title: "ww.getContext"
 source: "https://developer.work.weixin.qq.com/document/path/94315"
 last_update: "2025/04/09"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # ww.getContext
@@ -15,13 +15,12 @@ crawl_date: "2026-02-17"
 
 获取当前页面打开场景。
 
-      **
-      
+**
+
 ```ts
 ww.getContext()
 ```
 
-    
 ### 参数说明
 
 #### params: Object
@@ -96,7 +95,6 @@ ww.getContext()
 
 ### 示例代码
 
-      
 ```javascript
 wx.invoke('getContext', {
         }, function(res){

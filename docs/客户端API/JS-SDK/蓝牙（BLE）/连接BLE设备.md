@@ -2,7 +2,7 @@
 title: "连接BLE设备"
 source: "https://developer.work.weixin.qq.com/document/path/100558"
 last_update: "2024/11/13"
-crawl_date: "2026-02-17"
+crawl_date: "2026-08-17"
 ---
 
 # 连接BLE设备
@@ -15,15 +15,14 @@ crawl_date: "2026-02-17"
 
 连接低功耗蓝牙设备。
 
-      **
-      
+**
+
 ```ts
 ww.createBLEConnection({
   deviceId: deviceId
 })
 ```
 
-    
 ### 参数说明
 
 #### params: Object
@@ -55,7 +54,6 @@ ww.createBLEConnection({
 
 ### 示例代码
 
-      
 ```javascript
 wx.createBLEConnection({
   // 这里的 deviceId 需要已经通过 createBLEConnection 与对应设备建立链接 
